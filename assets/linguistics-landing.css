@@ -28,3 +28,20 @@ body.linguistics-worlds.linguistics-language-directory{background:#f5f0e4;color:
 .linguistics-language-directory main footer{text-align:center;background:#292827;color:#fff8e9;border-radius:7px;padding:16px;font-size:16px}
 @media(max-width:480px){.linguistics-language-directory main{padding:8px}.linguistics-language-directory main section{padding:12px}}
 @media print{body.linguistics-worlds.linguistics-language-directory{background:white}.linguistics-language-directory main :is(header,section,footer){background:white;color:#252b2b;break-inside:avoid}.linguistics-language-directory main .linguistics-hero{background:white;color:#252b2b}}
+
+/* French gateway only: full-width canonical chrome and course-first presentation. */
+.french-course-gateway main{max-width:none;padding:0 0 24px;text-align:center}
+.french-course-gateway main .linguistics-breadcrumb{padding:12px 16px;margin:0}
+.french-course-gateway main .linguistics-hero{border-radius:0;margin:0;padding:55px 16px}
+.french-course-gateway main section{max-width:1040px;margin:24px auto;padding:24px 16px;background:transparent;border:0}
+.french-course-gateway main h2{font-size:33px}
+.french-gateway-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:900px;margin:22px auto}
+.french-gateway-grid article{display:flex;flex-direction:column;align-items:center;gap:9px;padding:24px 16px;border:1px solid #c9bea8;border-radius:7px;background:#fffdf8;min-width:0}
+.french-gateway-grid h3{font:400 24px/1.3 Cinzel,Georgia,serif;margin:0}
+.french-gateway-grid p{font-size:16px;margin:0}
+.french-course-gateway main .french-door{display:flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;width:100%;max-width:280px;margin-top:auto;background:#243038;color:#fffdf8;border-radius:7px;text-decoration:none;font:400 16px/1.3 Nunito,Arial,sans-serif}
+.french-course-gateway main #french-about{max-width:760px;background:#fffdf8;border:1px solid #c9bea8;border-radius:7px}
+.french-course-gateway main footer{border-radius:0}
+.french-course-gateway #french-courses{scroll-margin-top:150px}
+@media screen{body.french-course-gateway > :is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate){position:sticky!important;width:100%!important;margin:0!important;max-width:none!important}body.french-course-gateway > #vnv333NetworkTicker{top:0!important}body.french-course-gateway > #vnvTickerAutoPopulate{top:var(--vnv-333-ticker-height,33px)!important}body.french-course-gateway > #vnvHeaderAutoPopulate{top:var(--vnv-header-top,66px)!important}}
+@media(max-width:650px){.french-gateway-grid{grid-template-columns:1fr}.french-course-gateway main section{margin:16px auto}}
