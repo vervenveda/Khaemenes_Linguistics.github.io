@@ -704,5 +704,14 @@ const greetingRoutes=[
 window.VNV_TICKER?.autoPopulate({label:"Polyglot · Welcome",ariaLabel:"Greetings and language pathways",links:greetingRoutes.map(([label,href])=>({label,href:new URL(href,document.baseURI).href}))});
 </script>
 <script>window.VNV_HEADER?.mount({title:"Khaemenes Academy",subtitle:"Linguistics & World Language Campus",icon:"K",home:"https://vervenveda.com/",actions:[]});</script>
-<script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
+<script id="polyglot-class-tools-config">
+window.KhaemenesClassToolsConfigV1=Object.freeze({
+ id:"polyglot-home",
+ match:()=>/\/Khaemenes_Linguistics\.github\.io\/(?:index\.html)?$/i.test(location.pathname)||location.pathname==="/"||location.pathname==="/index.html",
+ toggleLabel:"Tools",ariaLabel:"Polyglot language tools",
+ tools:[{"type":"link","label":"Lang","sub":"Language pathways","href":"#language-matrix"},{"type":"link","label":"Hall","sub":"Formal language courses","href":"./Halls/"},{"type":"link","label":"Apps","sub":"Language applications","href":"#apps"},{"type":"link","label":"Voice","sub":"Pronunciation and voice studio","href":"#voice-studio"},{"type":"link","label":"Atlas","sub":"World language atlas","href":"#atlas"},{"type":"link","label":"Mentor","sub":"Pierre linguistics mentor","href":"#pierre-linguistics-mentor"}]
+});
+</script>
+<script src="https://vervenveda.com/assets/vnv-class-tools-toolbar.js?v=1.6.3" defer></script>
+<script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js?v=1.0.11"></script>
 </body></html>
