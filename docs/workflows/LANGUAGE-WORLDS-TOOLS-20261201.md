@@ -1,0 +1,3 @@
+# Language Worlds — canonical Tools integration
+
+2026-12-01. Polyglot PR #38 merged and user visually verified. Eight individual Learning World entrances now reference master left 1.6.3 and right 1.0.11. Each has six navigation tools chosen from existing page links; all original markup and scripts preserved except toolbar integration and right version pin. No lesson engines, assessment controls, or learner records changed. Static checks: six existing destinations per page, single master references, original source preservation. Live link, label fit, service worker and interaction testing pending. Formal course engines and standalone apps excluded from this increment.
