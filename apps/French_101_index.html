@@ -842,6 +842,24 @@ body>#vnv-language-switch+ #app{margin-top:10px!important}
 @media print{#app #menu .french-unit-progress-panel{break-inside:avoid}}
 </style>
   <script src="/Khaemenes_Linguistics.github.io/assets/linguistics-global-standard-v1.js" defer data-linguistics-global-standard="16-33-66-chrome"></script>
+<style id="french101-canonical-welcome-chrome">
+@media screen{
+ body:has(#app.hidden){justify-content:flex-start;min-height:100dvh}
+ body:has(#app.hidden)>:is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate){width:100%!important;flex-shrink:0!important;margin:0!important}
+ body:has(#app.hidden)>#vnv333NetworkTicker{position:fixed!important;top:0!important;left:0!important}
+ body:has(#app.hidden)>#vnvTickerAutoPopulate{position:fixed!important;top:var(--vnv-333-ticker-height,33px)!important;left:0!important}
+ body:has(#app.hidden)>#vnvHeaderAutoPopulate{position:fixed!important;top:var(--vnv-header-top,66px)!important;left:0!important}
+ body:has(#app.hidden)>#splash{top:var(--french-welcome-chrome-height,132px);min-height:0;overflow:auto}
+ body:has(#app.hidden) #vnvClassToolsToggle{margin:0!important}
+ body:has(#app:not(.hidden))>#vnvClassToolsToolbar{display:none!important}
+ body:has(#app:not(.hidden)):has(#vnvHeaderAutoPopulate) #app .khae-global-campus-header{display:none!important}
+ body:has(#app:not(.hidden))>:is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate){width:100%!important;flex-shrink:0!important;margin:0!important}
+ body:has(#quiz:not(.hidden),#exam:not(.hidden))>#vnvHeaderAutoPopulate{display:none!important}
+ body:has(#quiz:not(.hidden),#exam:not(.hidden)) #app .khae-global-campus-header{display:revert!important}
+ body #vnvHeaderAutoPopulate [data-vnv-language-slot] #vnv-language-switch{margin:0!important;max-width:100%!important}
+}
+@media print{#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate,#vnvClassToolsToolbar,#vnvEcosystemUtilityDock,#vnvEcosystemDockToggle{display:none!important}}
+</style>
 </head>
 
 <body>
@@ -4745,8 +4763,31 @@ document.addEventListener("DOMContentLoaded",()=>{
 
 <script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
 <script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
-<script>VNV_TICKER.autoPopulate({label:"French 101 Quick Links",max:14});</script>
-<script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js"></script>
+<script>window.VNV_TICKER?.autoPopulate?.({label:"French 101 Quick Links",max:14,before:"#splash",links:[{"label":"Campus","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/"},{"label":"Hall","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/Halls/index.html?language=french"},{"label":"World","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/apps/language-worlds/french/"},{"label":"Stories","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/apps/chroniques-francophones/index.html"},{"label":"Voice","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/apps/atelier-des-sons/index.html"},{"label":"Lang","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/apps/translator.html?from=en&to=fr&purpose=learning"}]});</script>
+<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js?v=2.2.0"></script>
+<script>window.VNV_HEADER?.mount?.({title:"Khaemenes Academy",subtitle:"French 101 · Sovereign Edition",icon:"K",home:"https://vervenveda.com/",replaceLegacy:false,actions:[]});</script>
+<script id="french101-welcome-chrome">
+(()=>{"use strict";
+ const ids=["vnv333NetworkTicker","vnvTickerAutoPopulate","vnvHeaderAutoPopulate"];
+ const splash=document.getElementById("splash");
+ function measure(){
+  const height=ids.reduce((sum,id)=>sum+(document.getElementById(id)?.getBoundingClientRect().height||0),0);
+  document.documentElement.style.setProperty("--french-welcome-chrome-height",Math.ceil(height)+"px");
+ }
+ function align(){
+  window.VNV333Ticker?.mount?.();
+  if(!splash)return;
+  for(const id of ids){const node=document.getElementById(id);if(node)document.body.insertBefore(node,splash);}
+  measure();
+  if(typeof ResizeObserver==="function"){const ro=new ResizeObserver(measure);for(const id of ids){const node=document.getElementById(id);if(node)ro.observe(node);}}
+ }
+ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",align,{once:true});else align();
+ window.addEventListener("resize",measure,{passive:true});
+})();
+</script>
+<script>window.KhaemenesClassToolsConfigV1=Object.freeze({id:"french101-welcome",match:()=>/\/apps\/French_101_index\.html$/i.test(location.pathname),toggleLabel:"Tools",ariaLabel:"French 101 welcome tools",tools:[{"type":"link","label":"Campus","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/"},{"type":"link","label":"Hall","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/Halls/index.html?language=french"},{"type":"link","label":"World","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/apps/language-worlds/french/"},{"type":"link","label":"Stories","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/apps/chroniques-francophones/index.html"},{"type":"link","label":"Voice","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/apps/atelier-des-sons/index.html"},{"type":"link","label":"Lang","href":"https://vervenveda.com/Khaemenes_Linguistics.github.io/apps/translator.html?from=en&to=fr&purpose=learning"}]});</script>
+<script src="https://vervenveda.com/assets/vnv-class-tools-toolbar.js?v=1.6.3" defer></script>
+<script src="https://vervenveda.com/assets/vnv-ecosystem-toolbar.js?v=1.0.11"></script>
 <script id="french101-archive-actions-v1">
 document.addEventListener("DOMContentLoaded",()=>{
  document.getElementById("frenchArchiveRecords")?.addEventListener("click",()=>{
