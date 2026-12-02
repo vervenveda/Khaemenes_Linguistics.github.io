@@ -58,6 +58,7 @@ main{width:min(840px,calc(100% - 28px));margin:24px auto 55px}.panel{padding:22p
 <section class="panel" aria-labelledby="recordHeading">
 <h2 id="recordHeading">Private vocabulary collection</h2>
 <p id="wordCount">0 retained vocabulary pairs</p><ul id="vocabularyList"></ul>
+<div class="actions"><button id="publishReviewSummary" type="button" disabled>Publish count-only review status</button></div><p id="reviewSummaryStatus" role="status" aria-live="polite">Available only in the paired owner-local terminal after encrypted vault verification. No email is sent by this button.</p>
 </section>
 <p class="muted">The bridge must authenticate the owner, enforce repository/path scope and revision checks, and return authoritative readback receipts. Without it, this interface fails closed. This is not a commissioned cloud connection.</p>
 <p><a href="../translator.html">Return to the Sovereign Translator</a></p>
@@ -94,14 +95,31 @@ function clearPageReview(){
  $("pageReviewFile").value="";$("pageReviewWords").replaceChildren();$("pageReviewPhrases").replaceChildren();
  $("pageReviewStatus").textContent=connected?"No page review export loaded.":"Unlock and pair the local vault before opening a page review export.";
 }
-function lock(){collection=[];identity="";revision=-1;secret="";connected=false;$("vaultPassphrase").value="";$("saveVocabulary").disabled=true;$("archiveSearch").disabled=true;$("pageReviewFile").disabled=true;$("clearPageReview").disabled=true;selectedArchiveCandidate=null;clearPageReview();$("archiveResults").replaceChildren();render();status("Locked. No decrypted vocabulary is retained in persistent browser storage.")}
-function toggle(value){busy=value;$("connectCloud").disabled=value;$("lockCloud").disabled=value;$("saveVocabulary").disabled=value||!connected;$("archiveSearch").disabled=value||!connected;$("pageReviewFile").disabled=value||!connected;$("clearPageReview").disabled=value||!connected}
+function lock(){$("publishReviewSummary").disabled=true;$("reviewSummaryStatus").textContent="Locked. No review status published.";collection=[];identity="";revision=-1;secret="";connected=false;$("vaultPassphrase").value="";$("saveVocabulary").disabled=true;$("archiveSearch").disabled=true;$("pageReviewFile").disabled=true;$("clearPageReview").disabled=true;selectedArchiveCandidate=null;clearPageReview();$("archiveResults").replaceChildren();render();status("Locked. No decrypted vocabulary is retained in persistent browser storage.")}
+function toggle(value){busy=value;$("publishReviewSummary").disabled=value||!connected||revision<1||typeof window.KhaemenesVocabularyGitHubBridge?.reviewSummary!=="function";$("connectCloud").disabled=value;$("lockCloud").disabled=value;$("saveVocabulary").disabled=value||!connected;$("archiveSearch").disabled=value||!connected;$("pageReviewFile").disabled=value||!connected;$("clearPageReview").disabled=value||!connected}
 async function connect(){if(busy)return;toggle(true);try{
  const pass=$("vaultPassphrase").value;if(pass.length<12)throw Error("Passphrase requires at least 12 characters.");
  const {b,r}=await authorized();const read=await b.get({namespace:NS,identity:r.identity});
  if(read?.authenticated!==true||read?.namespace!==NS||read?.identity!==r.identity||!Number.isSafeInteger(read?.revision)||read.revision<0)throw Error("Invalid GitHub ciphertext read receipt");
  const data=await unseal(read.blob??null,pass);collection=data.entries;identity=r.identity;revision=read.revision;secret=pass;connected=true;$("vaultPassphrase").value="";render();$("pageReviewFile").disabled=false;$("clearPageReview").disabled=false;$("pageReviewStatus").textContent="No page review export loaded.";status("Authorized encrypted GitHub vocabulary collection opened.");
  }catch(e){lock();status(e.message||"Failed to connect.",true)}finally{toggle(false)}}
+async function publishReviewSummary(){
+ if(busy||!connected||revision<1)return;
+ toggle(true);
+ try{
+  const {b,r}=await authorized();
+  if(r.identity!==identity||typeof b.reviewSummary!=="function")throw Error("Authenticated count-only review bridge unavailable.");
+  const current=await b.get({namespace:NS,identity});
+  if(current?.authenticated!==true||current?.namespace!==NS||current?.identity!==identity||current?.revision!==revision||!current.blob)throw Error("Vault revision changed. Reopen before publishing.");
+  const checked=await unseal(current.blob,secret);
+  if(JSON.stringify(checked.entries)!==JSON.stringify(collection))throw Error("Vault readback does not match the opened collection.");
+  const totalCount=checked.entries.length,pendingReviewCount=checked.entries.filter(e=>e.reviewStatus!=="approved"&&e.reviewStatus!=="reviewed").length;
+  const receipt=await b.reviewSummary({namespace:NS,identity,pendingReviewCount,totalCount});
+  if(receipt?.authenticated!==true||receipt?.durable!==true||receipt?.namespace!==NS||receipt?.revision!==revision||receipt?.pendingReviewCount!==pendingReviewCount||receipt?.totalCount!==totalCount)throw Error("Count-only receipt not verified.");
+  $("reviewSummaryStatus").textContent="Verified count-only review status published. Email delivery is separate and not confirmed.";
+ }catch(e){$("reviewSummaryStatus").textContent=e.message||"Review status not verified."}
+ finally{toggle(false)}
+}
 async function save(){if(busy||!connected)return;toggle(true);try{
  const {b,r}=await authorized();if(r.identity!==identity)throw Error("Authenticated identity changed. Save denied.");
  const word=$("word").value.trim(),translation=$("translation").value.trim(),sourceLanguage=$("sourceLanguage").value.trim().toLowerCase(),targetLanguage=$("targetLanguage").value.trim().toLowerCase();
@@ -228,7 +246,7 @@ $("archiveSearch").addEventListener("click",searchArchive);
 for(const field of ["word","translation","sourceLanguage","targetLanguage"]){
  $(field).addEventListener("input",()=>{selectedArchiveCandidate=null;selectedPageCandidate=null});
 }
-$("connectCloud").addEventListener("click",connect);$("saveVocabulary").addEventListener("click",save);$("lockCloud").addEventListener("click",lock);addEventListener("pagehide",lock,{once:true});render();status("Encrypted storage ready, but the authenticated GitHub writer has not been commissioned; saving remains disabled.");
+$("publishReviewSummary").addEventListener("click",publishReviewSummary);$("connectCloud").addEventListener("click",connect);$("saveVocabulary").addEventListener("click",save);$("lockCloud").addEventListener("click",lock);addEventListener("pagehide",lock,{once:true});render();status("Encrypted storage ready, but the authenticated GitHub writer has not been commissioned; saving remains disabled.");
 })();
 </script>
 </body></html>
