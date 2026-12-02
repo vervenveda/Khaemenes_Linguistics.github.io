@@ -44,10 +44,10 @@
 
 <section class="quick-band" aria-label="Quick access"><div class="wrap quick-grid">
 <a class="quick-link" href="./Halls/"><span class="quick-mark">55</span><strong>Formal Academy</strong><small>Spanish · French · German · Mandarin · Japanese</small><span class="quick-action" aria-hidden="true">Open</span></a>
-<a class="quick-link" href="#apps" data-quick-filter="Arabic Language"><span class="quick-mark">ع</span><strong>Arabic Suite</strong><small>Letters, daily study, numbers, memory and guided practice</small><span class="quick-action" aria-hidden="true">Open</span></a>
-<a class="quick-link" href="#apps" data-quick-filter="English / ESL"><span class="quick-mark">EN</span><strong>English / ESL</strong><small>Mastercourse plus four young-learner apps</small><span class="quick-action" aria-hidden="true">Open</span></a>
-<a class="quick-link" href="#apps" data-quick-filter="German"><span class="quick-mark">DE</span><strong>German Studio</strong><small>Hub, coach, traveler and word challenge</small><span class="quick-action" aria-hidden="true">Open</span></a>
-<a class="quick-link" href="#apps" data-quick-filter="Russian"><span class="quick-mark">Я</span><strong>Russian Studio</strong><small>Hub, numbers and skills laboratory</small><span class="quick-action" aria-hidden="true">Open</span></a>
+<a class="quick-link" href="./apps/arabic-learning-worlds/"><span class="quick-mark">ع</span><strong>Arabic Suite</strong><small>Letters, daily study, numbers, memory and guided practice</small><span class="quick-action" aria-hidden="true">Open</span></a>
+<a class="quick-link" href="./apps/language-worlds/english-esl/"><span class="quick-mark">EN</span><strong>English / ESL</strong><small>Mastercourse plus four young-learner apps</small><span class="quick-action" aria-hidden="true">Open</span></a>
+<a class="quick-link" href="./apps/language-worlds/german/"><span class="quick-mark">DE</span><strong>German Studio</strong><small>Hub, coach, traveler and word challenge</small><span class="quick-action" aria-hidden="true">Open</span></a>
+<a class="quick-link" href="./apps/language-worlds/russian/"><span class="quick-mark">Я</span><strong>Russian Studio</strong><small>Hub, numbers and skills laboratory</small><span class="quick-action" aria-hidden="true">Open</span></a>
 <a class="quick-link" href="#apps" data-quick-filter="Language Tools"><span class="quick-mark">⇄</span><strong>Language Tools</strong><small>Dictionary, translation, words and practice utilities</small><span class="quick-action" aria-hidden="true">Open</span></a>
 </div></section>
 
@@ -115,9 +115,9 @@
 
 <footer class="footer"><div class="wrap"><div class="footer-grid">
 <div><h2>Polyglot</h2><p>Khaemenes Academy Linguistics & World Language Campus — formal courses, living language tools, language science, cultural context and lifelong learning.</p></div>
-<div><h3>Formal Study</h3><a href="./Halls/">Five-Language Academy</a><a href="./Halls/">World Language Atlas</a><a href="./apps/ESL_course_index.html">ESL Mastercourse</a></div>
-<div><h3>Local Studios</h3><a href="#apps" data-footer-filter="Arabic Language">Arabic</a><a href="#apps" data-footer-filter="German">German</a><a href="#apps" data-footer-filter="Russian">Russian</a><a href="#apps" data-footer-filter="Language Tools">Tools</a></div>
-<div><h3>Campus & Support</h3><a href="#theme-toggle">Theme</a><a href="https://vervenveda.com/Khaemenes_Academy.github.io/">Khaemenes Academy</a><a href="#voice-studio">Voice Studio</a><a href="#support">Contribute</a><a href="#main">Return to Top</a></div>
+<div><h3>Formal Study</h3><a href="./Halls/">Five-Language Academy</a><a href="#atlas">World Language Atlas</a><a href="./apps/ESL_course_index.html">ESL Mastercourse</a></div>
+<div><h3>Local Studios</h3><a href="./apps/arabic-learning-worlds/">Arabic</a><a href="./apps/language-worlds/german/">German</a><a href="./apps/language-worlds/russian/">Russian</a><a href="#apps" data-footer-filter="Language Tools">Tools</a></div>
+<div><h3>Campus & Support</h3><a href="#themeButton">Theme</a><a href="https://vervenveda.com/Khaemenes_Academy.github.io/">Khaemenes Academy</a><a href="#voice-studio">Voice Studio</a><a href="#support">Contribute</a><a href="#main">Return to Top</a></div>
 </div><div class="copyright">Khaemenes Academy · Jennifer Kay Pearl · © <span id="year"></span> · All Rights Reserved</div></div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
@@ -150,7 +150,7 @@ function syncThemeControls(theme){
     themeButton.setAttribute('aria-checked',String(theme==='dark'));
     document.getElementById('themeModeLabel').textContent=theme==='dark'?'Dark view':'Light view';
   }
-  document.querySelectorAll('a[href="#theme-toggle"]').forEach(link=>{
+  document.querySelectorAll('a[href="#themeButton"]').forEach(link=>{
     link.textContent=theme==='dark'?'Light Theme':'Dark Theme';
     link.setAttribute('aria-label',theme==='dark'?'Switch to light theme':'Switch to dark theme');
   });
@@ -159,7 +159,7 @@ function applyTheme(theme){theme=theme==='light'?'light':'dark';document.documen
 applyTheme(readLocal(STORAGE.theme)==='light'?'light':'dark');
 themeButton?.addEventListener('click',()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';writeLocal(STORAGE.theme,next);applyTheme(next)});
 document.addEventListener('click',event=>{
-  const link=event.target.closest?.('a[href="#theme-toggle"]');
+  const link=event.target.closest?.('a[href="#themeButton"]');
   if(!link)return;
   event.preventDefault();
   const next=document.documentElement.dataset.theme==='dark'?'light':'dark';
@@ -261,7 +261,6 @@ $('#year').textContent=new Date().getFullYear();renderPhrase();renderFilters();r
  },true);
 })();
 </script>
-<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js?v=20261126-compact-header"></script>
 <script src="https://vervenveda.com/assets/vnv-333-ticker.js"></script>
 <script src="https://vervenveda.com/assets/vnv-ticker-autopopulate.js" data-vnv-ticker-autopopulate></script>
 <script>
@@ -277,9 +276,13 @@ const greetingRoutes=[
  ["Willkommen · Deutsch","./apps/language-worlds/german/"],
  ["Добро пожаловать · Русский","./apps/language-worlds/russian/"]
 ];
-window.VNV_TICKER?.autoPopulate({label:"Polyglot · Welcome",ariaLabel:"Greetings and language pathways",links:greetingRoutes.map(([label,href])=>({label,href:new URL(href,document.baseURI).href}))});
+window.VNV_TICKER?.autoPopulate?.({before:".campus-breadcrumbs",label:"Polyglot · Welcome",ariaLabel:"Greetings and language pathways",links:greetingRoutes.map(([label,href])=>({label,href:new URL(href,document.baseURI).href}))});
 </script>
-<script>window.VNV_HEADER?.mount({title:"Khaemenes Academy",subtitle:"Linguistics & World Language Campus",icon:"K",home:"https://vervenveda.com/",actions:[]});</script>
+<script src="https://vervenveda.com/assets/vnv-header-autopopulate.js?v=2.2.0"></script>
+<script>window.VNV_HEADER?.mount?.({title:"Khaemenes Academy",subtitle:"Linguistics & World Language Campus",icon:"K",home:"https://vervenveda.com/",actions:[]});</script>
+<script id="polyglot-canonical-chrome-order">
+(()=>{"use strict";const ids=["vnv333NetworkTicker","vnvTickerAutoPopulate","vnvHeaderAutoPopulate"];function align(){window.VNV333Ticker?.mount?.();const anchor=document.querySelector("body > .campus-breadcrumbs");if(!anchor)return;for(const id of ids){const node=document.getElementById(id);if(node&&node!==anchor)document.body.insertBefore(node,anchor);}}align();if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",align,{once:true});})();
+</script>
 <script id="polyglot-class-tools-config">
 window.KhaemenesClassToolsConfigV1=Object.freeze({
  id:"polyglot-home",
