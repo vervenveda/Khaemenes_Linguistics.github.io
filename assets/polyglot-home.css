@@ -146,10 +146,10 @@ footer button{
   width:100%;
   min-height:46px;
   padding:11px 12px;
-  border:1px solid #cbbfa9;
+  border:1px solid #243038;
   border-radius:7px;
-  background:#fff8e9;
-  color:#243038;
+  background:#243038;
+  color:#fff8e9;
   font:400 16px/1.35 var(--sans);
   letter-spacing:.03em;
   text-transform:none;
@@ -157,7 +157,8 @@ footer button{
   transition:background .15s,border-color .15s,box-shadow .15s,transform .15s;
 }
 .language-route-card .button:hover{
-  background:#f1e5d1;
+  background:#35454d;
+  color:#fff8e9;
   border-color:#b79452;
   box-shadow:0 3px 11px rgba(20,31,34,.12);
   transform:translateY(-1px);
