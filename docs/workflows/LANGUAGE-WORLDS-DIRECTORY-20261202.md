@@ -1,0 +1,3 @@
+# Language Worlds switching directory
+
+Retain existing directory URL: French, German and Russian breadcrumbs refer to it; service worker precaches it. It overlaps Polyglot language matrix but is a useful optional language-switching hub, not required intermediate navigation. Reuse existing shared gateway stylesheet and card classes, eight original gateway URLs, two existing campus/Hall destinations, canonical chrome, six directory tools, full-width footer. Preserve attribution. Static checks: {"allOriginalDestinations":true,"eightCards":true,"sharedShell":true,"singleCSS":true,"footerOutside":true,"canonicalOrder":true,"bothTools":true}. No course or Polyglot routes changed. Browser, scroll, link and offline tests pending.
