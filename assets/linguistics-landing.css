@@ -30,19 +30,28 @@ body.linguistics-worlds.linguistics-language-directory{background:#f5f0e4;color:
 @media print{body.linguistics-worlds.linguistics-language-directory{background:white}.linguistics-language-directory main :is(header,section,footer){background:white;color:#252b2b;break-inside:avoid}.linguistics-language-directory main .linguistics-hero{background:white;color:#252b2b}}
 
 /* French gateway only: full-width canonical chrome and course-first presentation. */
-body.french-course-gateway{display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;margin:0;padding:0;width:100%}
-body.linguistics-worlds.linguistics-language-directory.french-course-gateway > main{flex:1 0 auto;width:100%;max-width:none;margin:0;padding:0 0 24px;text-align:center}
-.french-course-gateway main .linguistics-breadcrumb{padding:12px 16px;margin:0}
-body.linguistics-language-directory.french-course-gateway main > .linguistics-hero{width:100%;max-width:none;border-radius:0;margin:0;padding:55px 16px}
-body.linguistics-language-directory.french-course-gateway main > section{box-sizing:border-box;width:min(1040px,100%);max-width:1040px;margin:24px auto;padding:24px 16px;background:transparent;border:0;text-align:center}
-.french-course-gateway main h2{font-size:33px}
+body:is(.french-course-gateway,.language-course-gateway){display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;margin:0;padding:0;width:100%}
+body.linguistics-worlds.linguistics-language-directory:is(.french-course-gateway,.language-course-gateway) > main{flex:1 0 auto;width:100%;max-width:none;margin:0;padding:0 0 24px;text-align:center}
+:is(.french-course-gateway,.language-course-gateway) main .linguistics-breadcrumb{padding:12px 16px;margin:0}
+body.linguistics-language-directory:is(.french-course-gateway,.language-course-gateway) main > .linguistics-hero{width:100%;max-width:none;border-radius:0;margin:0;padding:55px 16px}
+body.linguistics-language-directory:is(.french-course-gateway,.language-course-gateway) main > section{box-sizing:border-box;width:min(1040px,100%);max-width:1040px;margin:24px auto;padding:24px 16px;background:transparent;border:0;text-align:center}
+:is(.french-course-gateway,.language-course-gateway) main h2{font-size:33px}
 .french-gateway-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:900px;margin:22px auto}
 .french-gateway-grid article{display:flex;flex-direction:column;align-items:center;gap:9px;padding:24px 16px;border:1px solid #c9bea8;border-radius:7px;background:#fffdf8;min-width:0}
 .french-gateway-grid h3{font:400 24px/1.3 Cinzel,Georgia,serif;margin:0}
 .french-gateway-grid p{font-size:16px;margin:0}
-.french-course-gateway main .french-door{display:flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;width:100%;max-width:280px;margin-top:auto;background:#243038;color:#fffdf8;border-radius:7px;text-decoration:none;font:400 16px/1.3 Nunito,Arial,sans-serif}
-body.linguistics-language-directory.french-course-gateway main > #french-about{width:min(760px,calc(100% - 32px));max-width:760px;background:#fffdf8;border:1px solid #c9bea8;border-radius:7px}
-body.french-course-gateway > .french-gateway-footer{flex-shrink:0;width:100%;box-sizing:border-box;margin:0;padding:24px 90px;background:#292827;color:#fffdf8;border-radius:0;text-align:center;font:400 16px/1.5 Nunito,Arial,sans-serif}
+:is(.french-course-gateway,.language-course-gateway) main .french-door{display:flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;width:100%;max-width:280px;margin-top:auto;background:#243038;color:#fffdf8;border-radius:7px;text-decoration:none;font:400 16px/1.3 Nunito,Arial,sans-serif}
+body.linguistics-language-directory:is(.french-course-gateway,.language-course-gateway) main > #french-about{width:min(760px,calc(100% - 32px));max-width:760px;background:#fffdf8;border:1px solid #c9bea8;border-radius:7px}
+body:is(.french-course-gateway,.language-course-gateway) > :is(.french-gateway-footer,.language-gateway-footer){flex-shrink:0;width:100%;box-sizing:border-box;margin:0;padding:24px 90px;background:#292827;color:#fffdf8;border-radius:0;text-align:center;font:400 16px/1.5 Nunito,Arial,sans-serif}
 .french-course-gateway #french-courses{scroll-margin-top:150px}
-@media screen{body.french-course-gateway > :is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate){position:sticky!important;flex:0 0 auto!important;align-self:stretch!important;box-sizing:border-box!important;width:100%!important;margin:0!important;max-width:none!important;left:0!important;right:0!important}body.french-course-gateway > #vnv333NetworkTicker{top:0!important}body.french-course-gateway > #vnvTickerAutoPopulate{top:var(--vnv-333-ticker-height,33px)!important}body.french-course-gateway > #vnvHeaderAutoPopulate{top:var(--vnv-header-top,66px)!important}}
-@media(max-width:650px){.french-gateway-grid{grid-template-columns:1fr}body.linguistics-language-directory.french-course-gateway main > section{margin:16px auto}}
+@media screen{body:is(.french-course-gateway,.language-course-gateway) > :is(#vnv333NetworkTicker,#vnvTickerAutoPopulate,#vnvHeaderAutoPopulate){position:sticky!important;flex:0 0 auto!important;align-self:stretch!important;box-sizing:border-box!important;width:100%!important;margin:0!important;max-width:none!important;left:0!important;right:0!important}body:is(.french-course-gateway,.language-course-gateway) > #vnv333NetworkTicker{top:0!important}body:is(.french-course-gateway,.language-course-gateway) > #vnvTickerAutoPopulate{top:var(--vnv-333-ticker-height,33px)!important}body:is(.french-course-gateway,.language-course-gateway) > #vnvHeaderAutoPopulate{top:var(--vnv-header-top,66px)!important}}
+@media(max-width:650px){.french-gateway-grid{grid-template-columns:1fr}body.linguistics-language-directory:is(.french-course-gateway,.language-course-gateway) main > section{margin:16px auto}}
+
+/* Language gateway directory cards retain every original link and lesson order. */
+body.linguistics-language-directory.language-course-gateway main .language-gateway-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:900px;margin:22px auto;padding:0;list-style:none}
+body.linguistics-language-directory.language-course-gateway main .language-gateway-links li{display:flex;align-items:stretch;min-width:0;margin:0;padding:16px;border:1px solid #c9bea8;border-radius:7px;background:#fffdf8}
+body.linguistics-language-directory.language-course-gateway main .language-gateway-links li a{display:flex;flex:1;align-items:center;justify-content:center;min-height:44px;padding:8px 12px;border-radius:7px;background:#243038;color:#fffdf8;text-decoration:none;font:400 16px/1.4 Nunito,Arial,sans-serif;text-align:center}
+body.linguistics-language-directory.language-course-gateway main .language-gateway-links li:last-child:nth-child(odd){grid-column:1/-1;width:calc((100% - 14px)/2);justify-self:center}
+body.linguistics-language-directory.language-course-gateway main > .language-gateway-about{width:min(760px,calc(100% - 32px));max-width:760px;background:#fffdf8;border:1px solid #c9bea8;border-radius:7px}
+.language-course-gateway main > section > p,.language-course-gateway main > section > small{display:block;max-width:900px;margin:12px auto;text-align:center}
+@media(max-width:650px){body.linguistics-language-directory.language-course-gateway main .language-gateway-links{grid-template-columns:1fr}body.linguistics-language-directory.language-course-gateway main .language-gateway-links li:last-child:nth-child(odd){width:100%}}
