@@ -27,8 +27,8 @@ main{width:min(840px,calc(100% - 28px));margin:24px auto 55px}.panel{padding:22p
 <section class="panel" aria-labelledby="newHeading">
 <h2 id="newHeading">Add vocabulary for review</h2>
 <div class="grid">
-<div class="field"><label for="word">Encountered word</label><input id="word" maxlength="120" autocomplete="off"></div>
-<div class="field"><label for="translation">Proposed translation or meaning</label><input id="translation" maxlength="500" autocomplete="off"></div>
+<div class="field"><label for="word">Encountered word or contextual text</label><input id="word" maxlength="4000" autocomplete="off"></div>
+<div class="field"><label for="translation">Proposed translation or meaning</label><input id="translation" maxlength="4000" autocomplete="off"></div>
 <div class="field"><label for="sourceLanguage">Source language code</label><input id="sourceLanguage" value="en" maxlength="24" autocomplete="off"></div>
 <div class="field"><label for="targetLanguage">Target language code</label><input id="targetLanguage" value="fr" maxlength="24" autocomplete="off"></div>
 </div>
@@ -37,12 +37,12 @@ main{width:min(840px,calc(100% - 28px));margin:24px auto 55px}.panel{padding:22p
 </section>
 <section class="panel" aria-labelledby="pageReviewHeading">
 <h2 id="pageReviewHeading">Import Page Translation Review Export</h2>
-<p class="muted">Open a VNV page vocabulary review export from this Mac. The file is parsed only in this browser session. Word candidates and contextual phrases remain unreviewed; nothing is encrypted or saved until you explicitly select a word, inspect all fields, and click Encrypt and Save to GitHub.</p>
+<p class="muted">Open a VNV page vocabulary review export from this Mac. The file is parsed only in this browser session. Word candidates and contextual phrases remain unreviewed; nothing is encrypted or saved until you explicitly select a candidate, inspect all fields, and click Encrypt and Save to GitHub.</p>
 <div class="field"><label for="pageReviewFile">Page review export JSON</label><input id="pageReviewFile" type="file" accept=".json,application/json" disabled></div>
 <div class="actions"><button id="clearPageReview" type="button" class="secondary" disabled>Clear Review Export</button></div>
 <p id="pageReviewStatus" role="status" aria-live="polite">Unlock and pair the local vault before opening a page review export.</p>
 <div id="pageReviewWords" aria-label="Unreviewed page word candidates"></div>
-<div id="pageReviewPhrases" aria-label="Contextual phrases retained for review preview only"></div>
+<div id="pageReviewPhrases" aria-label="Contextual translation candidates"></div>
 </section>
 <section class="panel" aria-labelledby="archiveHeading">
 <h2 id="archiveHeading">Import a Dictionary Word · Owner Review</h2>
@@ -86,6 +86,7 @@ async function unseal(blob,pass){if(blob===null)return {schema:NS,entries:[]};if
 async function hash(value){const digest=await crypto.subtle.digest("SHA-256",encoder.encode(JSON.stringify(value)));return [...new Uint8Array(digest)].map(x=>x.toString(16).padStart(2,"0")).join("")}
 function bridge(){const b=window.KhaemenesVocabularyGitHubBridge;if(!b||typeof b.status!=="function"||typeof b.get!=="function"||typeof b.put!=="function")throw Error("GitHub encrypted storage bridge is not configured. No data was stored.");return b}
 async function authorized(){const b=bridge(),r=await b.status({namespace:NS});if(r?.authenticated!==true||r?.authorized!==true||r?.repository!==REPOSITORY||r?.namespace!==NS||!r?.identity||typeof r.identity!=="string")throw Error("GitHub cloud authentication, repository scope, or authorization failed.");return {b,r}}
+function pairKey(from,to,source,translation){return JSON.stringify([from,to,source.normalize("NFC"),translation.normalize("NFC")])}
 function validLanguage(code){return /^[a-z]{2,8}(?:-[a-z0-9]{2,8})?$/.test(code)}
 function render(){const list=$("vocabularyList");list.replaceChildren();$("wordCount").textContent=collection.length+" retained vocabulary pairs";for(const e of collection.slice(-100).reverse()){const li=document.createElement("li");li.textContent=e.word+" → "+e.translation+" · "+e.sourceLanguage+" / "+e.targetLanguage+" · "+e.reviewStatus;list.append(li)}}
 function clearPageReview(){
@@ -104,17 +105,17 @@ async function connect(){if(busy)return;toggle(true);try{
 async function save(){if(busy||!connected)return;toggle(true);try{
  const {b,r}=await authorized();if(r.identity!==identity)throw Error("Authenticated identity changed. Save denied.");
  const word=$("word").value.trim(),translation=$("translation").value.trim(),sourceLanguage=$("sourceLanguage").value.trim().toLowerCase(),targetLanguage=$("targetLanguage").value.trim().toLowerCase();
- if(!word||!translation||word.length>120||translation.length>500||!validLanguage(sourceLanguage)||!validLanguage(targetLanguage))throw Error("Enter valid vocabulary and language codes.");
- const id=[sourceLanguage,targetLanguage,word.normalize("NFKC").toLowerCase()].join("|");
- if(collection.some(e=>[e.sourceLanguage,e.targetLanguage,e.word.normalize("NFKC").toLowerCase()].join("|")===id))throw Error("That vocabulary pair is already recorded.");
+ if(!word||!translation||word.length>4000||translation.length>4000||!validLanguage(sourceLanguage)||!validLanguage(targetLanguage))throw Error("Enter valid vocabulary and language codes.");
+ const id=pairKey(sourceLanguage,targetLanguage,word,translation);
+ if(collection.some(e=>pairKey(e.sourceLanguage,e.targetLanguage,e.word,e.translation)===id))throw Error("That vocabulary pair is already recorded.");
  if(collection.length>=MAX)throw Error("Vocabulary cloud capacity reached.");
- const next=[...collection,{word,translation,sourceLanguage,targetLanguage,reviewStatus:"unreviewed",provenance:selectedPageCandidate&&selectedPageCandidate.word===word&&selectedPageCandidate.translation===translation&&selectedPageCandidate.sourceLanguage===sourceLanguage&&selectedPageCandidate.targetLanguage===targetLanguage?"vnv-page-translation:unverified":selectedArchiveCandidate&&selectedArchiveCandidate.word===word&&selectedArchiveCandidate.translation===translation&&selectedArchiveCandidate.sourceLanguage===sourceLanguage&&selectedArchiveCandidate.targetLanguage===targetLanguage?"creative-spark-unified-dictionary:linguistics-reference":"manual-input",addedAt:new Date().toISOString()}];
+ const next=[...collection,{word,translation,sourceLanguage,targetLanguage,reviewStatus:"unreviewed",provenance:selectedPageCandidate&&selectedPageCandidate.word===word&&selectedPageCandidate.translation===translation&&selectedPageCandidate.sourceLanguage===sourceLanguage&&selectedPageCandidate.targetLanguage===targetLanguage?"vnv-page-translation:unverified":selectedArchiveCandidate&&selectedArchiveCandidate.word===word&&selectedArchiveCandidate.translation===translation&&selectedArchiveCandidate.sourceLanguage===sourceLanguage&&selectedArchiveCandidate.targetLanguage===targetLanguage?"creative-spark-unified-dictionary:linguistics-reference":"manual-input",addedAt:new Date().toISOString(),...(selectedPageCandidate&&selectedPageCandidate.word===word&&selectedPageCandidate.translation===translation&&selectedPageCandidate.sourceLanguage===sourceLanguage&&selectedPageCandidate.targetLanguage===targetLanguage?{category:selectedPageCandidate.category,sourcePage:selectedPageCandidate.sourcePage}: {})}];
  const blob=await seal({schema:NS,entries:next},secret),sha256=await hash(blob);
  const written=await b.put({namespace:NS,identity,expectedRevision:revision,blob,sha256});
  if(written?.authenticated!==true||written?.durable!==true||written?.namespace!==NS||written?.identity!==identity||written?.sha256!==sha256||!Number.isSafeInteger(written?.revision)||written.revision<=revision)throw Error("GitHub write receipt was not authenticated or durable.");
  const checked=await b.get({namespace:NS,identity});
  if(checked?.authenticated!==true||checked?.revision!==written.revision||checked?.identity!==identity||await hash(checked.blob)!==sha256)throw Error("GitHub ciphertext readback failed; save not verified.");
- collection=next;revision=written.revision;render();$("word").value="";$("translation").value="";selectedArchiveCandidate=null;selectedPageCandidate=null;status("New vocabulary encrypted and independently verified against GitHub readback.");
+ collection=next;revision=written.revision;render();renderPageReview();$("word").value="";$("translation").value="";selectedArchiveCandidate=null;selectedPageCandidate=null;status("New vocabulary encrypted and independently verified against GitHub readback.");
  }catch(e){status(e.message||"Save not confirmed.",true)}finally{toggle(false)}}
 function validPageReviewPath(value){
  return typeof value==="string"&&value.length<=220&&/^\/(?!\/)[A-Za-z0-9._/-]*$/.test(value)&&
@@ -126,45 +127,52 @@ function parsePageReview(raw){
  let obj;try{obj=JSON.parse(raw)}catch{throw Error("Page review export is not valid JSON.")}
  if(obj?.schema!=="vnv-page-vocabulary-review-v1"||obj.reviewStatus!=="unreviewed"||obj.approvedForVault!==false||!Array.isArray(obj.entries)||!obj.entries.length||obj.entries.length>900)throw Error("Page review export contract was not recognized.");
  const words=[],phrases=[],seen=new Set(),word=/^[\p{L}\p{M}'’-]+$/u;
- for(const r of obj.entries){
-  if(!r||r.from!=="en"||!validLanguage(String(r.to||"").toLowerCase())||r.status!=="unreviewed-page-translation"||r.sourceType!=="public-rendered-text"||
-   typeof r.source!=="string"||typeof r.translation!=="string"||r.source.length<2||r.translation.length<2||r.source.length>280||r.translation.length>280||
-   r.source!==r.source.trim()||r.translation!==r.translation.trim()||r.source===r.translation||!validPageReviewPath(r.page)||
-   /(?:https?:\/\/|www\.|@|\b\d{5,}\b|[\u0000-\u001f\u007f])/i.test(r.source+r.translation))throw Error("Page review export contains a candidate outside the public translation contract.");
-  const single=word.test(r.source)&&word.test(r.translation),kind=single?"word-candidate":"contextual-phrase";
-  if(r.kind!==kind)throw Error("Page review candidate classification mismatch.");
-  const id=["en",String(r.to).toLowerCase(),r.source.normalize("NFKC").toLowerCase()].join("|");
-  if(seen.has(id))throw Error("Page review export contains a duplicate candidate.");
+ const safeText=v=>typeof v==="string"&&v.length>=2&&v.length<=4000&&v===v.trim()&&!/(?:https?:\/\/|www\.|@|\b\d{5,}\b|[\u0000-\u001f\u007f])/i.test(v);
+ function add(r,t,page,category){
+  if(!safeText(r.source)||!safeText(t)||r.source===t||!validPageReviewPath(page))throw Error("Page review export contains a candidate outside the public translation contract.");
+  const single=word.test(r.source)&&word.test(t),kind=single?"word-candidate":"contextual-phrase";
+  const id=pairKey("en",r.to.toLowerCase(),r.source,t);
+  if(seen.has(id))return;
+  if(seen.size>=8100)throw Error("Too many candidate alternatives.");
   seen.add(id);
-  const row=Object.freeze({word:r.source,translation:r.translation,sourceLanguage:"en",targetLanguage:String(r.to).toLowerCase(),reviewStatus:"unreviewed",provenance:"vnv-page-translation:unverified",sourcePage:r.page,kind});
+  const level=single?"word":(["phrase","sentence","paragraph"].includes(category)?category:"phrase");
+  const row=Object.freeze({word:r.source,translation:t,sourceLanguage:"en",targetLanguage:r.to.toLowerCase(),reviewStatus:"unreviewed",provenance:"vnv-page-translation:unverified",sourcePage:page,kind,category:level});
   (single?words:phrases).push(row);
+ }
+ for(const r of obj.entries){
+  if(!r||r.from!=="en"||typeof r.to!=="string"||!validLanguage(r.to.toLowerCase())||r.status!=="unreviewed-page-translation"||r.sourceType!=="public-rendered-text"||!["word-candidate","contextual-phrase"].includes(r.kind))throw Error("Page review export contract was not recognized.");
+  add(r,r.translation,r.page,r.category);
+  if(r.alternatives!==undefined){
+   if(!Array.isArray(r.alternatives)||r.alternatives.length>8)throw Error("Invalid candidate alternatives.");
+   for(const v of r.alternatives){
+    if(!v||v.status!=="unreviewed-page-translation")throw Error("Invalid alternative status.");
+    add(r,v.translation,v.page,r.category);
+   }
+  }
  }
  return Object.freeze({words:Object.freeze(words),phrases:Object.freeze(phrases)});
 }
 function renderPageReview(){
  $("pageReviewWords").replaceChildren();$("pageReviewPhrases").replaceChildren();
  if(!pageReview)return;
- const existing=new Set(collection.map(e=>[e.sourceLanguage,e.targetLanguage,e.word.normalize("NFKC").toLowerCase()].join("|")));
- const heading=document.createElement("p");heading.textContent=pageReview.words.length+" word candidate(s) ready for owner review.";
- $("pageReviewWords").append(heading);
- for(const row of pageReview.words){
-  const id=[row.sourceLanguage,row.targetLanguage,row.word.normalize("NFKC").toLowerCase()].join("|");
-  const wrapper=document.createElement("div");wrapper.className="panel";
-  const description=document.createElement("p");description.textContent=row.word+" → "+row.translation+" · "+row.sourceLanguage+" / "+row.targetLanguage+" · Unreviewed";
-  const source=document.createElement("small");source.textContent="Observed on public page: "+row.sourcePage;
-  const choose=document.createElement("button");choose.type="button";choose.textContent=existing.has(id)?"Already in encrypted collection":"Select this candidate for review";choose.disabled=existing.has(id);
-  choose.addEventListener("click",()=>{
-   selectedArchiveCandidate=null;selectedPageCandidate=row;
-   $("word").value=row.word;$("translation").value=row.translation;$("sourceLanguage").value=row.sourceLanguage;$("targetLanguage").value=row.targetLanguage;
-   $("pageReviewStatus").textContent="Candidate selected but NOT saved. Review all four fields, then explicitly click Encrypt and Save to GitHub.";
-   $("word").focus();
-  });
-  wrapper.append(description,source,document.createElement("br"),choose);$("pageReviewWords").append(wrapper);
- }
- if(pageReview.phrases.length){
-  const h=document.createElement("p");h.textContent=pageReview.phrases.length+" contextual phrase(s) are shown for review only and cannot be stored in the vocabulary namespace.";
-  $("pageReviewPhrases").append(h);
-  for(const row of pageReview.phrases.slice(0,50)){const p=document.createElement("p");p.textContent=row.word+" → "+row.translation+" · "+row.targetLanguage+" · "+row.sourcePage;$("pageReviewPhrases").append(p)}
+ const existing=new Set(collection.map(e=>pairKey(e.sourceLanguage,e.targetLanguage,e.word,e.translation)));
+ for(const [container,items,label] of [[$("pageReviewWords"),pageReview.words,"word"],[$("pageReviewPhrases"),pageReview.phrases,"contextual"]]){
+  const heading=document.createElement("p");heading.textContent=items.length+" "+label+" candidate(s) ready for owner review.";container.append(heading);
+  for(const row of items.slice(0,100)){
+   const id=pairKey(row.sourceLanguage,row.targetLanguage,row.word,row.translation);
+   const wrapper=document.createElement("div");wrapper.className="panel";
+   const description=document.createElement("p");description.textContent=row.word+" → "+row.translation+" · "+row.category+" · "+row.targetLanguage+" · Unreviewed";
+   const source=document.createElement("small");source.textContent="Observed on public page: "+row.sourcePage;
+   const choose=document.createElement("button");choose.type="button";choose.textContent=existing.has(id)?"Already in encrypted collection":"Select this candidate for review";choose.disabled=existing.has(id);
+   choose.addEventListener("click",()=>{
+    selectedArchiveCandidate=null;selectedPageCandidate=row;
+    $("word").value=row.word;$("translation").value=row.translation;$("sourceLanguage").value=row.sourceLanguage;$("targetLanguage").value=row.targetLanguage;
+    $("pageReviewStatus").textContent="Candidate selected but NOT saved. Review all four fields, then explicitly click Encrypt and Save to GitHub.";
+    $("word").focus();
+   });
+   wrapper.append(description,source,document.createElement("br"),choose);container.append(wrapper);
+  }
+  if(items.length>100){const note=document.createElement("p");note.textContent="Showing first 100 candidates. Split large review exports into smaller files to inspect the remainder.";container.append(note)}
  }
 }
 async function openPageReview(file){
