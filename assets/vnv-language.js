@@ -4,6 +4,8 @@
  * Page-local learner responses and admin inputs are excluded from remote translation.
  * Content remains English when no verified translation is available. */
 (()=>{"use strict";
+if(window.VNVLanguage)return;
+const RELEASE="20261202-universal-rc5";
 const CODES=["en","es","fr","ar","zh","de","ru","pt","hi","ja","ko","it","bn"];
 // Optional repo/page-specific audited language pack. No learner records or runtime data included.
 const PAGE_PACK=window.VNV_I18N_PAGE_PACK||{};
@@ -27,6 +29,9 @@ let coverageScheduled=false;
 // Historical draft storage is left untouched, but no longer read or written by this engine.
 const SESSION_TRANSLATION_KEY="vnv_public_translation_consent_v1";
 let translationsCache=Object.create(null);
+const draftProviders=new Map();
+const providerMetrics={browserAttempts:0,browserSuccess:0,myMemoryRequests:0,myMemorySuccess:0,failedPhrases:0};
+const importedPublicPairs=new Map();
 let translationBusy=false,translationStop=false,translationGeneration=0;
 const publicSources=new WeakMap();
 const PAGE_PRIVATE_SELECTOR="form,[contenteditable],[data-private],[data-learner],[data-student],[data-account],[data-i18n-no-online],#adminGate,[autocomplete],dialog,[role='dialog'],[data-vnv-no-dictionary]";
@@ -49,26 +54,151 @@ function requestOnlineConsent(){
 }
 function cacheKey(src,code){return code+"|"+src}
 function cachedTranslation(src,code){return translationsCache[cacheKey(src,code)]||null}
-function cacheTranslation(src,code,value){
+function cacheTranslation(src,code,value,provider){
  if(!value||!value.trim())return;
  translationsCache[cacheKey(src,code)]=value;
+ draftProviders.set(cacheKey(src,code),provider);
  const all=Object.entries(translationsCache);if(all.length>600)translationsCache=Object.assign(Object.create(null),Object.fromEntries(all.slice(-400)));
 }
+const PAGE_PAIRS_KEY="vnv_page_dictionary_candidates_v1";
+const PAGE_PAIRS_MAX=900, PAGE_PAIR_LENGTH=4000, PAGE_VARIANTS_MAX=8;
+const candidateSeen=new WeakMap(), candidatePending=new Map();
+let candidateFlushScheduled=false;
+const candidateStats={accepted:0,saved:0,withheld:0,storageFailures:0,capacityBlocked:0,conflicts:0};
+const sensitiveCandidate=s=>/(?:https?:\/\/|www\.|@|\b\d{5,}\b)/i.test(s);
+function lexicalCategory(text){
+ if(/^[\p{L}\p{M}’'-]+$/u.test(text))return "word";
+ if((text.match(/[.!?。！？](?=\s|$)/g)||[]).length>1)return "paragraph";
+ if(/[.!?。！？]$/.test(text))return "sentence";
+ return "phrase";
+}
+function candidateDomain(el){
+ const allowed=["navigation","education","research","science","mathematics","arts","health","civic","environment","service","technology","general"];
+ const value=el.getAttribute("data-i18n-domain")||"general";
+ return allowed.includes(value)?value:"general";
+}
+function rememberPagePair(source,translated,element,field="text"){
+ if(lang==="en"||!eligiblePublicSource(element,source,field))return;
+ const a=normalize(source),b=normalize(translated);
+ if(a.length<2||b.length<2||a===b||a.length>PAGE_PAIR_LENGTH||b.length>PAGE_PAIR_LENGTH||sensitiveCandidate(a)||sensitiveCandidate(b)){candidateStats.withheld++;return}
+ const k=lang+"|"+a, signature=field+"|"+k+"|"+b;
+ let seen=candidateSeen.get(element);
+ if(!seen){seen=new Set();candidateSeen.set(element,seen)}
+ if(seen.has(signature))return;
+ seen.add(signature);
+ if(importedPublicDraft(a)===b&&!retainedPublicDraft(a)){candidateStats.withheld++;return} // session imports must not silently persist
+ const category=lexicalCategory(a),evidence=translationEvidence(a,true);
+ const provider=evidence==="machine-or-browser-cache"?(retainedPublicDraft(a)===b?"retained-public-draft":draftProviders.get(cacheKey(a,lang))||"machine-unspecified"):evidence;
+ const domain=candidateDomain(element),page=location.pathname.slice(0,220);
+ const row={source:a,translation:b,from:"en",to:lang,kind:category==="word"?"word-candidate":"contextual-phrase",category,domain,status:"unreviewed-page-translation",page,sourceType:"public-rendered-text",field,evidence,provider,savedAt:new Date().toISOString(),occurrences:1};
+ const pendingKey=JSON.stringify([k,b,domain,field,provider]);
+ const pending=candidatePending.get(pendingKey);
+ if(pending)pending.occurrences++;
+ else candidatePending.set(pendingKey,row);
+ candidateStats.accepted++;
+ if(!candidateFlushScheduled){candidateFlushScheduled=true;queueMicrotask(flushPageCandidates)}
+}
+function flushPageCandidates(){
+ candidateFlushScheduled=false;if(!candidatePending.size)return;
+ try{
+  const raw=localStorage.getItem(PAGE_PAIRS_KEY),rows=raw===null?{}:JSON.parse(raw);
+  if(!rows||typeof rows!=="object"||Array.isArray(rows))throw Error("Invalid existing candidate store");
+  let count=Object.keys(rows).length, changed=false;
+  for(const [pendingKey,row] of candidatePending){
+   const k=row.to+"|"+row.source,existing=Object.prototype.hasOwnProperty.call(rows,k)?rows[k]:null;
+   if(existing){
+    if(existing.source!==row.source||existing.from!==row.from||existing.to!==row.to||existing.status!=="unreviewed-page-translation"){candidateStats.withheld++;candidatePending.delete(pendingKey);continue}
+    const next={...existing};
+    if(existing.translation===row.translation){
+     next.occurrences=(Number.isSafeInteger(existing.occurrences)&&existing.occurrences>=1?existing.occurrences:1)+row.occurrences;
+     for(const key of ["category","domain","field","evidence","provider"])if(next[key]===undefined)next[key]=row[key];
+     next.lastSeenAt=row.savedAt;
+    }else{
+     const variants=Array.isArray(existing.alternatives)?existing.alternatives.slice():[];
+     const pos=variants.findIndex(x=>x?.translation===row.translation);
+     if(pos>=0)variants[pos]={...variants[pos],occurrences:(Number.isSafeInteger(variants[pos].occurrences)?variants[pos].occurrences:1)+row.occurrences,lastSeenAt:row.savedAt};
+     else if(variants.length<PAGE_VARIANTS_MAX)variants.push({translation:row.translation,evidence:row.evidence,provider:row.provider,domain:row.domain,field:row.field,page:row.page,occurrences:row.occurrences,savedAt:row.savedAt,status:"unreviewed-page-translation"});
+     else{candidateStats.capacityBlocked++;continue}
+     next.alternatives=variants;next.conflict=true;candidateStats.conflicts++;
+    }
+    rows[k]=next;
+   }else{
+    if(count>=PAGE_PAIRS_MAX){candidateStats.capacityBlocked++;continue}
+    rows[k]=row;count++;
+   }
+   changed=true;
+  }
+  if(changed){localStorage.setItem(PAGE_PAIRS_KEY,JSON.stringify(rows));candidateStats.saved+=candidatePending.size}
+  candidatePending.clear();
+ }catch{candidateStats.storageFailures++;candidatePending.clear()}
+}
+function vocabularyCaptureStatus(){return {...candidateStats,pending:candidatePending.size,limit:PAGE_PAIRS_MAX,maxAlternatives:PAGE_VARIANTS_MAX}}
 function shouldTranslateText(src){return /[\p{L}]/u.test(src) && src.length>=2}
+function sourceDictionaryDraft(source,hit){
+ if(!hit||hit.verified!==false||typeof hit.translation!=="string"||!hit.translation.trim())return null;
+ if(!["sovereign-preschool-dictionary","sovereign-campus-draft"].includes(hit.source))return null;
+ if(hit.source==="sovereign-preschool-dictionary"&&!/^[\p{L}\p{M}’'-]+$/u.test(source))return null;
+ return hit.translation;
+}
+function retainedPublicDraft(source){
+ try{
+  const rows=JSON.parse(localStorage.getItem(PAGE_PAIRS_KEY)||"{}"),row=rows?.[lang+"|"+source];
+  if(!row||row.source!==source||row.from!=="en"||row.to!==lang||row.status!=="unreviewed-page-translation"||row.sourceType!=="public-rendered-text"||row.conflict||row.alternatives?.length)return null;
+  if(!["mymemory","browser-translator","curated-public-copy","locally-reviewed","unreviewed-source-draft","composed-interface"].includes(row.provider))return null;
+  if(typeof row.translation!=="string"||!row.translation.trim()||row.translation.length>4000||sensitiveCandidate(source)||sensitiveCandidate(row.translation))return null;
+  return row.translation;
+ }catch{return null}
+}
+function portableCandidate(row){
+ if(!row||row.from!=="en"||!CODES.includes(row.to)||row.to==="en"||row.status!=="unreviewed-page-translation"||row.sourceType!=="public-rendered-text"||row.conflict||row.alternatives?.length)return false;
+ if(!["mymemory","browser-translator","curated-public-copy","locally-reviewed","unreviewed-source-draft","composed-interface"].includes(row.provider))return false;
+ return [row.source,row.translation].every(v=>typeof v==="string"&&v.length>=2&&v.length<=4000&&v===normalize(v)&&!sensitiveCandidate(v)&&!/[\u0000-\u001f\u007f]/.test(v))&&row.source!==row.translation;
+}
+function publicVocabularyPack(){
+ const entries=[];
+ try{
+  const rows=JSON.parse(localStorage.getItem(PAGE_PAIRS_KEY)||"{}");
+  for(const row of Object.values(rows)){if(portableCandidate(row))entries.push({from:"en",to:row.to,source:row.source,translation:row.translation,provider:row.provider,status:"unreviewed-page-translation",sourceType:"public-rendered-text"});}
+ }catch{}
+ return {schema:"vnv-public-phrase-pack-v1",release:RELEASE,reviewStatus:"unreviewed",entries};
+}
+function importPublicVocabularyPack(pack){
+ if(!pack||pack.schema!=="vnv-public-phrase-pack-v1"||pack.reviewStatus!=="unreviewed"||!Array.isArray(pack.entries)||pack.entries.length>900||pack.entries.some(row=>!portableCandidate(row)))return {ok:false,reason:"Invalid or oversized public phrase pack"};
+ const next=new Map(importedPublicPairs);
+ for(const row of pack.entries){
+  const key=cacheKey(row.source,row.to),old=next.get(key);
+  if(old===null)continue;
+  if(old&&old!==row.translation)next.set(key,null);
+  else next.set(key,row.translation);
+ }
+ if(next.size>900)return {ok:false,reason:"Session pack capacity exceeded"};
+ importedPublicPairs.clear();for(const [k,v] of next)importedPublicPairs.set(k,v);
+ translateTree(document.body);translatePageTitle();updateCoverage();
+ return {ok:true,entries:next.size,conflicts:[...next.values()].filter(v=>v===null).length,persistent:false};
+}
+function importedPublicDraft(source){
+ const key=cacheKey(source,lang),value=importedPublicPairs.get(key);
+ if(typeof value!=="string")return null;
+ try{const row=JSON.parse(localStorage.getItem(PAGE_PAIRS_KEY)||"{}")?.[lang+"|"+source];if(row&&(row.conflict||row.alternatives?.length||row.translation!==value))return null}catch{return null}
+ return value;
+}
 function translationEvidence(source,allowDraft=false){
  if(lang==="en")return "source-language";
  const hit=window.KhaemenesSovereignTranslate?.lookupLocal?.({from:"en",to:lang,text:source});
  if(hit?.verified===true&&hit.translation)return "locally-reviewed";
  const idx=CODES.indexOf(lang),row=MAP.get(source);
- if(EXPANDED_PHRASES[source]?.[lang]||(row&&idx<7&&row[idx])||(idx>=7&&EXTENDED[source]?.[idx-7])||TITLE_TRANSLATIONS[source]?.[lang]||REVIEWED_PUBLIC_COPY[source]?.[lang])return "curated-public-copy";
+ if(PAGE_PACK[source]?.[lang]||EXPANDED_PHRASES[source]?.[lang]||(row&&idx<7&&row[idx])||(idx>=7&&EXTENDED[source]?.[idx-7])||TITLE_TRANSLATIONS[source]?.[lang]||REVIEWED_PUBLIC_COPY[source]?.[lang])return "curated-public-copy";
  if(/^Open (.+)$/.test(source)&&EXPANDED_PHRASES.Open?.[lang]&&translate(source))return "composed-interface";
- if(allowDraft&&cachedTranslation(source,lang))return "machine-or-browser-cache";
+ if(allowDraft&&!CURATED_ONLY&&sourceDictionaryDraft(source,hit))return "unreviewed-source-draft";
+ if(allowDraft&&!CURATED_ONLY&&(retainedPublicDraft(source)||cachedTranslation(source,lang)))return "machine-or-browser-cache";
+ if(allowDraft&&!CURATED_ONLY&&importedPublicDraft(source))return "unreviewed-source-draft";
  return "untranslated";
 }
 function coverage(){
+ const eligibleEvidence=Object.create(null);let eligibleTotal=0;
  const missing=new Set();let total=0,covered=0;
  const evidence={"source-language":0,"locally-reviewed":0,"curated-public-copy":0,"composed-interface":0,"unreviewed-source-draft":0,"machine-or-browser-cache":0,"untranslated":0};
- function count(source,eligible){const type=translationEvidence(source,eligible);total++;evidence[type]++;if(type==="untranslated"){if(eligible)missing.add(source)}else covered++;}
+ function count(source,eligible){const type=translationEvidence(source,eligible);if(eligible){eligibleTotal++;eligibleEvidence[type]=(eligibleEvidence[type]||0)+1;}total++;evidence[type]++;if(type==="untranslated"){if(eligible)missing.add(source)}else covered++;}
 
  const walk=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);let n;
  while((n=walk.nextNode())){if(!n.parentElement||ignored(n.parentElement))continue;
@@ -86,9 +216,9 @@ function coverage(){
   }
  }
  if(shouldTranslateText(titleState.source)){
-  total++;if(lang==="en"||translate(titleState.source))covered++;
+  count(titleState.source,false);
  }
- return {language:lang,total,translated:covered,missing:missing.size,evidence,coverageMeaning:"Source-string lookup categories; missing list and samples contain only explicitly marked static public phrases, not private or dynamic content.",samples:[...missing].slice(0,20),untranslated:[...missing]};
+ return {language:lang,total,translated:covered,missing:missing.size,evidence,eligibleTotal,eligibleEvidence,coverageMeaning:"Source-string lookup categories; missing list and samples contain only explicitly marked static public phrases, not private or dynamic content.",samples:[...missing].slice(0,20),untranslated:[...missing]};
 }
 function updateCoverage(){
  const c=coverage(),labels=CONTROL_LABELS[lang]||CONTROL_LABELS.en;
@@ -96,12 +226,14 @@ function updateCoverage(){
   // Show provenance rather than suggesting every available phrase is independently verified.
   const e=c.evidence;
   const drafts=e["unreviewed-source-draft"]+e["machine-or-browser-cache"];
-  el.textContent=lang==="en"?labels[3]:
+  const message=lang==="en"?labels[3]:
    `${Math.round(100*c.translated/Math.max(c.total,1))}% available · ${e["locally-reviewed"]} reviewed · ${e["curated-public-copy"]} curated · ${drafts} drafts · ${e.untranslated} untranslated`;
-  el.title="Source-string matches, not a human accuracy score. Composed interface: "+e["composed-interface"]+
+  if(el.textContent!==message)el.textContent=message;
+  const hint="Source-string matches, not a human accuracy score. Composed interface: "+e["composed-interface"]+
    "; unreviewed source: "+e["unreviewed-source-draft"]+"; machine/browser cache: "+e["machine-or-browser-cache"]+
    "; original language: "+e["source-language"]+". Export Translation audit for full details.";
-  el.lang="en";el.dir="ltr";
+  if(el.title!==hint)el.title=hint;
+  if(el.lang!=="en")el.lang="en";if(el.dir!=="ltr")el.dir="ltr";
  }
 }
 function scheduleCoverage(){
@@ -109,12 +241,30 @@ function scheduleCoverage(){
  coverageScheduled=true;
  requestAnimationFrame(()=>{coverageScheduled=false;updateCoverage()});
 }
+function independenceMetrics(){
+ const c=coverage(),e=c.eligibleEvidence,local=(e["locally-reviewed"]||0)+(e["curated-public-copy"]||0)+(e["composed-interface"]||0)+(e["unreviewed-source-draft"]||0);
+ return {release:RELEASE,language:lang,eligibleOccurrences:c.eligibleTotal,eligibleEvidence:{...e},localResourceOccurrences:local,cachedDraftOccurrences:e["machine-or-browser-cache"]||0,untranslatedOccurrences:e.untranslated||0,localResourcePercent:lang==="en"||!c.eligibleTotal?null:Math.round(100*local/c.eligibleTotal),providerSession:{...providerMetrics},scope:"Current document static eligible occurrences and current-session provider activity; not ecosystem-wide or translation accuracy"};
+}
 function exportTranslationAudit(){
- const report={version:1,page:location.pathname,language:lang,generatedAt:new Date().toISOString(),...coverage()};
+ const report={version:1,page:location.pathname,language:lang,generatedAt:new Date().toISOString(),...coverage(),independence:independenceMetrics(),vocabularyCapture:vocabularyCaptureStatus()};
  const blob=new Blob([JSON.stringify(report,null,2)],{type:"application/json"});
  const url=URL.createObjectURL(blob),a=document.createElement("a");
  a.download="translation-coverage-"+lang+".json";a.href=url;
  document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);
+}
+function openVocabularyPackControls(){
+ if(document.getElementById("vnv-public-pack-dialog"))return;
+ const dialog=document.createElement("dialog");dialog.id="vnv-public-pack-dialog";dialog.setAttribute("data-i18n-ignore","");dialog.setAttribute("aria-label","Public vocabulary packs");
+ dialog.style.cssText="max-width:min(440px,90vw);padding:20px;border:1px solid #928674;border-radius:7px;background:#fff8e9;color:#252b2b;font:16px/1.5 system-ui";
+ const heading=document.createElement("h2");heading.textContent="Public vocabulary packs";heading.style.cssText="font-size:20px;margin:0 0 10px";
+ const note=document.createElement("p");note.textContent="Export eligible public draft pairs, or import a pack for this session only. Imported pairs are not approved or automatically stored.";
+ const status=document.createElement("p");status.setAttribute("role","status");
+ const button=(label,action)=>{const b=document.createElement("button");b.type="button";b.textContent=label;b.style.cssText="background:#252b2b;color:#fff8e9;border:0;border-radius:7px;padding:8px 12px;margin:4px;font:inherit";b.addEventListener("click",action);return b};
+ const input=document.createElement("input");input.type="file";input.accept=".json,application/json";input.setAttribute("aria-label","Import public vocabulary JSON");
+ input.addEventListener("change",async()=>{try{const file=input.files?.[0];if(!file)return;if(file.size>8*1024*1024)throw Error("Pack exceeds 8 MiB");const result=importPublicVocabularyPack(JSON.parse(await file.text()));status.textContent=result.ok?result.entries+" session entries · "+result.conflicts+" withheld conflicts":result.reason;}catch{status.textContent="Invalid or unreadable vocabulary pack."}finally{input.value=""}});
+ const download=button("Export pack",()=>{const pack=publicVocabularyPack();const blob=new Blob([JSON.stringify(pack,null,2)],{type:"application/json"});const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="vnv-public-phrase-pack.json";dialog.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);status.textContent=pack.entries.length+" draft pairs exported."});
+ const close=button("Close",()=>dialog.close());
+ dialog.append(heading,note,download,input,status,close);document.body.append(dialog);dialog.addEventListener("close",()=>dialog.remove(),{once:true});dialog.showModal();
 }
 function addCoverageControl(wrap){
  const progress=document.createElement("span");progress.dataset.vnvCoverage="1";progress.setAttribute("role","status");progress.setAttribute("data-i18n-ignore","");progress.style.cssText="font-size:11px;line-height:1.4;color:#544f42;white-space:normal;max-width:165px";
@@ -128,7 +278,8 @@ function addCoverageControl(wrap){
  audit.addEventListener("click",exportTranslationAudit);
  if(OFFLINE_ONLY){btn.title="Translate using an installed on-device browser model only";btn.textContent="On-device translation"}
  if(CURATED_ONLY)btn.hidden=true;
- wrap.append(progress,btn,audit);
+ const packs=document.createElement("button");packs.type="button";packs.className="vnv-translation-audit vnv-pack-control";packs.textContent="Packs";packs.setAttribute("data-i18n-ignore","");packs.setAttribute("aria-label","Public vocabulary packs");packs.addEventListener("click",openVocabularyPackControls);
+ wrap.append(progress,btn,audit,packs);
 }
 async function localTranslator(target){
  const api=window.Translator;
@@ -144,9 +295,10 @@ async function onlineTranslate(src,target){
    if((part+" "+word).length>380&&part){pieces.push(part);part=word}else part+=(part?" ":"")+word;
   }
   if(part)pieces.push(part);
-  for(const piece of pieces)parts.push(await onlineTranslate(piece,target));
+  for(const piece of pieces){if(piece.length>410)throw Error("Public phrase contains an oversized token");parts.push(await onlineTranslate(piece,target));}
   return parts.join(" ");
  }
+ providerMetrics.myMemoryRequests++;
  const query=new URL("https://api.mymemory.translated.net/get");
  query.searchParams.set("q",src);query.searchParams.set("langpair","en|"+target);
  const response=await fetch(query.href,{method:"GET",credentials:"omit",referrerPolicy:"no-referrer",cache:"no-store"});
@@ -188,13 +340,14 @@ async function completeMissingTranslations(){
   for(const text of remaining){
    if(target!==lang||translationStop||generation!==translationGeneration)break;
    const stillPublic=()=>originals.get(text).some(({el,key})=>eligiblePublicSource(el,text,key)&&normalize(key==="text"?el.textContent:el.getAttribute(key))===text);
-   if(!stillPublic())continue;
+   if(!stillPublic()||translate(text,true))continue;
    try{
+    if(!useOnline)providerMetrics.browserAttempts++;
     const value=useOnline?await onlineTranslate(text,target):await machine.translate(text);
     if(target!==lang||translationStop||generation!==translationGeneration||!stillPublic())break;
-    if(value&&value.trim()&&normalize(value)!==text)cacheTranslation(text,target,value.trim());
-    else failed++;
-   }catch{failed++}
+    if(value&&value.trim()&&normalize(value)!==text){cacheTranslation(text,target,value.trim(),useOnline?"mymemory":"browser-translator");if(useOnline)providerMetrics.myMemorySuccess++;else providerMetrics.browserSuccess++;}
+    else{failed++;providerMetrics.failedPhrases++;}
+   }catch{failed++;providerMetrics.failedPhrases++;}
    done++;if(done%3===0||done===remaining.length){translateTree(document.body);updateProgress(`${done}/${remaining.length} checked · ${failed} unavailable`)}
    if(useOnline)await new Promise(r=>setTimeout(r,260));
   }
@@ -229,7 +382,8 @@ function translate(s,allowDraft=false){
   const match=source.match(/^Open (.+)$/);
   if(match&&EXPANDED_PHRASES.Open?.[lang])return EXPANDED_PHRASES.Open[lang]+" "+(translate(match[1])||match[1]);
  }
- return allowDraft?cachedTranslation(source,lang):null;
+ if(!allowDraft||CURATED_ONLY)return null;
+ return sourceDictionaryDraft(source,sovereign)||retainedPublicDraft(source)||cachedTranslation(source,lang)||importedPublicDraft(source)||null;
 }
 function ignored(el){
  return !!(el&&el.closest("script,style,noscript,svg,math,code,pre,textarea,select,option,form,[lang]:not(html):not([lang=en]),[contenteditable],#adminGate,[data-private],[data-student],[data-learner],[data-i18n-ignore],[data-account],[data-i18n-no-online],[data-vnv-no-dictionary],[autocomplete],dialog,[role='dialog'],.world-ribbon,.phrase-main,.phrase-translation,.phrase-language"));
@@ -241,7 +395,8 @@ function textTranslate(n){
  if(base===undefined||n.nodeValue!==lastRendered.get(n)){base=n.nodeValue;original.set(n,base)}
  const phrase=normalize(base);if(!phrase)return;
  const replacement=translate(phrase,eligiblePublicSource(parent,phrase));
- const value=replacement?base.replace(phrase,replacement):base;
+ const value=lang==="en"||!replacement?base:base.match(/^\s*/)[0]+replacement+base.match(/\s*$/)[0];
+ if(replacement&&lang!=="en"&&replacement!==phrase)rememberPagePair(phrase,replacement,parent);
  if(n.nodeValue!==value)n.nodeValue=value;
  lastRendered.set(n,value);
 }
@@ -253,6 +408,7 @@ function attrsTranslate(el){
   const current=el.getAttribute(key);if(current===null)continue;
   if(!(key in base)||current!==recent[key])base[key]=current;
   const replacement=translate(base[key],eligiblePublicSource(el,base[key],key)),next=replacement||base[key];
+  if(replacement&&lang!=="en"&&replacement!==normalize(base[key]))rememberPagePair(base[key],replacement,el,key);
   if(current!==next)el.setAttribute(key,next);
   recent[key]=next;
  }
@@ -290,56 +446,295 @@ body > #vnv-language-switch{display:flex;width:max-content;max-width:calc(100% -
 #vnv-language-select:focus-visible{outline:3px solid #b48b45;outline-offset:2px}
 html[dir="rtl"] #vnv-language-switch,html[dir="rtl"] #vnv-language-switch-drawer{direction:rtl}
 .vnv-translate-complete,.vnv-translation-audit{padding:6px 9px;border:1px solid #a89a79;border-radius:7px;background:#f5f0e4;color:#14261c;cursor:pointer;font:inherit;font-size:11px}.vnv-translate-complete:disabled{opacity:.6;cursor:wait}
-/* Linguistics-owned page translation controls: cream and charcoal. */
-#vnv-language-switch :is(.vnv-translate-complete,.vnv-translation-audit),
-#vnv-language-switch-drawer :is(.vnv-translate-complete,.vnv-translation-audit),
+/* Compact parchment language rail, preserving all translation functions. */
+#vnv-language-switch{
+  gap:6px;padding:6px 10px;margin:7px auto;
+  border-color:rgba(87,74,48,.18);background:rgba(255,253,248,.88);
+  box-shadow:0 2px 12px rgba(40,45,35,.045);
+  font-size:11px;line-height:1.35;
+}
+body > #vnv-language-switch{
+  min-height:40px;width:fit-content;max-width:calc(100% - 20px);
+  margin:8px auto 10px;
+}
+#vnv-language-select{
+  min-height:40px;min-width:104px;max-width:155px;
+  padding:5px 8px;border-color:rgba(87,74,48,.26);background:#fffdf9;
+}
+#vnv-language-switch .vnv-translate-complete,
+#vnv-language-switch .vnv-translation-audit{
+  min-height:40px;padding:6px 9px;
+  border-color:rgba(87,74,48,.2);background:#f5f0e6;font-size:10px;
+}
+@media(max-width:480px){
+  #vnv-language-switch{gap:5px;padding:6px;justify-content:center}
+  #vnv-language-switch label{font-size:10px}
+}
+/* Canonical charcoal translation rail. Preserve selectors and translation controls. */
+#vnv-language-switch,
+#vnv-language-switch-drawer{
+  background:#243038;
+  color:#fff8e9;
+  border:1px solid #b48b45;
+  box-shadow:0 2px 12px rgba(20,28,24,.14);
+}
+#vnv-language-switch label,
+#vnv-language-switch-drawer label{
+  color:#fff8e9;
+  -webkit-text-fill-color:#fff8e9;
+}
 #vnv-language-switch #vnv-language-select,
 #vnv-language-switch-drawer #vnv-language-select-drawer{
+  background:#fff8e9;
+  color:#243038;
+  -webkit-text-fill-color:#243038;
+  border-color:#b48b45;
+}
+#vnv-language-switch .vnv-translate-complete,
+#vnv-language-switch .vnv-translation-audit,
+#vnv-language-switch-drawer .vnv-translate-complete,
+#vnv-language-switch-drawer .vnv-translation-audit{
+  background:#fff8e9;
+  color:#243038;
+  -webkit-text-fill-color:#243038;
+  border-color:#b48b45;
+}
+#vnv-language-switch :is(select,button):focus-visible,
+#vnv-language-switch-drawer :is(select,button):focus-visible{
+  outline:3px solid #e3c389;
+  outline-offset:2px;
+}
+/* Full-width charcoal language band beneath the VNV gateway header. */
+#vnv-language-rail{
   box-sizing:border-box;
-  min-height:40px;
-  padding:8px 13px;
-  border:1px solid #c5b18d;
+  width:100%;
+  padding:7px 16px 8px;
+  background:#243038;
+  border-bottom:1px solid #b48b45;
+}
+#vnv-language-rail #vnv-language-switch{
+  display:flex;
+  width:fit-content;
+  max-width:100%;
+  min-height:36px;
+  gap:8px;
+  margin:0 auto;
+  padding:0;
+  border:0;
   border-radius:7px;
-  background:#fffaf0;
+  box-shadow:none;
+  background:transparent;
+  color:#fff8e9;
+  font-size:16px;
+}
+#vnv-language-rail #vnv-language-switch label{
+  font-size:16px;
+  color:#fff8e9;
+  -webkit-text-fill-color:#fff8e9;
+}
+#vnv-language-rail #vnv-language-select,
+#vnv-language-rail .vnv-translate-complete,
+#vnv-language-rail .vnv-translation-audit{
+  box-sizing:border-box;
+  min-height:36px;
+  height:auto;
+  padding:6px 11px;
+  border:1px solid #b48b45;
+  border-radius:7px;
+  font-size:16px;
+  line-height:1.3;
+  font-weight:400;
+  background:#fff8e9;
+  color:#243038;
+  -webkit-text-fill-color:#243038;
+}
+#vnv-language-rail #vnv-language-switch [data-vnv-coverage]{
+  font-size:13px!important;
+  color:#fff8e9!important;
+  -webkit-text-fill-color:#fff8e9!important;
+}
+@media(max-width:650px){
+  #vnv-language-rail{padding:8px 12px;}
+  #vnv-language-rail #vnv-language-switch{width:100%;justify-content:center;gap:7px;flex-wrap:wrap;}
+  #vnv-language-rail #vnv-language-select,
+  #vnv-language-rail .vnv-translate-complete,
+  #vnv-language-rail .vnv-translation-audit{min-height:38px;}
+}
+/* Crisp cream translator controls, scoped to the full-width gateway band. */
+#vnv-language-rail #vnv-language-switch .vnv-translate-complete,
+#vnv-language-rail #vnv-language-switch .vnv-translation-audit,
+#vnv-language-rail #vnv-language-switch #vnv-language-select{
+  background-color:#fffaf0;
   background-image:none;
   color:#243038;
   -webkit-text-fill-color:#243038;
+  border:1px solid #cab58c;
+  border-radius:7px;
+  min-height:38px;
+  padding:7px 13px;
   font:400 16px/1.35 "Brandon Grotesque",Nunito,Arial,sans-serif;
-  box-shadow:0 1px 2px rgba(8,21,34,.08);
+  letter-spacing:.005em;
+  box-shadow:0 1px 2px rgba(0,0,0,.12);
+  transition:background-color .15s ease,border-color .15s ease;
 }
-#vnv-language-switch :is(.vnv-translate-complete,.vnv-translation-audit):hover,
-#vnv-language-switch-drawer :is(.vnv-translate-complete,.vnv-translation-audit):hover{
-  background:#f3e6d0;
-  border-color:#b79452;
+#vnv-language-rail #vnv-language-switch :is(.vnv-translate-complete,.vnv-translation-audit):hover{
+  background-color:#f3e6d0;
+  border-color:#b48b45;
 }
-#vnv-language-switch :is(.vnv-translate-complete,.vnv-translation-audit):focus-visible,
-#vnv-language-switch-drawer :is(.vnv-translate-complete,.vnv-translation-audit):focus-visible{
-  outline:3px solid #b79452;
-  outline-offset:2px;
+#vnv-language-rail #vnv-language-switch :is(.vnv-translate-complete,.vnv-translation-audit):disabled{
+  opacity:.7;
+  cursor:wait;
+}
+#vnv-language-switch-drawer :is(.vnv-translate-complete,.vnv-translation-audit),
+#vnv-language-switch-drawer #vnv-language-select-drawer{
+  background-color:#fffaf0;
+  color:#243038;
+  -webkit-text-fill-color:#243038;
+  border:1px solid #cab58c;
+  border-radius:7px;
+  font:400 16px/1.35 "Brandon Grotesque",Nunito,Arial,sans-serif;
+}
+/* Refined 2026-11-21: one elegant edge-to-edge charcoal translator bar.
+   Presentation only: all translation, review, consent and export controls remain intact. */
+#vnv-language-rail{
+  width:100%;
+  max-width:none;
+  min-height:25px;
+  padding:2px clamp(8px,2vw,18px);
+  background:#252b2b;
+  border-top:1px solid rgba(255,248,233,.12);
+  border-bottom:1px solid #b48b45;
+}
+#vnv-language-rail #vnv-language-switch{
+  display:flex;
+  flex-flow:row nowrap;
+  align-items:center;
+  justify-content:center;
+  gap:7px;
+  width:max-content;
+  max-width:100%;
+  min-height:21px;
+  margin:0 auto;
+  padding:0;
+  background:transparent;
+  border:0;
+  box-shadow:none;
+  font:400 16px/1.25 "Brandon Grotesque",Nunito,Arial,sans-serif;
+}
+#vnv-language-rail #vnv-language-switch label{
+  flex:0 0 auto;
+  font:400 16px/1.25 "Brandon Grotesque",Nunito,Arial,sans-serif;
+  white-space:nowrap;
+}
+#vnv-language-rail #vnv-language-switch :is(#vnv-language-select,.vnv-translate-complete,.vnv-translation-audit){
+  flex:0 0 auto;
+  width:auto;
+  min-width:110px;
+  max-width:200px;
+  min-height:21px;
+  height:21px;
+  margin:0;
+  padding:0 9px;
+  border:1px solid #d1c1a3;
+  border-radius:7px;
+  background:#fff8e9;
+  color:#252b2b;
+  -webkit-text-fill-color:#252b2b;
+  font:400 16px/1.25 "Brandon Grotesque",Nunito,Arial,sans-serif;
+  text-align:center;
+  white-space:nowrap;
+  box-shadow:none;
+}
+#vnv-language-rail #vnv-language-switch [data-vnv-coverage]{
+  flex:0 0 auto;
+  font:400 16px/1.25 "Brandon Grotesque",Nunito,Arial,sans-serif!important;
+  white-space:nowrap;
+}
+@media(max-width:760px){
+  #vnv-language-rail{
+    overflow-x:auto;
+    overscroll-behavior-x:contain;
+    -webkit-overflow-scrolling:touch;
+    padding:2px 8px;
+  }
+  #vnv-language-rail #vnv-language-switch{
+    flex-wrap:nowrap;
+    justify-content:flex-start;
+    width:max-content;
+    max-width:none;
+    margin:0 auto;
+    gap:6px;
+  }
+  #vnv-language-rail #vnv-language-switch :is(#vnv-language-select,.vnv-translate-complete,.vnv-translation-audit){
+    min-height:21px;
+    height:21px;
+  }
+}
+@media(prefers-reduced-motion:reduce){
+  #vnv-language-rail #vnv-language-switch :is(.vnv-translate-complete,.vnv-translation-audit){transition:none}
 }
 html[dir="rtl"] .ecosystem-category-grid,html[dir="rtl"] .quick-grid,html[dir="rtl"] .school-grid{direction:ltr}
 html[dir="rtl"] .ecosystem-category-grid > *,html[dir="rtl"] .quick-grid > *,html[dir="rtl"] .school-grid > *{direction:rtl}
 @media(max-width:480px){#vnv-language-switch{margin:6px auto}#vnv-language-select{min-width:106px}}
+
+/* Universal compact single-line translator, including standalone page mounts.
+   Do not reduce typography to make the controls fit. On narrow devices the
+   rail scrolls horizontally; it never grows a second row. */
+html:root body #vnv-language-rail{
+ box-sizing:border-box!important;width:100%!important;max-width:100%!important;
+ padding:0 8px!important;margin:0!important;min-height:0!important;
+ background:#292827!important;border:0!important;
+}
+html:root body #vnv-language-switch,
+html:root body #vnv-language-rail #vnv-language-switch,
+html:root body #vnv-language-switch-drawer{
+ box-sizing:border-box!important;display:flex!important;flex-flow:row nowrap!important;
+ align-items:center!important;justify-content:safe center!important;
+ gap:6px!important;width:max-content!important;max-width:calc(100% - 16px)!important;
+ min-width:0!important;min-height:0!important;height:auto!important;
+ margin:4px auto!important;padding:3px 7px!important;
+ overflow-x:auto!important;overflow-y:hidden!important;overscroll-behavior-x:contain;
+ -webkit-overflow-scrolling:touch;background:#292827!important;color:#f8f0df!important;
+ border:1px solid #b48b45!important;border-radius:7px!important;box-shadow:none!important;
+ font:400 16px/1.25 Nunito,"Brandon Grotesque",Arial,sans-serif!important;
+ scrollbar-width:thin;scrollbar-color:#b48b45 #292827;
+}
+html:root body #vnv-language-rail #vnv-language-switch{margin:0 auto!important;border-color:transparent!important;max-width:100%!important}
+html:root body :is(#vnv-language-switch,#vnv-language-switch-drawer) > :is(label,span,select,button){
+ flex:0 0 auto!important;white-space:nowrap!important;max-width:none!important;
+ font:400 16px/1.25 Nunito,"Brandon Grotesque",Arial,sans-serif!important;
+ letter-spacing:0!important;margin:0!important;
+}
+html:root body :is(#vnv-language-switch,#vnv-language-switch-drawer) > :is(label,[data-vnv-coverage]){
+ color:#f8f0df!important;-webkit-text-fill-color:#f8f0df!important;
+}
+html:root body :is(#vnv-language-switch,#vnv-language-switch-drawer) > :is(select,button){
+ box-sizing:border-box!important;width:auto!important;min-width:0!important;
+ min-height:30px!important;height:30px!important;padding:2px 9px!important;
+ border:1px solid #cdbfa8!important;border-radius:7px!important;
+ background:#f8f0df!important;color:#292827!important;-webkit-text-fill-color:#292827!important;
+ box-shadow:none!important;text-transform:none!important;
+}
+html:root body :is(#vnv-language-switch,#vnv-language-switch-drawer) > select{min-width:100px!important;max-width:160px!important}
+html:root body :is(#vnv-language-switch,#vnv-language-switch-drawer) > :is(select,button):focus-visible{outline:2px solid #d8b66b!important;outline-offset:-2px!important}
+@media(max-width:760px){
+ html:root body :is(#vnv-language-switch,#vnv-language-switch-drawer),
+ html:root body #vnv-language-rail #vnv-language-switch{justify-content:flex-start!important}
+}
+
+/* Canonical header slot: keep the existing selector and all its event handlers. */
+html:root body [data-vnv-language-slot]{min-width:0;max-width:100%;width:max-content;height:33px;box-sizing:border-box;justify-self:center;overflow:hidden}
+html:root body [data-vnv-language-slot] #vnv-language-switch{height:33px!important;min-height:33px!important;max-height:33px!important;max-width:100%!important;margin:0!important;padding:2px 4px!important;gap:4px!important;position:static!important;overflow-x:auto!important;overflow-y:hidden!important;scrollbar-width:none;justify-content:safe center!important}
+html:root body [data-vnv-language-slot] #vnv-language-switch::-webkit-scrollbar{display:none}
+html:root body [data-vnv-language-slot] #vnv-language-switch > :is(select,button){height:27px!important;min-height:27px!important;max-height:27px!important;padding:1px 6px!important;line-height:1.15!important}
+html:root body [data-vnv-language-slot] #vnv-language-switch > label{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%)}
+@media(max-width:1000px){html:root body [data-vnv-language-slot]{width:100%;max-width:max-content}html:root body [data-vnv-language-slot] #vnv-language-switch{justify-content:flex-start!important}}
 `;
 document.head.append(styles);
-const headerStyles=document.createElement("style");
-headerStyles.textContent=`
-html:root body [data-vnv-language-slot] #vnv-language-switch{box-sizing:border-box;display:flex;flex-flow:row nowrap;justify-content:safe center;align-items:center;height:33px;min-height:33px;max-height:33px;max-width:100%;margin:0;padding:0;gap:4px;position:static;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;font:400 16px/1.15 Nunito,Arial,sans-serif;background:transparent;color:inherit;border:0;border-radius:0;box-shadow:none}
-html:root body [data-vnv-language-slot] #vnv-language-switch::-webkit-scrollbar{display:none}
-html:root body [data-vnv-language-slot] #vnv-language-switch > :is(select,button){box-sizing:border-box;flex:0 0 auto;height:33px;min-height:33px;max-height:33px;margin:0;padding:0 7px;font:inherit;background:#f8f0df;color:#292827;border:1px solid #cdbfa8;border-radius:7px;white-space:nowrap;box-shadow:none}
-html:root body [data-vnv-language-slot] #vnv-language-switch > label{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-html:root body [data-vnv-language-slot] #vnv-language-switch > [data-vnv-coverage]{flex:0 0 auto;margin:0;padding:0;white-space:nowrap}
-`;
-document.head.append(headerStyles);
-function mountHeaderSelector(){
- const slot=document.querySelector("[data-vnv-language-slot]"),wrap=document.getElementById("vnv-language-switch");
- if(!slot||!wrap)return false;
- if(wrap.parentElement!==slot)slot.append(wrap);
- return true;
-}
+function mountHeaderSelector(){const slot=document.querySelector("[data-vnv-language-slot]"),wrap=document.getElementById("vnv-language-switch");if(!slot||!wrap)return false;if(wrap.parentElement!==slot){const previous=wrap.parentElement;slot.append(wrap);if(previous?.id==="vnv-language-rail"&&!previous.children.length)previous.remove()}return true}
 document.addEventListener("vnv:header-ready",mountHeaderSelector);
 function makeSelector(){
- if(document.getElementById("vnv-language-switch")){mountHeaderSelector();return;}
+ if(document.getElementById("vnv-language-switch")){mountHeaderSelector();return}
  const wrap=document.createElement("div");wrap.id="vnv-language-switch";wrap.setAttribute("data-i18n-ignore","");
  const label=document.createElement("label");label.htmlFor="vnv-language-select";
  const select=document.createElement("select");select.id="vnv-language-select";
@@ -350,7 +745,11 @@ function makeSelector(){
  if(document.querySelector("[data-vnv-language-slot]")){document.querySelector("[data-vnv-language-slot]").append(wrap);}
  else if(document.querySelector(".site-header .header-inner")){
   const main=document.querySelector("main");
-  if(main)main.before(wrap);else document.body.append(wrap);
+  if(main){
+   let rail=document.getElementById("vnv-language-rail");
+   if(!rail){rail=document.createElement("div");rail.id="vnv-language-rail";rail.setAttribute("role","group");rail.setAttribute("aria-label","Page translation tools");main.before(rail)}
+   rail.append(wrap);
+  }else document.body.append(wrap);
   const drawer=document.getElementById("menuDrawer");
   if(drawer){
    const mirror=wrap.cloneNode(true);
@@ -363,7 +762,9 @@ function makeSelector(){
    mirrorSelect.addEventListener("change",()=>setLanguage(mirrorSelect.value,true));
    const mirrorButton=mirror.querySelector(".vnv-translate-complete");
    if(mirrorButton)mirrorButton.addEventListener("click",completeMissingTranslations);
-   const auditButton=mirror.querySelector(".vnv-translation-audit");
+   const auditButton=mirror.querySelector(".vnv-translation-audit:not(.vnv-pack-control)");
+   const packButton=mirror.querySelector(".vnv-pack-control");
+   if(packButton)packButton.addEventListener("click",openVocabularyPackControls);
    if(auditButton)auditButton.addEventListener("click",exportTranslationAudit);
   }
  }else if(document.querySelector(".header-main-inner")){
@@ -433,9 +834,21 @@ function init(){
  capturePublicSources();
  makeSelector();
  setLanguage(lang);
+ const highCourse=/\/Khaemenes_High\.github\.io\/courses\//i.test(location.pathname);
+ if(highCourse){
+  const refresh=()=>{translateTree(document.body);translatePageTitle();scheduleCoverage()};
+  [120,480,1400,3200].forEach(ms=>setTimeout(refresh,ms));
+  window.addEventListener("khaemenes-high-chrome-ready",refresh,{once:true});
+  window.addEventListener("khaemenes-math-content-ready",refresh,{once:true});
+  window.addEventListener("khaemenes-learning-continuation-ready",refresh,{once:true});
+  window.addEventListener("pageshow",refresh,{once:true});
+  return;
+ }
  const observer=new MutationObserver(records=>{
   let changed=false;
   for(const record of records){
+   const host=record.target.nodeType===Node.TEXT_NODE?record.target.parentElement:record.target;
+   if(host?.closest?.("[data-i18n-ignore]"))continue;
    if(record.type==="childList"){
     for(const node of record.addedNodes){translateTree(node);changed=true}
    }else if(record.type==="characterData"){
@@ -449,5 +862,5 @@ function init(){
  observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:["placeholder","aria-label","title","alt"]});
 }
 if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init,{once:true});else init();
-window.VNVLanguage=Object.freeze({getLanguage:()=>lang,setLanguage,availableLanguages:()=>CODES.slice(),coverage,refresh:()=>{translateTree(document.body);translatePageTitle();updateCoverage()},translateRemaining:completeMissingTranslations,exportAudit:exportTranslationAudit});
+window.VNVLanguage=Object.freeze({release:RELEASE,getLanguage:()=>lang,setLanguage,availableLanguages:()=>CODES.slice(),coverage,refresh:()=>{translateTree(document.body);translatePageTitle();updateCoverage()},translateRemaining:completeMissingTranslations,exportAudit:exportTranslationAudit,vocabularyCaptureStatus,independenceMetrics,publicVocabularyPack,importPublicVocabularyPack});
 })();

@@ -1,7 +1,7 @@
 /* Polyglot — Khaemenes Academy Linguistics Hall
    Static-site service worker. Update CACHE_VERSION whenever core files change. */
 
-const CACHE_VERSION = 'polyglot-v1.5.15-home-theme-20261128';
+const CACHE_VERSION = 'polyglot-v1.5.16-universal-rc5-20261202';
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
 const RUNTIME_CACHE = `${CACHE_VERSION}-runtime`;
 
@@ -55,6 +55,7 @@ const APP_SHELL = [
   './assets/khaemenes-interlingual-core.js',
   './assets/khaemenes-review-policy.js',
   './assets/khaemenes-lexicon-expansion.js',
+  './assets/khaemenes-higher-learning-lexicon.js',
   './assets/khaemenes-transliteration.js',
   './assets/khaemenes-translator-loader.js',
   './assets/khaemenes-translation-request-guard.js',
