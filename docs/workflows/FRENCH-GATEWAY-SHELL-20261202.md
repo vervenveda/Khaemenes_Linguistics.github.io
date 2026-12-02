@@ -1,0 +1,3 @@
+# French gateway shell follow-up
+
+PR 41 merged; screenshots show pre-41 markup (list-based courses), so stale deployment/cache is possible, not confirmed. Correct CSS specificity against shared directory styles, full-width main and sticky top chrome, full-width footer outside main anchored to document bottom with flex layout. Footer is not fixed over scrolling content. Center all sections. Refresh CSS query. Existing service worker is network-first for navigation and styles; no global cache policy changes. Static checks: {"footerOutside":true,"courseContentUnchanged":true,"fullWidthMain":true,"centered":true,"singleStylesheet":true,"cacheRef":true}. Live verification pending.
