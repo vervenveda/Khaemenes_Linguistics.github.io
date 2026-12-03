@@ -1,0 +1,27 @@
+name: Mathematics Vocabulary Reconciliation
+on:
+  pull_request:
+    paths:
+      - 'data/curriculum-vocabulary/**'
+      - 'data/academic-translation-draft-*.json'
+      - 'data/sovereign-dictionary.v1.json'
+      - 'data/reviewed-public-supplement.v1.json'
+      - 'assets/khaemenes-campus-phrases.js'
+      - 'assets/khaemenes-lexicon-expansion.js'
+      - 'assets/khaemenes-higher-learning-lexicon.js'
+      - 'scripts/inventory-public-translation-pairs.mjs'
+      - 'scripts/reconcile-mathematics-vocabulary*.mjs'
+      - '.github/workflows/mathematics-vocabulary-reconciliation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/reconcile-mathematics-vocabulary.test.mjs
+      - run: node scripts/reconcile-mathematics-vocabulary.mjs
