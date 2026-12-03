@@ -1,0 +1,41 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import {readFileSync,readdirSync} from "node:fs";
+import {createHash} from "node:crypto";
+import {reconcileMathematicsVocabulary} from "./reconcile-mathematics-vocabulary.mjs";
+const root=new URL("../",import.meta.url),dir=new URL("data/mathematics-translation-drafts/",root);
+const read=p=>readFileSync(new URL(p,root));
+const hash=bytes=>createHash("sha1").update("blob "+bytes.length+"\0").update(bytes).digest("hex");
+const report=reconcileMathematicsVocabulary(),index=new Map(report.entries.map(e=>[e.headword,e]));
+const packs=readdirSync(dir).filter(n=>n.endsWith(".v1.json")).sort().map(n=>JSON.parse(read("data/mathematics-translation-drafts/"+n)));
+test("drafts fill only currently unrepresented keys and never gain runtime authority",()=>{
+ const seen=new Set();
+ for(const p of packs){
+  assert.equal(p.schema,"khaemenes-mathematics-translation-draft-v1");assert.equal(p.status,"unreviewed-editorial-draft");assert.equal(p.runtimeAuthority,false);assert.equal(p.publicationApproved,false);
+  assert.match(p.sourceTree,/^[a-f0-9]{40}$/);
+  for(const e of p.entries){
+   assert.equal(e.scope,"context-only");assert.ok(e.reviewNote);const original=index.get(e.headword);assert.ok(original,e.headword);
+   assert.deepEqual(Object.keys(e.translations),p.languages);
+   for(const [l,v] of Object.entries(e.translations)){
+    assert.ok(typeof v==="string"&&v.trim());assert.equal(original.pairs.find(x=>x.to===l)?.bucket,"gap",e.headword+"/"+l);
+    const k=JSON.stringify([e.headword,l]);assert.ok(!seen.has(k),"duplicate draft "+k);seen.add(k);
+   }
+   assert.equal(e.contexts.length,original.records.length);
+   const expected=original.records.map(r=>JSON.stringify([r.course,r.unit,r.source,r.definition])).sort();
+   const actual=e.contexts.map(c=>{
+    assert.ok(report.sources.some(s=>s.path===c.path&&s.blobSha===c.blobSha));
+    const bytes=read(c.path);assert.equal(hash(bytes),c.blobSha);
+    const entry=JSON.parse(bytes).entries.find(x=>x.headword===e.headword);
+    assert.ok(entry?.records.some(r=>r.unit===c.unit&&r.source===c.source&&r.definition===c.definition));
+    return JSON.stringify([c.path.split("/")[2],c.unit,c.source,c.definition]);
+   }).sort();
+   assert.deepEqual(actual,expected);
+  }
+ }
+});
+test("number systems pilot: 12 terms, 30 source contexts, 96 draft pairs",()=>{
+ const p=packs.find(p=>p.batch==="EF-TR08F.1");assert.ok(p);
+ assert.deepEqual(p.languages,["zh","de","ru","hi","ja","ko","it","bn"]);
+ assert.equal(p.entries.length,12);assert.equal(p.entries.reduce((n,e)=>n+e.contexts.length,0),30);
+ assert.equal(p.entries.reduce((n,e)=>n+Object.keys(e.translations).length,0),96);
+});

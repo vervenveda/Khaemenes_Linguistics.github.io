@@ -1,0 +1,435 @@
+{
+  "schema": "khaemenes-mathematics-translation-draft-v1",
+  "batch": "EF-TR08F.1",
+  "sourceTree": "403b95388f50a1bdf297192a851199615b521e89",
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "languages": [
+    "zh",
+    "de",
+    "ru",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "entries": [
+    {
+      "headword": "natural number",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "00",
+          "source": "natural number",
+          "definition": "A counting number, usually 1, 2, 3, and so on."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "01",
+          "source": "natural number",
+          "definition": "A counting number; in this course, natural numbers begin at 1."
+        }
+      ],
+      "translations": {
+        "zh": "自然数",
+        "de": "natürliche Zahl",
+        "ru": "натуральное число",
+        "hi": "प्राकृतिक संख्या",
+        "ja": "自然数",
+        "ko": "자연수",
+        "it": "numero naturale",
+        "bn": "স্বাভাবিক সংখ্যা"
+      },
+      "reviewNote": "Course convention starts at 1; preserve it explicitly."
+    },
+    {
+      "headword": "whole number",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-07.v1.json",
+          "blobSha": "c97b38610d59d2927ed87a17d3b9bedcd19632e2",
+          "unit": "01",
+          "source": "whole number",
+          "definition": "A natural number or zero."
+        }
+      ],
+      "translations": {
+        "zh": "非负整数",
+        "de": "nichtnegative ganze Zahl",
+        "ru": "неотрицательное целое число",
+        "hi": "पूर्ण संख्या",
+        "ja": "非負整数",
+        "ko": "음이 아닌 정수",
+        "it": "numero intero non negativo",
+        "bn": "অঋণাত্মক পূর্ণসংখ্যা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "integer",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "00",
+          "source": "integer",
+          "definition": "A whole number, its opposite, or zero."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "01",
+          "source": "integer",
+          "definition": "A whole number, its opposite, or zero."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "02",
+          "source": "integer",
+          "definition": "A whole number, its opposite, or zero."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "01",
+          "source": "integer",
+          "definition": "A whole number, its opposite, or zero."
+        }
+      ],
+      "translations": {
+        "zh": "整数",
+        "de": "ganze Zahl",
+        "ru": "целое число",
+        "hi": "पूर्णांक",
+        "ja": "整数",
+        "ko": "정수",
+        "it": "numero intero",
+        "bn": "পূর্ণসংখ্যা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "rational number",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "00",
+          "source": "rational number",
+          "definition": "A number that can be written as a/b, where a and b are integers and b is not zero."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "01",
+          "source": "rational number",
+          "definition": "A number that can be written as a/b, where a and b are integers and b is not zero."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "03",
+          "source": "rational number",
+          "definition": "A number that can be written as a/b, where a and b are integers and b is not zero."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "01",
+          "source": "rational number",
+          "definition": "A number that can be written as a ratio of integers with a nonzero denominator."
+        }
+      ],
+      "translations": {
+        "zh": "有理数",
+        "de": "rationale Zahl",
+        "ru": "рациональное число",
+        "hi": "परिमेय संख्या",
+        "ja": "有理数",
+        "ko": "유리수",
+        "it": "numero razionale",
+        "bn": "মূলদ সংখ্যা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "irrational number",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "01",
+          "source": "irrational number",
+          "definition": "A real number that cannot be written as a ratio of integers; its decimal does not terminate or repeat."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "06",
+          "source": "Irrational number",
+          "definition": "A real number that cannot be written as a ratio of integers."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "01",
+          "source": "irrational number",
+          "definition": "A real number that cannot be written as a ratio of integers."
+        }
+      ],
+      "translations": {
+        "zh": "无理数",
+        "de": "irrationale Zahl",
+        "ru": "иррациональное число",
+        "hi": "अपरिमेय संख्या",
+        "ja": "無理数",
+        "ko": "무리수",
+        "it": "numero irrazionale",
+        "bn": "অমূলদ সংখ্যা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "real number",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "01",
+          "source": "real number",
+          "definition": "Any rational or irrational number that can be located on the number line."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "01",
+          "source": "real number",
+          "definition": "Any number that can be represented on the number line, including rational and irrational numbers."
+        }
+      ],
+      "translations": {
+        "zh": "实数",
+        "de": "reelle Zahl",
+        "ru": "действительное число",
+        "hi": "वास्तविक संख्या",
+        "ja": "実数",
+        "ko": "실수",
+        "it": "numero reale",
+        "bn": "বাস্তব সংখ্যা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "prime number",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "01",
+          "source": "prime number",
+          "definition": "A whole number greater than 1 with exactly two positive factors: 1 and itself."
+        }
+      ],
+      "translations": {
+        "zh": "质数",
+        "de": "Primzahl",
+        "ru": "простое число",
+        "hi": "अभाज्य संख्या",
+        "ja": "素数",
+        "ko": "소수",
+        "it": "numero primo",
+        "bn": "মৌলিক সংখ্যা"
+      },
+      "reviewNote": "Korean 소수 also denotes a decimal; retain mathematical context."
+    },
+    {
+      "headword": "composite number",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "01",
+          "source": "composite number",
+          "definition": "A whole number greater than 1 with more than two positive factors."
+        }
+      ],
+      "translations": {
+        "zh": "合数",
+        "de": "zusammengesetzte Zahl",
+        "ru": "составное число",
+        "hi": "भाज्य संख्या",
+        "ja": "合成数",
+        "ko": "합성수",
+        "it": "numero composto",
+        "bn": "যৌগিক সংখ্যা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "factor",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "00",
+          "source": "factor",
+          "definition": "A whole number that divides another whole number with no remainder."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "01",
+          "source": "factor",
+          "definition": "A whole number that divides another whole number with no remainder."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "02",
+          "source": "factor",
+          "definition": "A number or quantity being multiplied by another number or quantity."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "07",
+          "source": "Factor",
+          "definition": "A quantity multiplied by another quantity."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "02",
+          "source": "factor",
+          "definition": "A value or expression multiplied by another to form a product."
+        }
+      ],
+      "translations": {
+        "zh": "因数",
+        "de": "Faktor",
+        "ru": "множитель",
+        "hi": "गुणनखंड",
+        "ja": "因数",
+        "ko": "인수",
+        "it": "fattore",
+        "bn": "গুণনীয়ক"
+      },
+      "reviewNote": "Review divisor and multiplicative-factor senses separately, particularly Russian and Korean."
+    },
+    {
+      "headword": "multiple",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "01",
+          "source": "multiple",
+          "definition": "A product of a number and a whole number."
+        }
+      ],
+      "translations": {
+        "zh": "倍数",
+        "de": "Vielfaches",
+        "ru": "кратное",
+        "hi": "गुणज",
+        "ja": "倍数",
+        "ko": "배수",
+        "it": "multiplo",
+        "bn": "গুণিতক"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "absolute value",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "00",
+          "source": "absolute value",
+          "definition": "A number's nonnegative distance from zero."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "02",
+          "source": "absolute value",
+          "definition": "A number's nonnegative distance from zero."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "04",
+          "source": "absolute value",
+          "definition": "The nonnegative distance of a real number from zero, written |x|."
+        }
+      ],
+      "translations": {
+        "zh": "绝对值",
+        "de": "Absolutbetrag",
+        "ru": "абсолютная величина",
+        "hi": "निरपेक्ष मान",
+        "ja": "絶対値",
+        "ko": "절댓값",
+        "it": "valore assoluto",
+        "bn": "পরম মান"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "number line",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "00",
+          "source": "number line",
+          "definition": "A line on which numbers are placed in order at equal intervals."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "02",
+          "source": "number line",
+          "definition": "A line on which numbers are placed in order at equal intervals."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "09",
+          "source": "number line",
+          "definition": "A line representing ordered numbers and solution sets."
+        }
+      ],
+      "translations": {
+        "zh": "数轴",
+        "de": "Zahlengerade",
+        "ru": "числовая прямая",
+        "hi": "संख्या रेखा",
+        "ja": "数直線",
+        "ko": "수직선",
+        "it": "retta numerica",
+        "bn": "সংখ্যারেখা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    }
+  ]
+}
