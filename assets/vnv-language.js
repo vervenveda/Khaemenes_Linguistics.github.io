@@ -49,7 +49,7 @@ function eligiblePublicSource(el,source,key="text"){
 function getConsent(){try{return sessionStorage.getItem(SESSION_TRANSLATION_KEY)}catch{return null}}
 function setConsent(v){try{sessionStorage.setItem(SESSION_TRANSLATION_KEY,v)}catch{}}
 function requestOnlineConsent(){
- const answer=window.confirm("Translate explicitly marked static public interface text with MyMemory? Unmarked or dynamically changed text, learner answers, account data and private workspaces are excluded. Draft translations remain in this page's memory only. Cancel keeps this page offline.");
+ const answer=window.confirm("Translate explicitly marked static public interface text with MyMemory? Unmarked or dynamically changed text, learner answers, account data and private workspaces are excluded. Eligible public vocabulary candidates may be saved locally for review; other draft translations stay in session memory. Cancel keeps this page offline.");
  setConsent(answer?"yes":"no");return answer;
 }
 function cacheKey(src,code){return code+"|"+src}
