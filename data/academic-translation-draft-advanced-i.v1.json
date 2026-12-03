@@ -257,7 +257,7 @@
         "de": "Wortableitung",
         "ru": "словообразовательная деривация",
         "pt": "derivação lexical",
-        "hi": "शब्द व्युत्पत्ति",
+        "hi": "शब्द-निर्माणात्मक व्युत्पत्ति",
         "ja": "派生",
         "ko": "파생",
         "it": "derivazione lessicale",
@@ -282,7 +282,7 @@
         "ja": "多義性",
         "ko": "다의성",
         "it": "polisemia",
-        "bn": "বহুার্থকতা"
+        "bn": "বহু অর্থবিশিষ্টতা"
       },
       "status": "unreviewed-editorial-draft"
     }
