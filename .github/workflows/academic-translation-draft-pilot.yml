@@ -1,0 +1,23 @@
+name: Academic Translation Draft Pilot
+on:
+  pull_request:
+    paths:
+      - 'data/academic-translation-draft-pilot.v1.json'
+      - 'scripts/academic-translation-draft-pilot.test.mjs'
+      - 'assets/khaemenes-lexicon-expansion.js'
+      - 'assets/khaemenes-campus-phrases.js'
+      - 'data/sovereign-dictionary.v1.json'
+      - '.github/workflows/academic-translation-draft-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/academic-translation-draft-pilot.test.mjs
+      - run: node scripts/build-sovereign-dictionary.mjs
