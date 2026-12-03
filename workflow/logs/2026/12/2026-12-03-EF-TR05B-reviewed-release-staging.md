@@ -1,0 +1,3 @@
+# EF-TR05B — 2026-12-03
+
+Creative Spark #21 verified merged. Canonical Linguistics blob d348b6b006eb36e3e1aa057c8be29546cd9c207b preserves 434 entries and 553 creative records. Added pure bounded staging, explicit editorial and owner gates, exact source evidence matching, existing pair conflict detection and separate phrase classification. Source evidence/approval are caller assertions; no verified publication, no runtime activation, no access to private data. Six test groups and CI added, execution pending. Next: source-pinned actual pair inventory and independently verified editorial pilot, then separate supplement build/runtime integration.
