@@ -1,0 +1,20 @@
+name: Reviewed Public Release Staging
+on:
+  pull_request:
+    paths:
+      - 'scripts/stage-reviewed-public-release*'
+      - '.github/workflows/reviewed-public-release-staging.yml'
+      - 'data/sovereign-dictionary.v1.json'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  staging:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/stage-reviewed-public-release.test.mjs
+      - run: node scripts/build-sovereign-dictionary.mjs
