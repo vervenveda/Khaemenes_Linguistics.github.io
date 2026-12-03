@@ -1,0 +1,181 @@
+{
+  "schema": "khaemenes-curriculum-vocabulary-conservation",
+  "version": 1,
+  "course": "Geometry",
+  "sourceRepository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "7c569dd1db05589b0076e0fa5367ca2780105834",
+  "sourceLanguages": [
+    "en"
+  ],
+  "status": "source-attributed-unreviewed",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "sources": [
+    {
+      "unit": "01",
+      "path": "courses/mathematics/geometry/units/unit-01/vocabulary.json",
+      "blobSha": "977d65629e899f2b924f9283da43bde920219742",
+      "records": 10
+    },
+    {
+      "unit": "02",
+      "path": "courses/mathematics/geometry/units/unit-02/vocabulary.json",
+      "blobSha": "37caac055488aaa99b5370116d144f33bfcd0d12",
+      "records": 9
+    },
+    {
+      "unit": "03",
+      "path": "courses/mathematics/geometry/units/unit-03/vocabulary.json",
+      "blobSha": "e23a586443a06bdd715476e38ce2fb45a7eb1f81",
+      "records": 11
+    },
+    {
+      "unit": "04",
+      "path": "courses/mathematics/geometry/units/unit-04/vocabulary.json",
+      "blobSha": "88d2ffb46e1d935acd88fde86c3294cfc9b4ea82",
+      "records": 7
+    },
+    {
+      "unit": "05",
+      "path": "courses/mathematics/geometry/units/unit-05/vocabulary.json",
+      "blobSha": "9447404c198a677e3edf9000a8b18ed90103ec99",
+      "records": 7
+    },
+    {
+      "unit": "06",
+      "path": "courses/mathematics/geometry/units/unit-06/vocabulary.json",
+      "blobSha": "2e2d25039f45bd19c69b3a3b6dfd7036f94ec4ae",
+      "records": 10
+    },
+    {
+      "unit": "07",
+      "path": "courses/mathematics/geometry/units/unit-07/vocabulary.json",
+      "blobSha": "3c45f7cb33a8483e81e4804e27a8b2d25aec1884",
+      "records": 10
+    },
+    {
+      "unit": "08",
+      "path": "courses/mathematics/geometry/units/unit-08/vocabulary.json",
+      "blobSha": "9adeb557115a80d54c601c277358027c77b1b0b5",
+      "records": 10
+    },
+    {
+      "unit": "09",
+      "path": "courses/mathematics/geometry/units/unit-09/vocabulary.json",
+      "blobSha": "c2e43be68d7332ebcaa948cb28b9cb973654ffff",
+      "records": 9
+    },
+    {
+      "unit": "10",
+      "path": "courses/mathematics/geometry/units/unit-10/vocabulary.json",
+      "blobSha": "edaa1c31d83541e4bf91f814b89e615297f71b45",
+      "records": 8
+    },
+    {
+      "unit": "11",
+      "path": "courses/mathematics/geometry/units/unit-11/vocabulary.json",
+      "blobSha": "1d335bb9e5fcad3a012ef0f59ff5209783fbf8ab",
+      "records": 10
+    },
+    {
+      "unit": "12",
+      "path": "courses/mathematics/geometry/units/unit-12/vocabulary.json",
+      "blobSha": "7b79a3b5551b8560b5baf3f607f0a44083e55e1c",
+      "records": 11
+    },
+    {
+      "unit": "13",
+      "path": "courses/mathematics/geometry/units/unit-13/vocabulary.json",
+      "blobSha": "a6857c26bd482d18b262c9e8c7473103c8b3d356",
+      "records": 9
+    }
+  ],
+  "counts": {
+    "records": 121,
+    "headwords": 115,
+    "translationOccurrences": 0,
+    "distinctPairKeys": 0,
+    "variantPairKeys": 0,
+    "definitionVariantHeadwords": 5,
+    "missingDefinitionOccurrences": 0
+  },
+  "unitCounts": [
+    {
+      "unit": "01",
+      "records": 10,
+      "pairs": 0
+    },
+    {
+      "unit": "02",
+      "records": 9,
+      "pairs": 0
+    },
+    {
+      "unit": "03",
+      "records": 11,
+      "pairs": 0
+    },
+    {
+      "unit": "04",
+      "records": 7,
+      "pairs": 0
+    },
+    {
+      "unit": "05",
+      "records": 7,
+      "pairs": 0
+    },
+    {
+      "unit": "06",
+      "records": 10,
+      "pairs": 0
+    },
+    {
+      "unit": "07",
+      "records": 10,
+      "pairs": 0
+    },
+    {
+      "unit": "08",
+      "records": 10,
+      "pairs": 0
+    },
+    {
+      "unit": "09",
+      "records": 9,
+      "pairs": 0
+    },
+    {
+      "unit": "10",
+      "records": 8,
+      "pairs": 0
+    },
+    {
+      "unit": "11",
+      "records": 10,
+      "pairs": 0
+    },
+    {
+      "unit": "12",
+      "records": 11,
+      "pairs": 0
+    },
+    {
+      "unit": "13",
+      "records": 9,
+      "pairs": 0
+    }
+  ],
+  "shards": [
+    {
+      "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+      "headwords": 100,
+      "records": 104
+    },
+    {
+      "path": "data/curriculum-vocabulary/geometry/headwords-02.v1.json",
+      "headwords": 15,
+      "records": 17
+    }
+  ]
+}
