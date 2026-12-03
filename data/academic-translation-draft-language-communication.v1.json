@@ -1,0 +1,304 @@
+{
+  "schema": "khaemenes-academic-translation-draft",
+  "version": 1,
+  "batch": "EF-TR06C",
+  "sourceLanguage": "en",
+  "languages": [
+    "es",
+    "fr",
+    "ar",
+    "zh",
+    "de",
+    "ru",
+    "pt",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "source": {
+    "repository": "vervenveda/Khaemenes_Linguistics.github.io",
+    "path": "assets/khaemenes-lexicon-expansion.js",
+    "blobSha": "d98564e3405e8fed21743b914208706539366d05"
+  },
+  "relatedSource": {
+    "repository": "vervenveda/Khaemenes_Linguistics.github.io",
+    "path": "assets/khaemenes-higher-learning-lexicon.js",
+    "blobSha": "14c37ab8c17be9f50bf4251f542c28f41e49f079"
+  },
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "entries": [
+    {
+      "sourceId": "expansion-013",
+      "source": "translate",
+      "context": "express meaning in another language",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "traducir",
+        "fr": "traduire",
+        "ar": "يترجم",
+        "zh": "翻译",
+        "de": "übersetzen",
+        "ru": "переводить",
+        "pt": "traduzir",
+        "hi": "अनुवाद करना",
+        "ja": "翻訳する",
+        "ko": "번역하다",
+        "it": "tradurre",
+        "bn": "অনুবাদ করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-014",
+      "source": "transliterate",
+      "context": "represent text using characters of another writing system",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "transliterar",
+        "fr": "translittérer",
+        "ar": "ينقل الحروف إلى نظام كتابة آخر",
+        "zh": "转写",
+        "de": "transliterieren",
+        "ru": "транслитерировать",
+        "pt": "transliterar",
+        "hi": "लिप्यंतरण करना",
+        "ja": "翻字する",
+        "ko": "음역하다",
+        "it": "traslitterare",
+        "bn": "লিপ্যন্তর করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-015",
+      "source": "pronunciation",
+      "context": "the manner in which a word is spoken",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "pronunciación",
+        "fr": "prononciation",
+        "ar": "نطق",
+        "zh": "发音",
+        "de": "Aussprache",
+        "ru": "произношение",
+        "pt": "pronúncia",
+        "hi": "उच्चारण",
+        "ja": "発音",
+        "ko": "발음",
+        "it": "pronuncia",
+        "bn": "উচ্চারণ"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-016",
+      "source": "register",
+      "context": "level of formality used in communication",
+      "relatedSourceRecords": [
+        {
+          "id": "hl-al-U2T4",
+          "context": "A variety of language associated with a particular situation, audience, or purpose."
+        }
+      ],
+      "translations": {
+        "es": "registro lingüístico",
+        "fr": "registre de langue",
+        "ar": "مستوى اللغة",
+        "zh": "语体",
+        "de": "Sprachregister",
+        "ru": "регистр речи",
+        "pt": "registro linguístico",
+        "hi": "भाषिक रजिस्टर",
+        "ja": "言語使用域",
+        "ko": "언어 사용역",
+        "it": "registro linguistico",
+        "bn": "ভাষার রেজিস্টার"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-017",
+      "source": "dialect",
+      "context": "a language variety associated with a community",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "dialecto",
+        "fr": "dialecte",
+        "ar": "لهجة",
+        "zh": "方言",
+        "de": "Dialekt",
+        "ru": "диалект",
+        "pt": "dialeto",
+        "hi": "बोली",
+        "ja": "方言",
+        "ko": "방언",
+        "it": "dialetto",
+        "bn": "উপভাষা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-018",
+      "source": "context",
+      "context": "surrounding information needed to interpret meaning",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "contexto",
+        "fr": "contexte",
+        "ar": "سياق",
+        "zh": "语境",
+        "de": "Kontext",
+        "ru": "контекст",
+        "pt": "contexto",
+        "hi": "संदर्भ",
+        "ja": "文脈",
+        "ko": "맥락",
+        "it": "contesto",
+        "bn": "প্রসঙ্গ"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-019",
+      "source": "synonym",
+      "context": "a word with a similar meaning in a particular context",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "sinónimo",
+        "fr": "synonyme",
+        "ar": "مرادف",
+        "zh": "同义词",
+        "de": "Synonym",
+        "ru": "синоним",
+        "pt": "sinônimo",
+        "hi": "पर्यायवाची शब्द",
+        "ja": "類義語",
+        "ko": "유의어",
+        "it": "sinonimo",
+        "bn": "সমার্থক শব্দ"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-020",
+      "source": "antonym",
+      "context": "a word with an opposite meaning in a given context",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "antónimo",
+        "fr": "antonyme",
+        "ar": "ضد",
+        "zh": "反义词",
+        "de": "Antonym",
+        "ru": "антоним",
+        "pt": "antônimo",
+        "hi": "विलोम शब्द",
+        "ja": "反義語",
+        "ko": "반의어",
+        "it": "antonimo",
+        "bn": "বিপরীতার্থক শব্দ"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-021",
+      "source": "morphology",
+      "context": "study of word structure and meaningful components",
+      "relatedSourceRecords": [
+        {
+          "id": "hl-al-U2T1",
+          "context": "The study of the structure and meaningful parts of words."
+        }
+      ],
+      "translations": {
+        "es": "morfología",
+        "fr": "morphologie",
+        "ar": "علم الصرف",
+        "zh": "形态学",
+        "de": "Morphologie",
+        "ru": "морфология",
+        "pt": "morfologia",
+        "hi": "रूपविज्ञान",
+        "ja": "形態論",
+        "ko": "형태론",
+        "it": "morfologia",
+        "bn": "রূপতত্ত্ব"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-022",
+      "source": "syntax",
+      "context": "arrangement of words into phrases and sentences",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "sintaxis",
+        "fr": "syntaxe",
+        "ar": "علم التركيب النحوي",
+        "zh": "句法",
+        "de": "Syntax",
+        "ru": "синтаксис",
+        "pt": "sintaxe",
+        "hi": "वाक्यविन्यास",
+        "ja": "統語論",
+        "ko": "통사론",
+        "it": "sintassi",
+        "bn": "বাক্যতত্ত্ব"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-023",
+      "source": "cognate",
+      "context": "a word historically related to a word in another language",
+      "relatedSourceRecords": [
+        {
+          "id": "hl-al-U4T3",
+          "context": "A word related to another through a common linguistic origin."
+        }
+      ],
+      "translations": {
+        "es": "palabra cognada",
+        "fr": "mot apparenté",
+        "ar": "كلمة ذات أصل مشترك",
+        "zh": "同源词",
+        "de": "kognates Wort",
+        "ru": "родственное слово",
+        "pt": "palavra cognata",
+        "hi": "सजातीय शब्द",
+        "ja": "同根語",
+        "ko": "동계어",
+        "it": "parola cognata",
+        "bn": "সমমূলজাত শব্দ"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-024",
+      "source": "etymology",
+      "context": "study of the history and origins of words",
+      "relatedSourceRecords": [],
+      "translations": {
+        "es": "etimología",
+        "fr": "étymologie",
+        "ar": "علم أصول الكلمات",
+        "zh": "词源学",
+        "de": "Etymologie",
+        "ru": "этимология",
+        "pt": "etimologia",
+        "hi": "व्युत्पत्तिशास्त्र",
+        "ja": "語源学",
+        "ko": "어원학",
+        "it": "etimologia",
+        "bn": "ব্যুৎপত্তিবিদ্যা"
+      },
+      "status": "unreviewed-editorial-draft"
+    }
+  ],
+  "overlapReview": []
+}
