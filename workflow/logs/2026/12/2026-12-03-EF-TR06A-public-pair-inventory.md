@@ -1,0 +1,5 @@
+# EF-TR06A — 2026-12-03
+
+PR #54 verified merged. Direct extraction of four canonical Linguistics packs: 1,645 campus pairs + 148 dictionary pairs = 1,793 distinct exact source/target keys, zero differing forms within those packs. Spanish 223, French 218, Arabic/Mandarin 204 each, German 161, Russian 167, Portuguese/Italian 102 each, Hindi/Japanese/Korean/Bengali 103 each. Academic 30 + Higher Learning 16 = 46 source records, 43 distinct terms, zero explicit translations in these two packs. Sources: dictionary d348b6b006eb36e3e1aa057c8be29546cd9c207b; campus 2a7c6c8030df3d62df7312cb9111acfe7a5534f6; academic d98564e3405e8fed21743b914208706539366d05; Higher Learning 14c37ab8c17be9f50bf4251f542c28f41e49f079.
+
+Added reproducible offline inventory, provenance, regression and CI. No live coverage claim, no access to private storage, no translation promotion. Scope excludes gateway packs, local libraries, provider caches and other ecosystem repos. Tests authored, not yet executed. EF-TR06B will prepare a small multilingual academic draft pilot; independent linguistic review and verified public-source release approval remain required.
