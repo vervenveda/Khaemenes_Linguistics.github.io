@@ -1,0 +1,24 @@
+name: Translation inventory report
+on:
+  pull_request:
+    paths:
+      - 'data/**'
+      - 'assets/khaemenes-*-lexicon.js'
+      - 'assets/khaemenes-campus-phrases.js'
+      - 'assets/khaemenes-lexicon-expansion.js'
+      - 'scripts/inventory-public-translation-pairs.mjs'
+      - 'scripts/translation-inventory-report.mjs'
+      - '.github/workflows/translation-inventory-report.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/translation-inventory-report.mjs > translation-inventory.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: translation-inventory-v1
+          path: translation-inventory.json
