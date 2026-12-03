@@ -1,0 +1,3 @@
+# EF-TR03R — 2026-12-03
+
+PR #53: four failed checks, five passed. Logs show unversioned CSS assertions, retired theme anchor assertion, and obsolete prohibition on approved public vocabulary candidate storage. Relevant source/tests were byte-identical on PR base and original head. Updated contracts preserve single stylesheet, chrome, switch and privacy rules; executable synthetic candidate fixture tests approved persistence and rejection of unmarked, private, changed and sensitive text. Consent prompt now accurately discloses eligible public retention. Loader tests wired into browser workflow. No layout or CSS changes, no branch protection changes. CI and browser proof pending; merge #53 before gateway #41. Browser account push permission issue is separate.
