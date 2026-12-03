@@ -1,0 +1,148 @@
+{
+  "schema": "khaemenes-curriculum-vocabulary-conservation",
+  "version": 1,
+  "course": "Pre-Algebra",
+  "sourceRepository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "b1ee32942a9125eadf8f98885afa62fb64b75ee6",
+  "sourceLanguages": [
+    "en",
+    "es",
+    "fr",
+    "ar",
+    "pt"
+  ],
+  "status": "source-attributed-unreviewed",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "sources": [
+    {
+      "unit": "00",
+      "path": "courses/mathematics/pre-algebra/units/unit-00/vocabulary.json",
+      "blobSha": "5fe1886ce9fc7da94a55eaee7be119d2aaee3ce0",
+      "records": 32
+    },
+    {
+      "unit": "01",
+      "path": "courses/mathematics/pre-algebra/units/unit-01/vocabulary.json",
+      "blobSha": "fee953c4c7c5684d819cf215cecad19a5960872b",
+      "records": 26
+    },
+    {
+      "unit": "02",
+      "path": "courses/mathematics/pre-algebra/units/unit-02/vocabulary.json",
+      "blobSha": "2e6bfceefcfe5cc173a36b0cbdb6eff434c22300",
+      "records": 37
+    },
+    {
+      "unit": "03",
+      "path": "courses/mathematics/pre-algebra/units/unit-03/vocabulary.json",
+      "blobSha": "05581857ccec1540a8443784709fa12a538a66dc",
+      "records": 31
+    },
+    {
+      "unit": "04",
+      "path": "courses/mathematics/pre-algebra/units/unit-04/vocabulary.json",
+      "blobSha": "fde63e147b4564b7bc3baf0c238864a379353ce9",
+      "records": 32
+    },
+    {
+      "unit": "05",
+      "path": "courses/mathematics/pre-algebra/units/unit-05/vocabulary.json",
+      "blobSha": "0f8265390677677b2e55c49bed5410d36f74278b",
+      "records": 38
+    },
+    {
+      "unit": "06",
+      "path": "courses/mathematics/pre-algebra/units/unit-06/vocabulary.json",
+      "blobSha": "6ba676d82bed813ff79d79e1f21b6be78cf20c3d",
+      "records": 47
+    },
+    {
+      "unit": "07",
+      "path": "courses/mathematics/pre-algebra/units/unit-07/vocabulary.json",
+      "blobSha": "9da2c04f504deb41eb2f7c2a34e2099f6084b237",
+      "records": 61
+    },
+    {
+      "unit": "08",
+      "path": "courses/mathematics/pre-algebra/units/unit-08/vocabulary.json",
+      "blobSha": "5ed96e77351215466085d5522f4545eb6b744773",
+      "records": 53
+    },
+    {
+      "unit": "09",
+      "path": "courses/mathematics/pre-algebra/units/unit-09/vocabulary.json",
+      "blobSha": "89946a26962cebc10f802532172d92d515507063",
+      "records": 62
+    },
+    {
+      "unit": "10",
+      "path": "courses/mathematics/pre-algebra/units/unit-10/vocabulary.json",
+      "blobSha": "43a38a66ec6d73767a04f05b708016a331e38c22",
+      "records": 85
+    },
+    {
+      "unit": "11",
+      "path": "courses/mathematics/pre-algebra/units/unit-11/vocabulary.json",
+      "blobSha": "bdcac64853f739b379fcc265ebe16ea377e40592",
+      "records": 107
+    },
+    {
+      "unit": "12",
+      "path": "courses/mathematics/pre-algebra/units/unit-12/vocabulary.json",
+      "blobSha": "e86e13b0aec186103f3c83ad5f832cf3b1d85c35",
+      "records": 111
+    },
+    {
+      "unit": "13",
+      "path": "courses/mathematics/pre-algebra/units/unit-13/vocabulary.json",
+      "blobSha": "ca9f84c43e1bf38841628a13649860219cf959fb",
+      "records": 81
+    }
+  ],
+  "counts": {
+    "records": 803,
+    "headwords": 626,
+    "translationOccurrences": 3212,
+    "distinctPairKeys": 2504,
+    "variantPairKeys": 33,
+    "definitionVariantHeadwords": 88
+  },
+  "shards": [
+    {
+      "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+      "headwords": 100,
+      "records": 126
+    },
+    {
+      "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+      "headwords": 100,
+      "records": 134
+    },
+    {
+      "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+      "headwords": 100,
+      "records": 136
+    },
+    {
+      "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+      "headwords": 100,
+      "records": 123
+    },
+    {
+      "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+      "headwords": 100,
+      "records": 133
+    },
+    {
+      "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+      "headwords": 100,
+      "records": 121
+    },
+    {
+      "path": "data/curriculum-vocabulary/pre-algebra/headwords-07.v1.json",
+      "headwords": 26,
+      "records": 30
+    }
+  ]
+}
