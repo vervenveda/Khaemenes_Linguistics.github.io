@@ -1,0 +1,291 @@
+{
+  "schema": "khaemenes-academic-translation-draft",
+  "version": 1,
+  "batch": "EF-TR06D",
+  "sourceLanguage": "en",
+  "languages": [
+    "es",
+    "fr",
+    "ar",
+    "zh",
+    "de",
+    "ru",
+    "pt",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "sources": [
+    {
+      "repository": "vervenveda/Khaemenes_Linguistics.github.io",
+      "path": "assets/khaemenes-lexicon-expansion.js",
+      "blobSha": "d98564e3405e8fed21743b914208706539366d05"
+    },
+    {
+      "repository": "vervenveda/Khaemenes_Linguistics.github.io",
+      "path": "assets/khaemenes-higher-learning-lexicon.js",
+      "blobSha": "14c37ab8c17be9f50bf4251f542c28f41e49f079"
+    }
+  ],
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "entries": [
+    {
+      "sourceId": "expansion-025",
+      "source": "conjugation",
+      "context": "variation of verb forms for grammatical categories",
+      "sourcePath": "assets/khaemenes-lexicon-expansion.js",
+      "translations": {
+        "es": "conjugación",
+        "fr": "conjugaison",
+        "ar": "تصريف الأفعال",
+        "zh": "动词变位",
+        "de": "Konjugation",
+        "ru": "спряжение",
+        "pt": "conjugação",
+        "hi": "क्रिया रूपांतरण",
+        "ja": "動詞の活用",
+        "ko": "동사 활용",
+        "it": "coniugazione",
+        "bn": "ক্রিয়ার রূপপরিবর্তন"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-026",
+      "source": "agreement",
+      "context": "matching grammatical features across related words",
+      "sourcePath": "assets/khaemenes-lexicon-expansion.js",
+      "translations": {
+        "es": "concordancia gramatical",
+        "fr": "accord grammatical",
+        "ar": "المطابقة النحوية",
+        "zh": "语法一致",
+        "de": "grammatische Kongruenz",
+        "ru": "грамматическое согласование",
+        "pt": "concordância gramatical",
+        "hi": "व्याकरणिक अन्विति",
+        "ja": "文法的一致",
+        "ko": "문법적 일치",
+        "it": "accordo grammaticale",
+        "bn": "ব্যাকরণগত সঙ্গতি"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-027",
+      "source": "comprehension",
+      "context": "understanding spoken or written material",
+      "sourcePath": "assets/khaemenes-lexicon-expansion.js",
+      "translations": {
+        "es": "comprensión",
+        "fr": "compréhension",
+        "ar": "فهم",
+        "zh": "理解",
+        "de": "Verstehen",
+        "ru": "понимание",
+        "pt": "compreensão",
+        "hi": "बोध",
+        "ja": "理解",
+        "ko": "이해",
+        "it": "comprensione",
+        "bn": "অনুধাবন"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-028",
+      "source": "fluency",
+      "context": "ability to communicate with relative ease and continuity",
+      "sourcePath": "assets/khaemenes-lexicon-expansion.js",
+      "translations": {
+        "es": "fluidez",
+        "fr": "aisance linguistique",
+        "ar": "طلاقة",
+        "zh": "流利度",
+        "de": "Sprachflüssigkeit",
+        "ru": "беглость речи",
+        "pt": "fluência",
+        "hi": "भाषाई प्रवाह",
+        "ja": "流暢さ",
+        "ko": "유창성",
+        "it": "scioltezza linguistica",
+        "bn": "ভাষাগত সাবলীলতা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-029",
+      "source": "ambiguity",
+      "context": "possibility of more than one interpretation",
+      "sourcePath": "assets/khaemenes-lexicon-expansion.js",
+      "translations": {
+        "es": "ambigüedad",
+        "fr": "ambiguïté",
+        "ar": "التباس",
+        "zh": "歧义",
+        "de": "Mehrdeutigkeit",
+        "ru": "неоднозначность",
+        "pt": "ambiguidade",
+        "hi": "अनेकार्थकता",
+        "ja": "曖昧性",
+        "ko": "중의성",
+        "it": "ambiguità",
+        "bn": "দ্ব্যর্থতা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-030",
+      "source": "literal",
+      "context": "following the explicit words rather than figurative meaning",
+      "sourcePath": "assets/khaemenes-lexicon-expansion.js",
+      "translations": {
+        "es": "literal",
+        "fr": "littéral",
+        "ar": "حرفي",
+        "zh": "字面的",
+        "de": "wörtlich",
+        "ru": "буквальный",
+        "pt": "literal",
+        "hi": "शाब्दिक",
+        "ja": "字義どおりの",
+        "ko": "문자 그대로의",
+        "it": "letterale",
+        "bn": "আক্ষরিক"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U1T1",
+      "source": "corroborate",
+      "context": "To compare independent evidence to test whether a claim is supported.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "corroborar",
+        "fr": "corroborer",
+        "ar": "يؤيد بأدلة مستقلة",
+        "zh": "佐证",
+        "de": "durch unabhängige Belege bestätigen",
+        "ru": "подтверждать независимыми свидетельствами",
+        "pt": "corroborar",
+        "hi": "स्वतंत्र साक्ष्य से पुष्टि करना",
+        "ja": "独立した証拠で裏付ける",
+        "ko": "독립적인 증거로 뒷받침하다",
+        "it": "corroborare",
+        "bn": "স্বতন্ত্র প্রমাণ দিয়ে সমর্থন করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U1T2",
+      "source": "inference",
+      "context": "A reasoned conclusion drawn from evidence rather than stated directly.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "inferencia",
+        "fr": "inférence",
+        "ar": "استدلال",
+        "zh": "推论",
+        "de": "Schlussfolgerung",
+        "ru": "умозаключение",
+        "pt": "inferência",
+        "hi": "अनुमिति",
+        "ja": "推論",
+        "ko": "추론",
+        "it": "inferenza",
+        "bn": "অনুমিত সিদ্ধান্ত"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U1T3",
+      "source": "contextualize",
+      "context": "To interpret an idea, source, or result in its relevant circumstances.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "contextualizar",
+        "fr": "contextualiser",
+        "ar": "يضع في سياقه",
+        "zh": "置于语境中",
+        "de": "in den Kontext einordnen",
+        "ru": "помещать в контекст",
+        "pt": "contextualizar",
+        "hi": "संदर्भ में रखना",
+        "ja": "文脈に位置づける",
+        "ko": "맥락에 놓다",
+        "it": "contestualizzare",
+        "bn": "প্রাসঙ্গিক পরিপ্রেক্ষিতে স্থাপন করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U1T4",
+      "source": "evaluate",
+      "context": "To judge the quality or significance of something using explicit criteria.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "evaluar",
+        "fr": "évaluer",
+        "ar": "يقيّم",
+        "zh": "评估",
+        "de": "bewerten",
+        "ru": "оценивать",
+        "pt": "avaliar",
+        "hi": "मूल्यांकन करना",
+        "ja": "評価する",
+        "ko": "평가하다",
+        "it": "valutare",
+        "bn": "মূল্যায়ন করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U2T2",
+      "source": "derivation",
+      "context": "The formation of a word from another word or a root using a morphological process.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "derivación léxica",
+        "fr": "dérivation lexicale",
+        "ar": "اشتقاق",
+        "zh": "派生构词",
+        "de": "Wortableitung",
+        "ru": "словообразовательная деривация",
+        "pt": "derivação lexical",
+        "hi": "शब्द-निर्माणात्मक व्युत्पत्ति",
+        "ja": "派生",
+        "ko": "파생",
+        "it": "derivazione lessicale",
+        "bn": "শব্দের ব্যুৎপাদন"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U2T3",
+      "source": "polysemy",
+      "context": "The presence of multiple related meanings in a single word.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "polisemia",
+        "fr": "polysémie",
+        "ar": "تعدد المعاني",
+        "zh": "多义性",
+        "de": "Polysemie",
+        "ru": "полисемия",
+        "pt": "polissemia",
+        "hi": "बहुअर्थकता",
+        "ja": "多義性",
+        "ko": "다의성",
+        "it": "polisemia",
+        "bn": "বহু অর্থবিশিষ্টতা"
+      },
+      "status": "unreviewed-editorial-draft"
+    }
+  ],
+  "overlapReview": []
+}
