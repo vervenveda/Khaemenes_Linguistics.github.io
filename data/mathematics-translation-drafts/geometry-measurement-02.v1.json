@@ -1,0 +1,81 @@
+{
+  "schema": "khaemenes-mathematics-translation-draft-v1",
+  "batch": "EF-TR08F.5B",
+  "sourceTree": "313b9f1f59289ea7ee94602f65b62191c7c34ad5",
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "languages": [
+    "zh",
+    "de",
+    "ru",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn",
+    "es",
+    "fr",
+    "ar",
+    "pt"
+  ],
+  "entries": [
+    {
+      "headword": "parallel",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "04",
+          "source": "parallel",
+          "definition": "Distinct coplanar lines that do not meet."
+        }
+      ],
+      "translations": {
+        "zh": "平行",
+        "de": "parallel",
+        "ru": "параллельный",
+        "hi": "समांतर",
+        "ja": "平行",
+        "ko": "평행",
+        "it": "parallelo",
+        "bn": "সমান্তরাল",
+        "es": "paralelo",
+        "fr": "parallèle",
+        "ar": "متوازٍ",
+        "pt": "paralelo"
+      },
+      "reviewNote": "Distinct coplanar lines that do not meet; review adjective versus relation forms."
+    },
+    {
+      "headword": "perpendicular",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "04",
+          "source": "perpendicular",
+          "definition": "Lines meeting at a right angle; their nonvertical slopes have product −1."
+        }
+      ],
+      "translations": {
+        "zh": "垂直",
+        "de": "senkrecht",
+        "ru": "перпендикулярный",
+        "hi": "लंबवत",
+        "ja": "垂直",
+        "ko": "수직",
+        "it": "perpendicolare",
+        "bn": "লম্ব",
+        "es": "perpendicular",
+        "fr": "perpendiculaire",
+        "ar": "متعامد",
+        "pt": "perpendicular"
+      },
+      "reviewNote": "Right-angle relation; slope-product rule applies when both slopes are defined (neither line vertical). Horizontal–vertical pair remains perpendicular."
+    }
+  ]
+}

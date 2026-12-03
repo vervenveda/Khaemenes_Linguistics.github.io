@@ -75,3 +75,18 @@ test("functions and coordinates: 12 terms, 40 contexts, 96 missing-language draf
  assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+Object.keys(e.translations).length,0),384);
  assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+e.contexts.length,0),145);
 });
+
+test("geometry and measurement: 12 terms, 23 source contexts, 104 missing-language drafts",()=>{
+ const a=packs.find(p=>p.batch==="EF-TR08F.5"),b=packs.find(p=>p.batch==="EF-TR08F.5B");assert.ok(a&&b);
+ assert.deepEqual(a.languages,["zh","de","ru","hi","ja","ko","it","bn"]);
+ assert.deepEqual(b.languages,[...a.languages,"es","fr","ar","pt"]);
+ assert.equal(a.entries.length,10);assert.equal(b.entries.length,2);
+ assert.deepEqual(b.entries.map(e=>e.headword),["parallel","perpendicular"]);
+ const combined=[...a.entries,...b.entries];
+ assert.equal(combined.reduce((n,e)=>n+e.contexts.length,0),23);
+ assert.equal(combined.reduce((n,e)=>n+Object.keys(e.translations).length,0),104);
+ const initial=packs.filter(p=>["EF-TR08F.1","EF-TR08F.2","EF-TR08F.3","EF-TR08F.4","EF-TR08F.5","EF-TR08F.5B"].includes(p.batch));
+ assert.equal(initial.flatMap(p=>p.entries).length,60);
+ assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+Object.keys(e.translations).length,0),488);
+ assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+e.contexts.length,0),168);
+});

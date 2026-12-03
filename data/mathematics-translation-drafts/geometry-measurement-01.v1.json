@@ -1,0 +1,338 @@
+{
+  "schema": "khaemenes-mathematics-translation-draft-v1",
+  "batch": "EF-TR08F.5",
+  "sourceTree": "313b9f1f59289ea7ee94602f65b62191c7c34ad5",
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "languages": [
+    "zh",
+    "de",
+    "ru",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "entries": [
+    {
+      "headword": "angle",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "00",
+          "source": "angle",
+          "definition": "A figure formed by two rays sharing a vertex."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "11",
+          "source": "angle",
+          "definition": "A figure formed by two rays sharing a vertex."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "01",
+          "source": "angle",
+          "definition": "Two rays meeting at a common endpoint called the vertex."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-01.v1.json",
+          "blobSha": "e5a1da73922a875dcc8b1aba4e4d58b76f07b558",
+          "unit": "10",
+          "source": "angle",
+          "definition": "Two rays sharing a vertex, measured in degrees or radians."
+        }
+      ],
+      "translations": {
+        "zh": "角",
+        "de": "Winkel",
+        "ru": "угол",
+        "hi": "कोण",
+        "ja": "角",
+        "ko": "각",
+        "it": "angolo",
+        "bn": "কোণ"
+      },
+      "reviewNote": "Distinguish the geometric figure from its angular measure."
+    },
+    {
+      "headword": "perimeter",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "00",
+          "source": "perimeter",
+          "definition": "Total length around a polygon or region."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "11",
+          "source": "perimeter",
+          "definition": "Total length around a polygon or region."
+        }
+      ],
+      "translations": {
+        "zh": "周长",
+        "de": "Umfang",
+        "ru": "периметр",
+        "hi": "परिमाप",
+        "ja": "周の長さ",
+        "ko": "둘레",
+        "it": "perimetro",
+        "bn": "পরিসীমা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "area",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "00",
+          "source": "area",
+          "definition": "Measure of two-dimensional coverage."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "11",
+          "source": "area",
+          "definition": "Measure of two-dimensional coverage."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "10",
+          "source": "area",
+          "definition": "The region enclosed by a plane figure, measured in square units."
+        }
+      ],
+      "translations": {
+        "zh": "面积",
+        "de": "Flächeninhalt",
+        "ru": "площадь",
+        "hi": "क्षेत्रफल",
+        "ja": "面積",
+        "ko": "넓이",
+        "it": "area",
+        "bn": "ক্ষেত্রফল"
+      },
+      "reviewNote": "Use the measure of a plane region in square units, not the region itself or a geographic area."
+    },
+    {
+      "headword": "volume",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-07.v1.json",
+          "blobSha": "c97b38610d59d2927ed87a17d3b9bedcd19632e2",
+          "unit": "11",
+          "source": "volume",
+          "definition": "Measure of three-dimensional space occupied."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-02.v1.json",
+          "blobSha": "a12dcf70d86f507d55e0307443b8e0f60107f1bc",
+          "unit": "11",
+          "source": "volume",
+          "definition": "Space occupied by a solid, in cubic units."
+        }
+      ],
+      "translations": {
+        "zh": "体积",
+        "de": "Volumen",
+        "ru": "объём",
+        "hi": "आयतन",
+        "ja": "体積",
+        "ko": "부피",
+        "it": "volume",
+        "bn": "আয়তন"
+      },
+      "reviewNote": "Three-dimensional occupied space in cubic units; not sound level or book volume."
+    },
+    {
+      "headword": "surface area",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "11",
+          "source": "surface area",
+          "definition": "Total area of a solid’s exterior faces."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-02.v1.json",
+          "blobSha": "a12dcf70d86f507d55e0307443b8e0f60107f1bc",
+          "unit": "11",
+          "source": "surface area",
+          "definition": "Combined area of every exposed face or curved surface."
+        }
+      ],
+      "translations": {
+        "zh": "表面积",
+        "de": "Oberflächeninhalt",
+        "ru": "площадь поверхности",
+        "hi": "पृष्ठीय क्षेत्रफल",
+        "ja": "表面積",
+        "ko": "겉넓이",
+        "it": "area della superficie",
+        "bn": "পৃষ্ঠতলের ক্ষেত্রফল"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "radius",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "11",
+          "source": "radius",
+          "definition": "Distance from a circle centre to the circle."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "08",
+          "source": "radius",
+          "definition": "A segment from a circle's center to a point on its circle."
+        }
+      ],
+      "translations": {
+        "zh": "半径",
+        "de": "Radius",
+        "ru": "радиус",
+        "hi": "त्रिज्या",
+        "ja": "半径",
+        "ko": "반지름",
+        "it": "raggio",
+        "bn": "ব্যাসার্ধ"
+      },
+      "reviewNote": "Source contexts include both segment and length; review both senses."
+    },
+    {
+      "headword": "diameter",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "11",
+          "source": "diameter",
+          "definition": "A segment through a circle centre with endpoints on the circle."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "08",
+          "source": "diameter",
+          "definition": "A chord passing through the center, twice the radius in length."
+        }
+      ],
+      "translations": {
+        "zh": "直径",
+        "de": "Durchmesser",
+        "ru": "диаметр",
+        "hi": "व्यास",
+        "ja": "直径",
+        "ko": "지름",
+        "it": "diametro",
+        "bn": "ব্যাস"
+      },
+      "reviewNote": "Source contexts include chord through center and its length."
+    },
+    {
+      "headword": "circumference",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "11",
+          "source": "circumference",
+          "definition": "Distance around a circle."
+        }
+      ],
+      "translations": {
+        "zh": "圆周长",
+        "de": "Kreisumfang",
+        "ru": "длина окружности",
+        "hi": "वृत्त की परिधि",
+        "ja": "円周の長さ",
+        "ko": "원주",
+        "it": "lunghezza della circonferenza",
+        "bn": "বৃত্তের পরিধি"
+      },
+      "reviewNote": "Length around a circle, not merely the boundary curve."
+    },
+    {
+      "headword": "triangle",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "11",
+          "source": "triangle",
+          "definition": "A polygon with three sides."
+        }
+      ],
+      "translations": {
+        "zh": "三角形",
+        "de": "Dreieck",
+        "ru": "треугольник",
+        "hi": "त्रिभुज",
+        "ja": "三角形",
+        "ko": "삼각형",
+        "it": "triangolo",
+        "bn": "ত্রিভুজ"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "polygon",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "11",
+          "source": "polygon",
+          "definition": "A closed plane figure made of line segments."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "07",
+          "source": "polygon",
+          "definition": "A closed plane figure formed by three or more straight segments."
+        }
+      ],
+      "translations": {
+        "zh": "多边形",
+        "de": "Vieleck",
+        "ru": "многоугольник",
+        "hi": "बहुभुज",
+        "ja": "多角形",
+        "ko": "다각형",
+        "it": "poligono",
+        "bn": "বহুভুজ"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    }
+  ]
+}
