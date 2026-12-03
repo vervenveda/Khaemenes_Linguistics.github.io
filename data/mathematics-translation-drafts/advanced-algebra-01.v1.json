@@ -1,0 +1,195 @@
+{
+  "schema": "khaemenes-mathematics-translation-draft-v1",
+  "batch": "EF-TR08F.6",
+  "sourceTree": "3e069f65b543c3cbd1b430d726f489a01efbe4fe",
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "languages": [
+    "zh",
+    "de",
+    "ru",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "entries": [
+    {
+      "headword": "polynomial",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "02",
+          "source": "polynomial",
+          "definition": "A finite sum of terms with variables raised to nonnegative integer powers."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-02.v1.json",
+          "blobSha": "04cc9c875d332e35b6e73c53ba381aec2ed21ff8",
+          "unit": "02",
+          "source": "polynomial",
+          "definition": "A finite sum of nonnegative integer powers of a variable with coefficients."
+        }
+      ],
+      "translations": {
+        "zh": "多项式",
+        "de": "Polynom",
+        "ru": "многочлен",
+        "hi": "बहुपद",
+        "ja": "多項式",
+        "ko": "다항식",
+        "it": "polinomio",
+        "bn": "বহুপদী"
+      },
+      "reviewNote": "Preserve nonnegative integer exponents; distinguish general multivariable and univariate definitions."
+    },
+    {
+      "headword": "quadratic function",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "10",
+          "source": "quadratic function",
+          "definition": "A degree-two polynomial function."
+        }
+      ],
+      "translations": {
+        "zh": "二次函数",
+        "de": "quadratische Funktion",
+        "ru": "квадратичная функция",
+        "hi": "द्विघात फलन",
+        "ja": "二次関数",
+        "ko": "이차함수",
+        "it": "funzione quadratica",
+        "bn": "দ্বিঘাত অপেক্ষক"
+      }
+    },
+    {
+      "headword": "discriminant",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "10",
+          "source": "discriminant",
+          "definition": "The value b²−4ac indicating solution type."
+        }
+      ],
+      "translations": {
+        "zh": "判别式",
+        "de": "Diskriminante",
+        "ru": "дискриминант",
+        "hi": "विविक्तकर",
+        "ja": "判別式",
+        "ko": "판별식",
+        "it": "discriminante",
+        "bn": "নির্ণায়ক"
+      },
+      "reviewNote": "Quadratic discriminant b²−4ac; review Bengali terminology to distinguish from determinant."
+    },
+    {
+      "headword": "logarithm",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-02.v1.json",
+          "blobSha": "04cc9c875d332e35b6e73c53ba381aec2ed21ff8",
+          "unit": "07",
+          "source": "logarithm",
+          "definition": "The exponent y satisfying b^y=x for base b>0 and b≠1 and argument x>0."
+        }
+      ],
+      "translations": {
+        "zh": "对数",
+        "de": "Logarithmus",
+        "ru": "логарифм",
+        "hi": "लघुगणक",
+        "ja": "対数",
+        "ko": "로그",
+        "it": "logaritmo",
+        "bn": "লগারিদম"
+      },
+      "reviewNote": "Retain the real-logarithm domain and base restrictions in source contexts."
+    },
+    {
+      "headword": "exponential function",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-01.v1.json",
+          "blobSha": "e5a1da73922a875dcc8b1aba4e4d58b76f07b558",
+          "unit": "06",
+          "source": "exponential function",
+          "definition": "A function of the form a*b^x, with b>0 and b not equal to 1."
+        }
+      ],
+      "translations": {
+        "zh": "指数函数",
+        "de": "Exponentialfunktion",
+        "ru": "показательная функция",
+        "hi": "चरघातांकी फलन",
+        "ja": "指数関数",
+        "ko": "지수함수",
+        "it": "funzione esponenziale",
+        "bn": "সূচকীয় অপেক্ষক"
+      },
+      "reviewNote": "Review the source definition including the base conditions and the usual nonzero coefficient convention."
+    },
+    {
+      "headword": "rational expression",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-02.v1.json",
+          "blobSha": "04cc9c875d332e35b6e73c53ba381aec2ed21ff8",
+          "unit": "04",
+          "source": "rational expression",
+          "definition": "A quotient of two polynomials with a nonzero denominator."
+        }
+      ],
+      "translations": {
+        "zh": "有理式",
+        "de": "rationaler Ausdruck",
+        "ru": "рациональное выражение",
+        "hi": "परिमेय व्यंजक",
+        "ja": "有理式",
+        "ko": "유리식",
+        "it": "espressione razionale",
+        "bn": "মূলদ রাশি"
+      },
+      "reviewNote": "Quotient of polynomials, denominator nonzero on its domain; not any rational number."
+    },
+    {
+      "headword": "radian",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-02.v1.json",
+          "blobSha": "04cc9c875d332e35b6e73c53ba381aec2ed21ff8",
+          "unit": "10",
+          "source": "radian",
+          "definition": "Angle subtending an arc equal in length to the circle radius."
+        }
+      ],
+      "translations": {
+        "zh": "弧度",
+        "de": "Radiant",
+        "ru": "радиан",
+        "hi": "रेडियन",
+        "ja": "ラジアン",
+        "ko": "라디안",
+        "it": "radiante",
+        "bn": "রেডিয়ান"
+      },
+      "reviewNote": "Angle unit; preserve arc-length equals radius definition."
+    }
+  ]
+}

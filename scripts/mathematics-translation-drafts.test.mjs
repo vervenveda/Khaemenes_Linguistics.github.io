@@ -90,3 +90,21 @@ test("geometry and measurement: 12 terms, 23 source contexts, 104 missing-langua
  assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+Object.keys(e.translations).length,0),488);
  assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+e.contexts.length,0),168);
 });
+
+test("advanced algebra and trigonometry: 12 terms, 15 source contexts, 116 missing-language drafts",()=>{
+ const a=packs.find(p=>p.batch==="EF-TR08F.6"),b=packs.find(p=>p.batch==="EF-TR08F.6B");assert.ok(a&&b);
+ assert.deepEqual(a.languages,["zh","de","ru","hi","ja","ko","it","bn"]);
+ assert.deepEqual(b.languages,[...a.languages,"es","fr","ar","pt"]);
+ assert.equal(a.entries.length,7);assert.equal(b.entries.length,5);
+ const combined=[...a.entries,...b.entries];
+ assert.equal(combined.reduce((n,e)=>n+e.contexts.length,0),15);
+ assert.equal(combined.reduce((n,e)=>n+Object.keys(e.translations).length,0),116);
+ const tangent=b.entries.find(e=>e.headword==="tangent");
+ assert.equal(tangent.senseRestriction.included,"trigonometric ratio");
+ assert.equal(tangent.senseRestriction.excludedDefinitions.length,2);
+ for(const definition of tangent.senseRestriction.excludedDefinitions)assert.ok(tangent.contexts.some(c=>c.definition===definition));
+ const initial=packs.filter(p=>["EF-TR08F.1","EF-TR08F.2","EF-TR08F.3","EF-TR08F.4","EF-TR08F.5","EF-TR08F.5B","EF-TR08F.6","EF-TR08F.6B"].includes(p.batch));
+ assert.equal(initial.flatMap(p=>p.entries).length,72);
+ assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+Object.keys(e.translations).length,0),604);
+ assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+e.contexts.length,0),183);
+});
