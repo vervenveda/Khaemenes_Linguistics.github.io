@@ -1,0 +1,23 @@
+name: Public Translation Inventory
+on:
+  pull_request:
+    paths:
+      - 'scripts/inventory-public-translation-pairs*'
+      - 'data/sovereign-dictionary.v1.json'
+      - 'assets/khaemenes-campus-phrases.js'
+      - 'assets/khaemenes-lexicon-expansion.js'
+      - 'assets/khaemenes-higher-learning-lexicon.js'
+      - '.github/workflows/public-translation-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/inventory-public-translation-pairs.test.mjs
+      - run: node scripts/inventory-public-translation-pairs.mjs
