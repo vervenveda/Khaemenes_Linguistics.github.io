@@ -39,3 +39,13 @@ test("number systems pilot: 12 terms, 30 source contexts, 96 draft pairs",()=>{
  assert.equal(p.entries.length,12);assert.equal(p.entries.reduce((n,e)=>n+e.contexts.length,0),30);
  assert.equal(p.entries.reduce((n,e)=>n+Object.keys(e.translations).length,0),96);
 });
+
+test("fractions and ratios batch: 12 terms, 23 source contexts, 96 draft pairs",()=>{
+ const p=packs.find(p=>p.batch==="EF-TR08F.2");assert.ok(p);
+ assert.deepEqual(p.languages,["zh","de","ru","hi","ja","ko","it","bn"]);
+ assert.equal(p.entries.length,12);assert.equal(p.entries.reduce((n,e)=>n+e.contexts.length,0),23);
+ assert.equal(p.entries.reduce((n,e)=>n+Object.keys(e.translations).length,0),96);
+ const initial=packs.filter(p=>["EF-TR08F.1","EF-TR08F.2"].includes(p.batch));
+ assert.equal(initial.flatMap(p=>p.entries).length,24);
+ assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+Object.keys(e.translations).length,0),192);
+});
