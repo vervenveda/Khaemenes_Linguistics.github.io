@@ -1,0 +1,3 @@
+# EF-TR07A — 2026-12-03
+
+Verified #59 merged. Academic draft collection: 43 distinct terms, 516 proposals. Hardened staging with explicit existing pair inventory, case-folded conflict detection, mutually exclusive context-only/general exact-match review scope, narrow reviewed identical-word exception and note. No identity phrase exception. Updated nine test groups in existing CI, documentation and log. No actual approval or verified public supplement; no runtime changes. Tests not independently executed in session. Next EF-TR07B: build controlled supplement integration with empty/unapproved fallback and version-pinned source verification before any live activation.
