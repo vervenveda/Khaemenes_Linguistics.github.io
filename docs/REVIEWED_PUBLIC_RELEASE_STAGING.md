@@ -7,3 +7,9 @@ Input: releaseId, baseBlobSha, candidates (1–100), existingPairs, sourceEviden
 Output: `khaemenes-reviewed-public-release-staging` v1, `staged-not-published`, `runtimeAuthority:false`. A future approved versioned supplement requires independently verified inventory and provenance, publication review, deterministic bundle generation, exact-match runtime integration and offline cache regression. No actual candidates or reviewed translations are supplied by this increment. Preserve canonical 434 records and 553 creative entries; no change to personal review or encrypted vault boundaries.
 
 Tests: `node --test scripts/stage-reviewed-public-release.test.mjs`. Canonical generator integrity remains unchanged.
+
+## EF-TR07A — additional release safeguards
+
+The caller must explicitly supply an existing-pair inventory; an empty array is valid only when independently justified, and no default empty inventory is assumed. Conflict and duplicate detection additionally fold source case and trim whitespace. This is conservative review detection, not permission for case-insensitive runtime matching.
+
+Every proposal requires exactly one scope: `exactContextOnly:true` for context-bound translations, or `generalUseReviewed:true` for reviewed general exact-match use. Context-only rows must never become global page translations merely because their source strings match. Same-spelling word pairs require an additional explicit `sameSpellingReviewed:true` and substantive `sameSpellingNote`. Identical phrases remain denied. These are assertions for editorial staging, not authenticated proof. Runtime authority remains false. The 516 academic draft proposals remain outside publication and runtime.
