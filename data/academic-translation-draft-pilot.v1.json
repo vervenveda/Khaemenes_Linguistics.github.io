@@ -1,0 +1,270 @@
+{
+  "schema": "khaemenes-academic-translation-draft",
+  "version": 1,
+  "sourceLanguage": "en",
+  "languages": [
+    "es",
+    "fr",
+    "ar",
+    "zh",
+    "de",
+    "ru",
+    "pt",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "source": {
+    "repository": "vervenveda/Khaemenes_Linguistics.github.io",
+    "path": "assets/khaemenes-lexicon-expansion.js",
+    "blobSha": "d98564e3405e8fed21743b914208706539366d05"
+  },
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "entries": [
+    {
+      "sourceId": "expansion-001",
+      "source": "analyze",
+      "context": "examine something systematically",
+      "translations": {
+        "es": "examinar sistemáticamente",
+        "fr": "analyser",
+        "ar": "يحلل",
+        "zh": "分析",
+        "de": "analysieren",
+        "ru": "анализировать",
+        "pt": "analisar",
+        "hi": "विश्लेषण करना",
+        "ja": "分析する",
+        "ko": "분석하다",
+        "it": "analizzare",
+        "bn": "বিশ্লেষণ করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-002",
+      "source": "compare",
+      "context": "identify similarities and differences",
+      "translations": {
+        "es": "comparar",
+        "fr": "comparer",
+        "ar": "يقارن",
+        "zh": "比较",
+        "de": "vergleichen",
+        "ru": "сравнивать",
+        "pt": "comparar",
+        "hi": "तुलना करना",
+        "ja": "比較する",
+        "ko": "비교하다",
+        "it": "confrontare",
+        "bn": "তুলনা করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-003",
+      "source": "contrast",
+      "context": "identify meaningful differences",
+      "translations": {
+        "es": "contrastar",
+        "fr": "mettre en contraste",
+        "ar": "يبين أوجه الاختلاف",
+        "zh": "对比",
+        "de": "Unterschiede herausarbeiten",
+        "ru": "выявлять различия",
+        "pt": "contrastar",
+        "hi": "अंतर स्पष्ट करना",
+        "ja": "相違点を明らかにする",
+        "ko": "차이점을 밝히다",
+        "it": "mettere a confronto le differenze",
+        "bn": "পার্থক্য তুলে ধরা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-004",
+      "source": "describe",
+      "context": "give an account of relevant features",
+      "translations": {
+        "es": "describir",
+        "fr": "décrire",
+        "ar": "يصف",
+        "zh": "描述",
+        "de": "beschreiben",
+        "ru": "описывать",
+        "pt": "descrever",
+        "hi": "वर्णन करना",
+        "ja": "記述する",
+        "ko": "묘사하다",
+        "it": "descrivere",
+        "bn": "বর্ণনা করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-005",
+      "source": "evidence",
+      "context": "information supporting a claim",
+      "translations": {
+        "es": "pruebas",
+        "fr": "éléments de preuve",
+        "ar": "أدلة",
+        "zh": "证据",
+        "de": "Belege",
+        "ru": "доказательства",
+        "pt": "evidências",
+        "hi": "साक्ष्य",
+        "ja": "証拠",
+        "ko": "증거",
+        "it": "prove",
+        "bn": "প্রমাণ"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-006",
+      "source": "hypothesis",
+      "context": "a testable proposed explanation",
+      "translations": {
+        "es": "hipótesis",
+        "fr": "hypothèse",
+        "ar": "فرضية",
+        "zh": "假设",
+        "de": "Hypothese",
+        "ru": "гипотеза",
+        "pt": "hipótese",
+        "hi": "परिकल्पना",
+        "ja": "仮説",
+        "ko": "가설",
+        "it": "ipotesi",
+        "bn": "অনুমান"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-007",
+      "source": "observe",
+      "context": "notice and record carefully",
+      "translations": {
+        "es": "observar",
+        "fr": "observer",
+        "ar": "يلاحظ",
+        "zh": "观察",
+        "de": "beobachten",
+        "ru": "наблюдать",
+        "pt": "observar",
+        "hi": "अवलोकन करना",
+        "ja": "観察する",
+        "ko": "관찰하다",
+        "it": "osservare",
+        "bn": "পর্যবেক্ষণ করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-008",
+      "source": "infer",
+      "context": "reach a conclusion from evidence",
+      "translations": {
+        "es": "inferir",
+        "fr": "inférer",
+        "ar": "يستنتج",
+        "zh": "推断",
+        "de": "schlussfolgern",
+        "ru": "делать вывод",
+        "pt": "inferir",
+        "hi": "निष्कर्ष निकालना",
+        "ja": "推論する",
+        "ko": "추론하다",
+        "it": "inferire",
+        "bn": "অনুমান করে সিদ্ধান্তে পৌঁছানো"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-009",
+      "source": "interpret",
+      "context": "explain meaning in context",
+      "translations": {
+        "es": "interpretar",
+        "fr": "interpréter",
+        "ar": "يفسر",
+        "zh": "解读",
+        "de": "interpretieren",
+        "ru": "интерпретировать",
+        "pt": "interpretar",
+        "hi": "व्याख्या करना",
+        "ja": "解釈する",
+        "ko": "해석하다",
+        "it": "interpretare",
+        "bn": "ব্যাখ্যা করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-010",
+      "source": "justify",
+      "context": "support a conclusion with reasons",
+      "translations": {
+        "es": "justificar",
+        "fr": "justifier",
+        "ar": "يبرر",
+        "zh": "论证理由",
+        "de": "begründen",
+        "ru": "обосновывать",
+        "pt": "justificar",
+        "hi": "औचित्य सिद्ध करना",
+        "ja": "根拠を示す",
+        "ko": "근거를 제시하다",
+        "it": "giustificare",
+        "bn": "যুক্তি দিয়ে সমর্থন করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-011",
+      "source": "revise",
+      "context": "improve by reconsidering and changing",
+      "translations": {
+        "es": "revisar y mejorar",
+        "fr": "réviser",
+        "ar": "يراجع وينقح",
+        "zh": "修订",
+        "de": "überarbeiten",
+        "ru": "пересматривать и дорабатывать",
+        "pt": "revisar e aprimorar",
+        "hi": "संशोधित करना",
+        "ja": "推敲する",
+        "ko": "수정하다",
+        "it": "rivedere e migliorare",
+        "bn": "সংশোধন করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "expansion-012",
+      "source": "summarize",
+      "context": "express the main ideas concisely",
+      "translations": {
+        "es": "resumir",
+        "fr": "résumer",
+        "ar": "يلخص",
+        "zh": "概括",
+        "de": "zusammenfassen",
+        "ru": "резюмировать",
+        "pt": "resumir",
+        "hi": "सारांश देना",
+        "ja": "要約する",
+        "ko": "요약하다",
+        "it": "riassumere",
+        "bn": "সারসংক্ষেপ করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    }
+  ]
+}
