@@ -1,0 +1,19 @@
+name: Pre-Algebra Vocabulary Conservation
+on:
+  pull_request:
+    paths:
+      - 'data/curriculum-vocabulary/pre-algebra/**'
+      - 'scripts/prealgebra-vocabulary-conservation.test.mjs'
+      - '.github/workflows/prealgebra-vocabulary-conservation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  conservation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/prealgebra-vocabulary-conservation.test.mjs
