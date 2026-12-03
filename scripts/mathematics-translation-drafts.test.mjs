@@ -60,3 +60,18 @@ test("algebraic expressions batch: 12 terms, 52 source contexts, 96 draft pairs"
  assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+Object.keys(e.translations).length,0),288);
  assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+e.contexts.length,0),105);
 });
+
+test("functions and coordinates: 12 terms, 40 contexts, 96 missing-language drafts",()=>{
+ const p=packs.find(p=>p.batch==="EF-TR08F.4");assert.ok(p);
+ assert.deepEqual(p.languages,["zh","de","ru","hi","ja","ko","it","bn"]);
+ assert.equal(p.entries.length,12);assert.equal(p.entries.reduce((n,e)=>n+e.contexts.length,0),40);
+ assert.equal(p.entries.reduce((n,e)=>n+Object.keys(e.translations).length,0),96);
+ const range=p.entries.find(e=>e.headword==="range");
+ assert.deepEqual(range.senseRestriction,{included:"function output set",excludedDefinitions:["Maximum minus minimum."]});
+ assert.ok(range.contexts.some(c=>c.definition==="Maximum minus minimum."));
+ assert.match(range.reviewNote,/excluded/);
+ const initial=packs.filter(p=>["EF-TR08F.1","EF-TR08F.2","EF-TR08F.3","EF-TR08F.4"].includes(p.batch));
+ assert.equal(initial.flatMap(p=>p.entries).length,48);
+ assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+Object.keys(e.translations).length,0),384);
+ assert.equal(initial.flatMap(p=>p.entries).reduce((n,e)=>n+e.contexts.length,0),145);
+});
