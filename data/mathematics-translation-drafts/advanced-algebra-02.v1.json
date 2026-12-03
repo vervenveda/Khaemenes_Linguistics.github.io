@@ -1,0 +1,186 @@
+{
+  "schema": "khaemenes-mathematics-translation-draft-v1",
+  "batch": "EF-TR08F.6B",
+  "sourceTree": "3e069f65b543c3cbd1b430d726f489a01efbe4fe",
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "languages": [
+    "zh",
+    "de",
+    "ru",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn",
+    "es",
+    "fr",
+    "ar",
+    "pt"
+  ],
+  "entries": [
+    {
+      "headword": "monomial",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "02",
+          "source": "monomial",
+          "definition": "A polynomial consisting of exactly one nonzero term."
+        }
+      ],
+      "translations": {
+        "zh": "单项式",
+        "de": "Monom",
+        "ru": "одночлен",
+        "hi": "एकपद",
+        "ja": "単項式",
+        "ko": "단항식",
+        "it": "monomio",
+        "bn": "একপদী",
+        "es": "monomio",
+        "fr": "monôme",
+        "ar": "وحيدة حد",
+        "pt": "monômio"
+      },
+      "reviewNote": "Retain the source convention of exactly one nonzero term."
+    },
+    {
+      "headword": "binomial",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "02",
+          "source": "binomial",
+          "definition": "A polynomial consisting of exactly two nonzero terms after combining like terms."
+        }
+      ],
+      "translations": {
+        "zh": "二项式",
+        "de": "Binom",
+        "ru": "двучлен",
+        "hi": "द्विपद",
+        "ja": "二項式",
+        "ko": "이항식",
+        "it": "binomio",
+        "bn": "দ্বিপদী",
+        "es": "binomio",
+        "fr": "binôme",
+        "ar": "ثنائية حد",
+        "pt": "binômio"
+      },
+      "reviewNote": "Exactly two nonzero terms after combining like terms; not a binomial distribution."
+    },
+    {
+      "headword": "sine",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "06",
+          "source": "sine",
+          "definition": "For an acute right-triangle angle, opposite leg divided by hypotenuse."
+        }
+      ],
+      "translations": {
+        "zh": "正弦",
+        "de": "Sinus",
+        "ru": "синус",
+        "hi": "ज्या",
+        "ja": "正弦",
+        "ko": "사인",
+        "it": "seno",
+        "bn": "সাইন",
+        "es": "seno",
+        "fr": "sinus",
+        "ar": "جيب",
+        "pt": "seno"
+      },
+      "reviewNote": "Trigonometric ratio in the source acute-angle context."
+    },
+    {
+      "headword": "cosine",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "06",
+          "source": "cosine",
+          "definition": "For an acute right-triangle angle, adjacent leg divided by hypotenuse."
+        }
+      ],
+      "translations": {
+        "zh": "余弦",
+        "de": "Kosinus",
+        "ru": "косинус",
+        "hi": "कोज्या",
+        "ja": "余弦",
+        "ko": "코사인",
+        "it": "coseno",
+        "bn": "কোসাইন",
+        "es": "coseno",
+        "fr": "cosinus",
+        "ar": "جيب التمام",
+        "pt": "cosseno"
+      },
+      "reviewNote": "Trigonometric ratio in the source acute-angle context."
+    },
+    {
+      "headword": "tangent",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-02.v1.json",
+          "blobSha": "a12dcf70d86f507d55e0307443b8e0f60107f1bc",
+          "unit": "06",
+          "source": "tangent",
+          "definition": "For an acute right-triangle angle, opposite leg divided by adjacent leg."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-02.v1.json",
+          "blobSha": "a12dcf70d86f507d55e0307443b8e0f60107f1bc",
+          "unit": "08",
+          "source": "tangent",
+          "definition": "A line meeting a circle at exactly one point."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-02.v1.json",
+          "blobSha": "a12dcf70d86f507d55e0307443b8e0f60107f1bc",
+          "unit": "09",
+          "source": "tangent",
+          "definition": "A line touching a curve locally at a point; for a circle it is perpendicular to the radius there."
+        }
+      ],
+      "translations": {
+        "zh": "正切",
+        "de": "Tangens",
+        "ru": "тангенс",
+        "hi": "स्पर्शज्या",
+        "ja": "正接",
+        "ko": "탄젠트",
+        "it": "tangente",
+        "bn": "ট্যানজেন্ট",
+        "es": "tangente",
+        "fr": "tangente",
+        "ar": "ظل",
+        "pt": "tangente"
+      },
+      "reviewNote": "Trigonometric ratio only; geometric tangent-line meanings remain preserved but excluded from these proposals.",
+      "senseRestriction": {
+        "included": "trigonometric ratio",
+        "excludedDefinitions": [
+          "A line meeting a circle at exactly one point.",
+          "A line touching a curve locally at a point; for a circle it is perpendicular to the radius there."
+        ]
+      }
+    }
+  ]
+}
