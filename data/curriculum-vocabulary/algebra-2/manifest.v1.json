@@ -1,0 +1,196 @@
+{
+  "schema": "khaemenes-curriculum-vocabulary-conservation",
+  "version": 1,
+  "course": "Algebra II",
+  "sourceRepository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "3370c565269d7e300562f837513e91e2603c2e07",
+  "sourceLanguages": [
+    "en",
+    "es",
+    "fr",
+    "ar",
+    "pt"
+  ],
+  "status": "source-attributed-unreviewed",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "sources": [
+    {
+      "unit": "01",
+      "path": "courses/mathematics/algebra-2/units/unit-01/vocabulary.json",
+      "blobSha": "51622110f2800986fc9bcaa58b11dace4819bf4d",
+      "records": 16
+    },
+    {
+      "unit": "02",
+      "path": "courses/mathematics/algebra-2/units/unit-02/vocabulary.json",
+      "blobSha": "104ca058eb811a76244caed7df88e48321b3c2bd",
+      "records": 20
+    },
+    {
+      "unit": "03",
+      "path": "courses/mathematics/algebra-2/units/unit-03/vocabulary.json",
+      "blobSha": "173b46a611448f7e746205bea47f488c842cf502",
+      "records": 19
+    },
+    {
+      "unit": "04",
+      "path": "courses/mathematics/algebra-2/units/unit-04/vocabulary.json",
+      "blobSha": "8ac3366be32295023fe98933c6eef03ddbfd843c",
+      "records": 19
+    },
+    {
+      "unit": "05",
+      "path": "courses/mathematics/algebra-2/units/unit-05/vocabulary.json",
+      "blobSha": "c7564fcf44a820302513f5e4200b601d85a3a8fb",
+      "records": 14
+    },
+    {
+      "unit": "06",
+      "path": "courses/mathematics/algebra-2/units/unit-06/vocabulary.json",
+      "blobSha": "1976050777c7139011b9a1e07d287dd1b1929993",
+      "records": 17
+    },
+    {
+      "unit": "07",
+      "path": "courses/mathematics/algebra-2/units/unit-07/vocabulary.json",
+      "blobSha": "c1e258ba86f849ca68ca394c10e42213e9c22684",
+      "records": 18
+    },
+    {
+      "unit": "08",
+      "path": "courses/mathematics/algebra-2/units/unit-08/vocabulary.json",
+      "blobSha": "e7fca92f1aaeae59c6d87c5c2019f1b07d1cc363",
+      "records": 17
+    },
+    {
+      "unit": "09",
+      "path": "courses/mathematics/algebra-2/units/unit-09/vocabulary.json",
+      "blobSha": "322f578b7bc138f6c6b540fb3ce903770e2c81e4",
+      "records": 16
+    },
+    {
+      "unit": "10",
+      "path": "courses/mathematics/algebra-2/units/unit-10/vocabulary.json",
+      "blobSha": "2a9b455a5ba5af08cc3f895bdb72cf3bfe2d0457",
+      "records": 26
+    },
+    {
+      "unit": "11",
+      "path": "courses/mathematics/algebra-2/units/unit-11/vocabulary.json",
+      "blobSha": "c0d0427669c8f1cb67859093aaeec67f178dc015",
+      "records": 21
+    },
+    {
+      "unit": "12",
+      "path": "courses/mathematics/algebra-2/units/unit-12/vocabulary.json",
+      "blobSha": "b5f1acea12edfe47eb3ffb3488bc56920122f341",
+      "records": 20
+    },
+    {
+      "unit": "13",
+      "path": "courses/mathematics/algebra-2/units/unit-13/vocabulary.json",
+      "blobSha": "036f4d9dac93d739e6889894b4dd334216987528",
+      "records": 15
+    }
+  ],
+  "counts": {
+    "records": 238,
+    "headwords": 236,
+    "translationOccurrences": 952,
+    "distinctPairKeys": 944,
+    "variantPairKeys": 1,
+    "definitionVariantHeadwords": 2,
+    "missingDefinitionOccurrences": 0
+  },
+  "languageCounts": {
+    "es": 236,
+    "fr": 236,
+    "ar": 236,
+    "pt": 236
+  },
+  "unitCounts": [
+    {
+      "unit": "01",
+      "records": 16,
+      "pairs": 64
+    },
+    {
+      "unit": "02",
+      "records": 20,
+      "pairs": 80
+    },
+    {
+      "unit": "03",
+      "records": 19,
+      "pairs": 76
+    },
+    {
+      "unit": "04",
+      "records": 19,
+      "pairs": 76
+    },
+    {
+      "unit": "05",
+      "records": 14,
+      "pairs": 56
+    },
+    {
+      "unit": "06",
+      "records": 17,
+      "pairs": 68
+    },
+    {
+      "unit": "07",
+      "records": 18,
+      "pairs": 72
+    },
+    {
+      "unit": "08",
+      "records": 17,
+      "pairs": 68
+    },
+    {
+      "unit": "09",
+      "records": 16,
+      "pairs": 64
+    },
+    {
+      "unit": "10",
+      "records": 26,
+      "pairs": 104
+    },
+    {
+      "unit": "11",
+      "records": 21,
+      "pairs": 84
+    },
+    {
+      "unit": "12",
+      "records": 20,
+      "pairs": 80
+    },
+    {
+      "unit": "13",
+      "records": 15,
+      "pairs": 60
+    }
+  ],
+  "shards": [
+    {
+      "path": "data/curriculum-vocabulary/algebra-2/headwords-01.v1.json",
+      "headwords": 100,
+      "records": 102
+    },
+    {
+      "path": "data/curriculum-vocabulary/algebra-2/headwords-02.v1.json",
+      "headwords": 100,
+      "records": 100
+    },
+    {
+      "path": "data/curriculum-vocabulary/algebra-2/headwords-03.v1.json",
+      "headwords": 36,
+      "records": 36
+    }
+  ]
+}
