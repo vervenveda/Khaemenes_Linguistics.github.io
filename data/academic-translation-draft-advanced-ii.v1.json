@@ -1,0 +1,181 @@
+{
+  "schema": "khaemenes-academic-translation-draft",
+  "version": 1,
+  "batch": "EF-TR06E",
+  "sourceLanguage": "en",
+  "languages": [
+    "es",
+    "fr",
+    "ar",
+    "zh",
+    "de",
+    "ru",
+    "pt",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "sources": [
+    {
+      "repository": "vervenveda/Khaemenes_Linguistics.github.io",
+      "path": "assets/khaemenes-higher-learning-lexicon.js",
+      "blobSha": "14c37ab8c17be9f50bf4251f542c28f41e49f079"
+    }
+  ],
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "entries": [
+    {
+      "sourceId": "hl-al-U3T1",
+      "source": "qualify",
+      "context": "To limit or refine a statement so it accurately reflects the available evidence.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "matizar una afirmación",
+        "fr": "nuancer une affirmation",
+        "ar": "يقيّد القول أو يدقّقه",
+        "zh": "限定或修正论断",
+        "de": "eine Aussage einschränken oder präzisieren",
+        "ru": "уточнять или ограничивать утверждение",
+        "pt": "qualificar uma afirmação",
+        "hi": "कथन को सीमित या परिष्कृत करना",
+        "ja": "主張に限定を加える",
+        "ko": "진술의 범위를 한정하거나 정교화하다",
+        "it": "precisare o circoscrivere un'affermazione",
+        "bn": "বক্তব্যকে সীমিত বা পরিমার্জিত করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U3T2",
+      "source": "synthesize",
+      "context": "To integrate information from more than one source into a coherent interpretation.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "sintetizar",
+        "fr": "synthétiser",
+        "ar": "يدمج المعلومات في تركيب متماسك",
+        "zh": "综合",
+        "de": "synthetisieren",
+        "ru": "синтезировать",
+        "pt": "sintetizar",
+        "hi": "संश्लेषण करना",
+        "ja": "統合する",
+        "ko": "종합하다",
+        "it": "sintetizzare",
+        "bn": "সংশ্লেষণ করা"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U3T3",
+      "source": "counterargument",
+      "context": "A reasoned position that challenges another argument.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "contraargumento",
+        "fr": "contre-argument",
+        "ar": "حجة مضادة",
+        "zh": "反驳论据",
+        "de": "Gegenargument",
+        "ru": "контраргумент",
+        "pt": "contra-argumento",
+        "hi": "प्रतितर्क",
+        "ja": "反論",
+        "ko": "반론",
+        "it": "controargomentazione",
+        "bn": "পাল্টা যুক্তি"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U3T4",
+      "source": "nuance",
+      "context": "A subtle but meaningful distinction in interpretation or expression.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "matiz",
+        "fr": "nuance",
+        "ar": "فرق دقيق في المعنى",
+        "zh": "细微差别",
+        "de": "Nuance",
+        "ru": "нюанс",
+        "pt": "nuance",
+        "hi": "सूक्ष्म अर्थभेद",
+        "ja": "微妙な違い",
+        "ko": "미묘한 의미 차이",
+        "it": "sfumatura",
+        "bn": "অর্থের সূক্ষ্ম পার্থক্য"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U4T1",
+      "source": "corpus",
+      "context": "A systematically assembled collection of language data used for analysis.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "corpus lingüístico",
+        "fr": "corpus linguistique",
+        "ar": "مدونة لغوية",
+        "zh": "语料库",
+        "de": "Sprachkorpus",
+        "ru": "лингвистический корпус",
+        "pt": "corpus linguístico",
+        "hi": "भाषायी कॉर्पस",
+        "ja": "言語コーパス",
+        "ko": "언어 말뭉치",
+        "it": "corpus linguistico",
+        "bn": "ভাষার কর্পাস"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U4T2",
+      "source": "semantic shift",
+      "context": "A change in a word's meaning over time or across a speech community.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "cambio semántico",
+        "fr": "changement sémantique",
+        "ar": "تغير دلالي",
+        "zh": "语义演变",
+        "de": "Bedeutungswandel",
+        "ru": "семантический сдвиг",
+        "pt": "mudança semântica",
+        "hi": "अर्थ-परिवर्तन",
+        "ja": "意味変化",
+        "ko": "의미 변화",
+        "it": "mutamento semantico",
+        "bn": "অর্থগত পরিবর্তন"
+      },
+      "status": "unreviewed-editorial-draft"
+    },
+    {
+      "sourceId": "hl-al-U4T4",
+      "source": "operational definition",
+      "context": "A definition stating how a concept is measured or identified in a study.",
+      "sourcePath": "assets/khaemenes-higher-learning-lexicon.js",
+      "translations": {
+        "es": "definición operacional",
+        "fr": "définition opérationnelle",
+        "ar": "تعريف إجرائي",
+        "zh": "操作性定义",
+        "de": "operationale Definition",
+        "ru": "операциональное определение",
+        "pt": "definição operacional",
+        "hi": "संक्रियात्मक परिभाषा",
+        "ja": "操作的定義",
+        "ko": "조작적 정의",
+        "it": "definizione operativa",
+        "bn": "কার্যকরী সংজ্ঞা"
+      },
+      "status": "unreviewed-editorial-draft"
+    }
+  ],
+  "overlapReview": []
+}
