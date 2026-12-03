@@ -1,0 +1,511 @@
+{
+  "schema": "khaemenes-mathematics-translation-draft-v1",
+  "batch": "EF-TR08F.4",
+  "sourceTree": "93dbaad0aead0c70228a1ac9f9ae091ac4f712bf",
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "languages": [
+    "zh",
+    "de",
+    "ru",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "entries": [
+    {
+      "headword": "function",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "00",
+          "source": "function",
+          "definition": "A relation assigning exactly one output to each input."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "10",
+          "source": "function",
+          "definition": "A relation assigning exactly one output to each input."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "05",
+          "source": "function",
+          "definition": "A relation assigning exactly one output to each input in its domain."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-01.v1.json",
+          "blobSha": "e5a1da73922a875dcc8b1aba4e4d58b76f07b558",
+          "unit": "01",
+          "source": "function",
+          "definition": "A relation assigning each permitted input exactly one output."
+        }
+      ],
+      "translations": {
+        "zh": "函数",
+        "de": "Funktion",
+        "ru": "функция",
+        "hi": "फलन",
+        "ja": "関数",
+        "ko": "함수",
+        "it": "funzione",
+        "bn": "অপেক্ষক"
+      },
+      "reviewNote": "Mathematical mapping with exactly one output for each permitted input, not a general purpose or event."
+    },
+    {
+      "headword": "relation",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "10",
+          "source": "relation",
+          "definition": "A set of input-output pairs."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "05",
+          "source": "relation",
+          "definition": "A set of ordered pairs associating inputs with outputs."
+        }
+      ],
+      "translations": {
+        "zh": "关系",
+        "de": "Relation",
+        "ru": "отношение",
+        "hi": "संबंध",
+        "ja": "関係",
+        "ko": "관계",
+        "it": "relazione",
+        "bn": "সম্পর্ক"
+      },
+      "reviewNote": "Mathematical relation as a set of ordered pairs; distinguish from ratio and interpersonal relation."
+    },
+    {
+      "headword": "domain",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "07",
+          "source": "Domain",
+          "definition": "The set of allowed input values."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "08",
+          "source": "Domain",
+          "definition": "The allowed input values for a relationship."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "10",
+          "source": "domain",
+          "definition": "The set of allowed input values."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "03",
+          "source": "domain",
+          "definition": "The set of allowed input values in a relation, function, or expression."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "05",
+          "source": "domain",
+          "definition": "The set of inputs for which a relation or function is defined."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-01.v1.json",
+          "blobSha": "e5a1da73922a875dcc8b1aba4e4d58b76f07b558",
+          "unit": "01",
+          "source": "domain",
+          "definition": "The set of all permissible input values."
+        }
+      ],
+      "translations": {
+        "zh": "定义域",
+        "de": "Definitionsbereich",
+        "ru": "область определения",
+        "hi": "प्रांत",
+        "ja": "定義域",
+        "ko": "정의역",
+        "it": "dominio",
+        "bn": "সংজ্ঞাক্ষেত্র"
+      },
+      "reviewNote": "Permitted input set; distinguish from general field or territory."
+    },
+    {
+      "headword": "range",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "10",
+          "source": "range",
+          "definition": "The set of resulting output values."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "12",
+          "source": "range",
+          "definition": "Maximum minus minimum."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "05",
+          "source": "range",
+          "definition": "The set of outputs actually produced by the allowed inputs."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-02.v1.json",
+          "blobSha": "04cc9c875d332e35b6e73c53ba381aec2ed21ff8",
+          "unit": "01",
+          "source": "range",
+          "definition": "The set of outputs actually produced by inputs in the domain."
+        }
+      ],
+      "translations": {
+        "zh": "值域",
+        "de": "Wertebereich",
+        "ru": "область значений",
+        "hi": "परिसर",
+        "ja": "値域",
+        "ko": "치역",
+        "it": "immagine",
+        "bn": "মানক্ষেত্র"
+      },
+      "reviewNote": "Function output set only. Statistical maximum-minus-minimum context is excluded from this proposal and needs separate sense-specific equivalents.",
+      "senseRestriction": {
+        "included": "function output set",
+        "excludedDefinitions": [
+          "Maximum minus minimum."
+        ]
+      }
+    },
+    {
+      "headword": "input",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "00",
+          "source": "input",
+          "definition": "A value supplied to a relation or function."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "07",
+          "source": "Input",
+          "definition": "A value supplied to a rule or formula."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "10",
+          "source": "input",
+          "definition": "A value supplied to a relation or function."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "05",
+          "source": "input",
+          "definition": "A value supplied to a rule or function."
+        }
+      ],
+      "translations": {
+        "zh": "输入值",
+        "de": "Eingabewert",
+        "ru": "входное значение",
+        "hi": "निवेश मान",
+        "ja": "入力値",
+        "ko": "입력값",
+        "it": "valore in ingresso",
+        "bn": "ইনপুট মান"
+      },
+      "reviewNote": "Value supplied to a mathematical rule, not hardware or a user interface."
+    },
+    {
+      "headword": "output",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "00",
+          "source": "output",
+          "definition": "A value produced by a relation or function."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "07",
+          "source": "Output",
+          "definition": "A value produced by a rule or formula."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "10",
+          "source": "output",
+          "definition": "A value produced by a relation or function."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "05",
+          "source": "output",
+          "definition": "The value a function or rule returns for a specified input."
+        }
+      ],
+      "translations": {
+        "zh": "输出值",
+        "de": "Ausgabewert",
+        "ru": "выходное значение",
+        "hi": "निर्गत मान",
+        "ja": "出力値",
+        "ko": "출력값",
+        "it": "valore in uscita",
+        "bn": "আউটপুট মান"
+      },
+      "reviewNote": "Value returned by a mathematical rule, not hardware or production."
+    },
+    {
+      "headword": "coordinate plane",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "00",
+          "source": "coordinate plane",
+          "definition": "A two-dimensional system formed by perpendicular number lines."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "02",
+          "source": "coordinate plane",
+          "definition": "A plane formed by a horizontal x-axis and vertical y-axis."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "10",
+          "source": "coordinate plane",
+          "definition": "A two-dimensional system formed by perpendicular number lines."
+        }
+      ],
+      "translations": {
+        "zh": "坐标平面",
+        "de": "Koordinatenebene",
+        "ru": "координатная плоскость",
+        "hi": "निर्देशांक तल",
+        "ja": "座標平面",
+        "ko": "좌표평면",
+        "it": "piano cartesiano",
+        "bn": "স্থানাঙ্ক সমতল"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "ordered pair",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "02",
+          "source": "ordered pair",
+          "definition": "Two coordinates written (x,y) that locate a point."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "04",
+          "source": "ordered pair",
+          "definition": "A pair (x,y) locating a point on a coordinate plane."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "10",
+          "source": "ordered pair",
+          "definition": "A pair (x,y) giving horizontal then vertical position."
+        }
+      ],
+      "translations": {
+        "zh": "有序对",
+        "de": "geordnetes Paar",
+        "ru": "упорядоченная пара",
+        "hi": "क्रमित युग्म",
+        "ja": "順序対",
+        "ko": "순서쌍",
+        "it": "coppia ordinata",
+        "bn": "ক্রমজোড়"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "origin",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "02",
+          "source": "origin",
+          "definition": "The zero point on a number line or the point (0,0) on a coordinate plane."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "04",
+          "source": "origin",
+          "definition": "The point (0,0) where the coordinate axes meet."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "10",
+          "source": "origin",
+          "definition": "The point (0,0) where the axes meet."
+        }
+      ],
+      "translations": {
+        "zh": "原点",
+        "de": "Koordinatenursprung",
+        "ru": "начало координат",
+        "hi": "मूलबिंदु",
+        "ja": "原点",
+        "ko": "원점",
+        "it": "origine",
+        "bn": "মূলবিন্দু"
+      },
+      "reviewNote": "Zero point on number line or coordinate plane, not historical origin."
+    },
+    {
+      "headword": "slope",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "00",
+          "source": "slope",
+          "definition": "Rate of change of a line."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "10",
+          "source": "slope",
+          "definition": "Rate of change of a line."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-02.v1.json",
+          "blobSha": "2a26a3a3f068d61b8613d50e982db64aee40830f",
+          "unit": "06",
+          "source": "slope",
+          "definition": "Output change per input change."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "04",
+          "source": "slope",
+          "definition": "Change in vertical position divided by nonzero horizontal change."
+        }
+      ],
+      "translations": {
+        "zh": "斜率",
+        "de": "Steigung",
+        "ru": "угловой коэффициент",
+        "hi": "ढाल",
+        "ja": "傾き",
+        "ko": "기울기",
+        "it": "coefficiente angolare",
+        "bn": "ঢাল"
+      },
+      "reviewNote": "Rate of change with nonzero horizontal change; distinguish from a physical incline."
+    },
+    {
+      "headword": "x-intercept",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-07.v1.json",
+          "blobSha": "c97b38610d59d2927ed87a17d3b9bedcd19632e2",
+          "unit": "10",
+          "source": "x-intercept",
+          "definition": "Where a graph crosses the x-axis."
+        }
+      ],
+      "translations": {
+        "zh": "横截距",
+        "de": "x-Achsenabschnitt",
+        "ru": "абсцисса точки пересечения с осью x",
+        "hi": "x-अंतःखंड",
+        "ja": "x切片",
+        "ko": "x절편",
+        "it": "intercetta sull’asse x",
+        "bn": "x-অক্ষছেদ"
+      },
+      "reviewNote": "Review distinction between intersection point and its x-coordinate; a graph may touch the axis without crossing."
+    },
+    {
+      "headword": "y-intercept",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-07.v1.json",
+          "blobSha": "c97b38610d59d2927ed87a17d3b9bedcd19632e2",
+          "unit": "10",
+          "source": "y-intercept",
+          "definition": "Where a graph crosses the y-axis."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-02.v1.json",
+          "blobSha": "2a26a3a3f068d61b8613d50e982db64aee40830f",
+          "unit": "06",
+          "source": "y-intercept",
+          "definition": "The output when input equals zero."
+        }
+      ],
+      "translations": {
+        "zh": "纵截距",
+        "de": "y-Achsenabschnitt",
+        "ru": "ордината точки пересечения с осью y",
+        "hi": "y-अंतःखंड",
+        "ja": "y切片",
+        "ko": "y절편",
+        "it": "intercetta sull’asse y",
+        "bn": "y-অক্ষছেদ"
+      },
+      "reviewNote": "Review distinction between intersection point and its y-coordinate; for a function defined at zero, the output at zero."
+    }
+  ]
+}
