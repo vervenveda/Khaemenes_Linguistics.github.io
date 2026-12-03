@@ -2,6 +2,7 @@
 import {readFileSync, existsSync} from "node:fs";
 import {resolve, dirname, join} from "node:path";
 import {fileURLToPath} from "node:url";
+import {principalRouteReachable} from "./principal-route-reachability.mjs";
 
 const root=resolve(dirname(fileURLToPath(import.meta.url)),"..");
 const errors=[];
@@ -30,16 +31,7 @@ for(const route of topology.principal_routes||[]){
   check(exists(learner),"Missing learner experience: "+learner);
   check(exists(authority),"Missing academic authority: "+authority);
   check(Boolean(topology.record_authorities?.[route.record_authority]),"Missing record authority for "+route.id);
-  const publicBase="https://vervenveda.com/Khaemenes_Linguistics.github.io/";
-  const acceptable=[
-    'href="./'+learner+'"',
-    'href="./'+learner.replace(/index\.html$/,"")+'"',
-    'href="./'+learner.replace(/\/index\.html$/,"/")+'"',
-    'href="'+publicBase+learner+'"',
-    'href="'+publicBase+learner.replace(/index\.html$/,"")+'"',
-    'href="'+publicBase+learner.replace(/\/index\.html$/,"/")+'"'
-  ];
-  check(acceptable.some(token=>home.includes(token)),"Homepage principal route missing: "+route.id+" -> "+learner);
+  check(principalRouteReachable({home,route,read,exists}),"Homepage principal route unreachable: "+route.id+" -> "+learner);
 }
 for(const archive of topology.archives||[]){
   check(exists(archive.path),"Missing preserved archive: "+archive.path);

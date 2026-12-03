@@ -1,0 +1,23 @@
+name: Reviewed Public Supplement Foundation
+on:
+  pull_request:
+    paths:
+      - 'assets/khaemenes-interlingual-core.js'
+      - 'data/reviewed-public-supplement.v1.json'
+      - 'scripts/reviewed-public-supplement.test.mjs'
+      - 'service-worker.js'
+      - '.github/workflows/reviewed-public-supplement.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  supplement:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/reviewed-public-supplement.test.mjs scripts/stage-reviewed-public-release.test.mjs scripts/sovereign-loader-full-default.test.mjs
+      - run: node scripts/build-sovereign-dictionary.mjs
+      - run: node scripts/audit-dictionary.mjs

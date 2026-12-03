@@ -4,6 +4,16 @@
  * "Translation" is an exact phrase lookup, not general machine translation.
  */
 (function(root){"use strict";
+// EF-TR07B: release-specific build-time allowlist. Empty until an independently
+// reviewed publication is committed. Draft packs and browser exports cannot register.
+const RELEASED_SUPPLEMENT=Object.freeze([]);
+const SUPPLEMENT_RELEASE="v1.0.0-empty";
+function lookupReleasedSupplement(phrase,language){
+ const matches=RELEASED_SUPPLEMENT.filter(r=>r.source===phrase&&r.to===language&&r.scope==="general-exact-match");
+ if(matches.length!==1)return null;
+ const r=matches[0];
+ return {translation:r.translation,verified:false,source:"sovereign-public-supplement",status:"editorially-reviewed-public",provenance:r.provenance};
+}
 const LIBRARY_KEY="khaemenes_interlingual_library_v2";
 const SEED=root.KhaemenesSovereignSeeds||{phrases:{}};
 const DICTIONARY=root.KhaemenesSovereignDictionary||{entries:[],creativeVocabulary:[]};
@@ -219,7 +229,7 @@ function lookupLocal({from="en",to="es",text=""}={}){
  if(record&&typeof record.text==="string"&&record.text.trim()){
   return {translation:record.text,verified:false,source:"sovereign-campus-draft",status:record.status||"draft"};
  }
- return null;
+ return lookupReleasedSupplement(phrase,short);
 }
 function stats(){
  const count={};let total=0;
@@ -228,7 +238,7 @@ function stats(){
  }
  let reviewed=0;const lib=loadUserLibrary();
  for(const bucket of Object.values(lib?.pairs||{}))for(const record of Object.values(bucket||{}))if(record?.verified===true)reviewed++;
- return {campusDraftPairs:total,campusLanguages:Object.keys(count).length,reviewedBrowserPairs:reviewed,byLanguage:count,network:"never"};
+ return {campusDraftPairs:total,campusLanguages:Object.keys(count).length,reviewedBrowserPairs:reviewed,publicSupplementRelease:SUPPLEMENT_RELEASE,publicSupplementPairs:RELEASED_SUPPLEMENT.length,byLanguage:count,network:"never"};
 }
 function portablePack(){
  const pairs=Object.create(null);

@@ -1,0 +1,9 @@
+{
+  "schema": "khaemenes-reviewed-public-supplement",
+  "version": 1,
+  "releaseId": "v1.0.0-empty",
+  "status": "empty-baseline",
+  "runtimeAuthority": false,
+  "baseBlobSha": "d348b6b006eb36e3e1aa057c8be29546cd9c207b",
+  "entries": []
+}

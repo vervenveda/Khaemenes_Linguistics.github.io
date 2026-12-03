@@ -10,6 +10,7 @@ on:
       - 'service-worker.js'
       - 'data/course-topology.json'
       - 'scripts/audit-topology.mjs'
+      - 'scripts/principal-route-reachability*.mjs'
       - '.github/workflows/topology-integrity.yml'
       - 'Halls/**'
       - 'apps/**'
@@ -21,6 +22,7 @@ on:
       - 'service-worker.js'
       - 'data/course-topology.json'
       - 'scripts/audit-topology.mjs'
+      - 'scripts/principal-route-reachability*.mjs'
       - 'Halls/**'
       - 'apps/**'
   workflow_dispatch:
@@ -38,3 +40,5 @@ jobs:
           node-version: '20'
       - name: Validate canonical course topology
         run: node scripts/audit-topology.mjs
+      - name: Verify principal route reachability regressions
+        run: node --test scripts/principal-route-reachability.test.mjs
