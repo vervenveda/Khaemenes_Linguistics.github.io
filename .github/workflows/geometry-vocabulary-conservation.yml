@@ -1,0 +1,19 @@
+name: Geometry Vocabulary Conservation
+on:
+  pull_request:
+    paths:
+      - 'data/curriculum-vocabulary/geometry/**'
+      - 'scripts/geometry-vocabulary-conservation.test.mjs'
+      - '.github/workflows/geometry-vocabulary-conservation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  conservation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: node --test scripts/geometry-vocabulary-conservation.test.mjs
