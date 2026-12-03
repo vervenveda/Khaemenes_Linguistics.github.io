@@ -1,0 +1,3 @@
+# EF-TR07B-R — 2026-12-03
+
+PR #61 topology failure reported for German, Arabic and Russian. Branch and main homepage blob 7dfd4a3d7df658e789450778e5971b33b5a3e8f9 identical; directory entrances in topology registry and explicit second-hop anchors verified. Corrected audit to require a genuine direct static campus anchor or two real anchors through the registered public entrance, with target existence and exact canonical URL resolution. No homepage, CSS, route registry, course authority, translator or vault changes. Added negative fixtures and actual principal-route checks, wired CI. Test run pending at commit time; no claim of browser visual or click verification.
