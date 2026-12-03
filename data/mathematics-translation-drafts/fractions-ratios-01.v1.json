@@ -1,0 +1,386 @@
+{
+  "schema": "khaemenes-mathematics-translation-draft-v1",
+  "batch": "EF-TR08F.2",
+  "sourceTree": "91ede70353c2dea05f1b94d3c6308c6a2efd3b96",
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "languages": [
+    "zh",
+    "de",
+    "ru",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "entries": [
+    {
+      "headword": "fraction",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "00",
+          "source": "fraction",
+          "definition": "A number written as one quantity divided by another."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "03",
+          "source": "fraction",
+          "definition": "A number written as one quantity divided by another."
+        }
+      ],
+      "translations": {
+        "zh": "分数",
+        "de": "Bruch",
+        "ru": "дробь",
+        "hi": "भिन्न",
+        "ja": "分数",
+        "ko": "분수",
+        "it": "frazione",
+        "bn": "ভগ্নাংশ"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "numerator",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "00",
+          "source": "numerator",
+          "definition": "The number above the fraction bar that counts selected parts."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "03",
+          "source": "numerator",
+          "definition": "The number above the fraction bar that counts selected parts."
+        }
+      ],
+      "translations": {
+        "zh": "分子",
+        "de": "Zähler",
+        "ru": "числитель",
+        "hi": "अंश",
+        "ja": "分子",
+        "ko": "분자",
+        "it": "numeratore",
+        "bn": "লব"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "denominator",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "00",
+          "source": "denominator",
+          "definition": "The number below the fraction bar that names the size of equal parts."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "03",
+          "source": "denominator",
+          "definition": "The number below the fraction bar that names the size of equal parts."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "08",
+          "source": "Denominator",
+          "definition": "The quantity below a fraction bar."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "12",
+          "source": "denominator",
+          "definition": "The whole or reference total in a fraction or rate."
+        }
+      ],
+      "translations": {
+        "zh": "分母",
+        "de": "Nenner",
+        "ru": "знаменатель",
+        "hi": "हर",
+        "ja": "分母",
+        "ko": "분모",
+        "it": "denominatore",
+        "bn": "হর"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "equivalent fractions",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "03",
+          "source": "equivalent fractions",
+          "definition": "Fractions that name the same value even though they use different numerators and denominators."
+        }
+      ],
+      "translations": {
+        "zh": "等值分数",
+        "de": "gleichwertige Brüche",
+        "ru": "равные дроби",
+        "hi": "समतुल्य भिन्न",
+        "ja": "等しい分数",
+        "ko": "동치분수",
+        "it": "frazioni equivalenti",
+        "bn": "সমতুল্য ভগ্নাংশ"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "mixed number",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "03",
+          "source": "mixed number",
+          "definition": "A whole number combined with a proper fraction."
+        }
+      ],
+      "translations": {
+        "zh": "带分数",
+        "de": "gemischte Zahl",
+        "ru": "смешанное число",
+        "hi": "मिश्र संख्या",
+        "ja": "帯分数",
+        "ko": "대분수",
+        "it": "numero misto",
+        "bn": "মিশ্র সংখ্যা"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "improper fraction",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "03",
+          "source": "improper fraction",
+          "definition": "A fraction whose numerator is greater than or equal to its denominator."
+        }
+      ],
+      "translations": {
+        "zh": "假分数",
+        "de": "unechter Bruch",
+        "ru": "неправильная дробь",
+        "hi": "विषम भिन्न",
+        "ja": "仮分数",
+        "ko": "가분수",
+        "it": "frazione impropria",
+        "bn": "অপ্রকৃত ভগ্নাংশ"
+      },
+      "reviewNote": "Preserve course definition including numerator equal to denominator. Review Italian convention distinguishing apparent fractions."
+    },
+    {
+      "headword": "decimal",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "03",
+          "source": "decimal",
+          "definition": "A base-ten representation that uses a decimal point."
+        }
+      ],
+      "translations": {
+        "zh": "小数",
+        "de": "Dezimalzahl",
+        "ru": "десятичная дробь",
+        "hi": "दशमलव संख्या",
+        "ja": "小数",
+        "ko": "소수",
+        "it": "numero decimale",
+        "bn": "দশমিক সংখ্যা"
+      },
+      "reviewNote": "Korean 소수 also denotes prime number; use decimal context."
+    },
+    {
+      "headword": "terminating decimal",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "03",
+          "source": "terminating decimal",
+          "definition": "A decimal representation that ends after finitely many digits."
+        }
+      ],
+      "translations": {
+        "zh": "有限小数",
+        "de": "endliche Dezimalzahl",
+        "ru": "конечная десятичная дробь",
+        "hi": "सांत दशमलव",
+        "ja": "有限小数",
+        "ko": "유한소수",
+        "it": "numero decimale finito",
+        "bn": "সসীম দশমিক"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "repeating decimal",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "03",
+          "source": "repeating decimal",
+          "definition": "A decimal representation with a digit or block of digits that repeats forever."
+        }
+      ],
+      "translations": {
+        "zh": "循环小数",
+        "de": "periodische Dezimalzahl",
+        "ru": "периодическая десятичная дробь",
+        "hi": "आवर्ती दशमलव",
+        "ja": "循環小数",
+        "ko": "순환소수",
+        "it": "numero decimale periodico",
+        "bn": "আবৃত্ত দশমিক"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "ratio",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "04",
+          "source": "ratio",
+          "definition": "A comparison of two quantities by division."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "03",
+          "source": "ratio",
+          "definition": "A comparison of two quantities by division, with consistent units."
+        }
+      ],
+      "translations": {
+        "zh": "比",
+        "de": "Verhältnis",
+        "ru": "отношение",
+        "hi": "अनुपात",
+        "ja": "比",
+        "ko": "비",
+        "it": "rapporto",
+        "bn": "অনুপাত"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "proportion",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "04",
+          "source": "proportion",
+          "definition": "An equation stating that two ratios are equivalent."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "05",
+          "source": "proportion",
+          "definition": "An equation stating that two ratios are equal."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-05.v1.json",
+          "blobSha": "aa3031d2778f033c4e569c23fcd7ac3906b87cdd",
+          "unit": "11",
+          "source": "proportion",
+          "definition": "An equation stating that two ratios are equal."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "03",
+          "source": "proportion",
+          "definition": "An equation stating that two ratios are equal."
+        },
+        {
+          "path": "data/curriculum-vocabulary/geometry/headwords-01.v1.json",
+          "blobSha": "21a27915aebdd74054178c37d7c58336cd4185d6",
+          "unit": "05",
+          "source": "proportion",
+          "definition": "An equation asserting equality of two ratios."
+        }
+      ],
+      "translations": {
+        "zh": "比例式",
+        "de": "Proportion",
+        "ru": "пропорция",
+        "hi": "समानुपात",
+        "ja": "比例式",
+        "ko": "비례식",
+        "it": "proporzione",
+        "bn": "সমানুপাত"
+      },
+      "reviewNote": "Review as equality of ratios, not proportionality in general."
+    },
+    {
+      "headword": "percent",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "03",
+          "source": "percent",
+          "definition": "A ratio or rate per one hundred."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-04.v1.json",
+          "blobSha": "76c146604151512ca860f64d958d146ff5f5e338",
+          "unit": "05",
+          "source": "percent",
+          "definition": "A comparison written per one hundred."
+        }
+      ],
+      "translations": {
+        "zh": "百分数",
+        "de": "Prozent",
+        "ru": "процент",
+        "hi": "प्रतिशत",
+        "ja": "百分率",
+        "ko": "백분율",
+        "it": "percentuale",
+        "bn": "শতাংশ"
+      },
+      "reviewNote": "Review ratio per hundred, not percentage point."
+    }
+  ]
+}
