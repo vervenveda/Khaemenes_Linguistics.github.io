@@ -1,9 +1,9 @@
-/* Khaemenes shared translator loader v1.1.1
+/* Khaemenes shared translator loader v1.1.2
  * Additive and local-first. Runs after pre-existing page engines without replacing them.
  * Loads missing optional vocabulary resources in dependency order; never sends text.
  */
 (function(root){"use strict";
-const VERSION="1.1.1";
+const VERSION="1.1.2";
 const script=document.currentScript;
 const base=new URL(".",script.src);
 const definitions=[
@@ -25,13 +25,18 @@ function loadFile(name){
   document.head.appendChild(tag);
  });
 }
-async function ensure({full=false,upgradeLegacyCore=false}={}){
- if(active)return active;
+async function ensure({full=true,upgradeLegacyCore=full}={}){
+ if(active){
+  const report=await active;
+  if(full&&report.mode!=="complete")return ensure({full,upgradeLegacyCore});
+  return report;
+ }
  active=(async()=>{
   const records=[];
   for(const [key,file,ready] of definitions){
    if(!full&&["dictionary","lexicon","higherLearningLexicon","transliteration"].includes(key))continue;
-   const coreUpgrade=key==="core"&&upgradeLegacyCore&&typeof root.KhaemenesSovereignTranslate?.listLocalEntries!=="function";
+   const vocabularyLoaded=records.some(r=>["campus","dictionary","lexicon","higherLearningLexicon","transliteration"].includes(r.key)&&r.state==="loaded");
+   const coreUpgrade=key==="core"&&upgradeLegacyCore&&!!root.KhaemenesSovereignTranslate&&(typeof root.KhaemenesSovereignTranslate.listLocalEntries!=="function"||vocabularyLoaded);
    if(coreUpgrade&&full&&records.some(r=>["dictionary","lexicon","higherLearningLexicon","transliteration"].includes(r.key)&&!["existing","loaded"].includes(r.state))){records.push({key,state:"skipped-incomplete-resources"});continue}
    if(ready()&&!coreUpgrade){records.push({key,state:"existing"});continue}
    try{await loadFile(file);records.push({key,state:ready()?"loaded":"loaded-no-global"})}
