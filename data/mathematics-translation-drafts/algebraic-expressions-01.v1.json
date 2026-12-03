@@ -1,0 +1,589 @@
+{
+  "schema": "khaemenes-mathematics-translation-draft-v1",
+  "batch": "EF-TR08F.3",
+  "sourceTree": "f0e25571892f72285d9b1e937a4118b996150358",
+  "status": "unreviewed-editorial-draft",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "translationOrigin": "assistant-generated proposals; independent language review pending",
+  "languages": [
+    "zh",
+    "de",
+    "ru",
+    "hi",
+    "ja",
+    "ko",
+    "it",
+    "bn"
+  ],
+  "entries": [
+    {
+      "headword": "variable",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "00",
+          "source": "Variable",
+          "definition": "A symbol representing an unknown, changing, or generalized quantity."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "07",
+          "source": "Variable",
+          "definition": "A symbol representing an unknown, changing, or generalized quantity."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "12",
+          "source": "variable",
+          "definition": "A characteristic recorded for each case."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "13",
+          "source": "variable",
+          "definition": "A quantity or characteristic that may change."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-02.v1.json",
+          "blobSha": "2a26a3a3f068d61b8613d50e982db64aee40830f",
+          "unit": "02",
+          "source": "variable",
+          "definition": "A symbol representing an unspecified or changing number."
+        }
+      ],
+      "translations": {
+        "zh": "变量",
+        "de": "Variable",
+        "ru": "переменная",
+        "hi": "चर",
+        "ja": "変数",
+        "ko": "변수",
+        "it": "variabile",
+        "bn": "চলক"
+      },
+      "reviewNote": "Review algebraic variable and statistical characteristic contexts separately."
+    },
+    {
+      "headword": "constant",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "07",
+          "source": "Constant",
+          "definition": "A value that does not change within an expression or model."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "08",
+          "source": "Constant",
+          "definition": "A term without a variable."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "10",
+          "source": "constant",
+          "definition": "Not changing."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "13",
+          "source": "constant",
+          "definition": "A value held fixed in a model."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "02",
+          "source": "constant",
+          "definition": "A value that does not vary in the given expression or model."
+        }
+      ],
+      "translations": {
+        "zh": "常量",
+        "de": "Konstante",
+        "ru": "константа",
+        "hi": "अचर",
+        "ja": "定数",
+        "ko": "상수",
+        "it": "costante",
+        "bn": "ধ্রুবক"
+      },
+      "reviewNote": "Noun equivalents are proposed; the Unit 10 adjectival sense requires separate review and may require a different form."
+    },
+    {
+      "headword": "coefficient",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "00",
+          "source": "Coefficient",
+          "definition": "A numerical factor multiplying a variable term."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "06",
+          "source": "Coefficient",
+          "definition": "The numerical factor multiplying a power of ten in scientific notation."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "07",
+          "source": "Coefficient",
+          "definition": "A numerical factor multiplying a variable term."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-01.v1.json",
+          "blobSha": "5f38e659e4c61bc66c104a0c853e829d8ad75f8a",
+          "unit": "08",
+          "source": "Coefficient",
+          "definition": "The signed numerical factor multiplying a variable."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "02",
+          "source": "coefficient",
+          "definition": "A numerical factor multiplying a variable or a variable product."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-2/headwords-01.v1.json",
+          "blobSha": "e5a1da73922a875dcc8b1aba4e4d58b76f07b558",
+          "unit": "02",
+          "source": "coefficient",
+          "definition": "A numerical factor multiplying a variable term."
+        }
+      ],
+      "translations": {
+        "zh": "系数",
+        "de": "Koeffizient",
+        "ru": "коэффициент",
+        "hi": "गुणांक",
+        "ja": "係数",
+        "ko": "계수",
+        "it": "coefficiente",
+        "bn": "সহগ"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "term",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "07",
+          "source": "Term",
+          "definition": "One additive part of an expression."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "10",
+          "source": "term",
+          "definition": "One item in a sequence."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-02.v1.json",
+          "blobSha": "2a26a3a3f068d61b8613d50e982db64aee40830f",
+          "unit": "02",
+          "source": "term",
+          "definition": "A single addend in an algebraic expression, including its sign."
+        }
+      ],
+      "translations": {
+        "zh": "项",
+        "de": "Term",
+        "ru": "член",
+        "hi": "पद",
+        "ja": "項",
+        "ko": "항",
+        "it": "termine",
+        "bn": "পদ"
+      },
+      "reviewNote": "Distinguish additive expression terms from sequence members; German Folgeglied and Russian слагаемое may be needed in specific contexts."
+    },
+    {
+      "headword": "expression",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "01",
+          "source": "expression",
+          "definition": "A mathematical phrase made of numbers, variables, operations, or grouping symbols that represents a value."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "07",
+          "source": "Expression",
+          "definition": "A mathematical phrase made of numbers, variables, and operations."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "01",
+          "source": "expression",
+          "definition": "A mathematical phrase made from numbers, variables, and operations without an equality or inequality sign."
+        }
+      ],
+      "translations": {
+        "zh": "式",
+        "de": "mathematischer Ausdruck",
+        "ru": "выражение",
+        "hi": "व्यंजक",
+        "ja": "式",
+        "ko": "식",
+        "it": "espressione",
+        "bn": "রাশি"
+      },
+      "reviewNote": "Mathematical expression, not an equation or a linguistic expression; preserve regional terminology."
+    },
+    {
+      "headword": "equation",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "00",
+          "source": "Equation",
+          "definition": "A statement that two expressions have equal value."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "04",
+          "source": "equation",
+          "definition": "A statement that two mathematical expressions are equal."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "07",
+          "source": "Equation",
+          "definition": "A statement that two expressions are equal."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "08",
+          "source": "Equation",
+          "definition": "A statement that two expressions have equal value."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "10",
+          "source": "equation",
+          "definition": "A statement that two expressions have equal value."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "13",
+          "source": "equation",
+          "definition": "A statement that two expressions are equal."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "03",
+          "source": "equation",
+          "definition": "A mathematical statement that two expressions are equal."
+        }
+      ],
+      "translations": {
+        "zh": "方程",
+        "de": "Gleichung",
+        "ru": "уравнение",
+        "hi": "समीकरण",
+        "ja": "方程式",
+        "ko": "방정식",
+        "it": "equazione",
+        "bn": "সমীকরণ"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "inequality",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "02",
+          "source": "inequality",
+          "definition": "A mathematical statement that compares quantities using symbols such as < or >."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "09",
+          "source": "inequality",
+          "definition": "A statement comparing two expressions by order rather than equality."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "13",
+          "source": "inequality",
+          "definition": "A comparison describing a range of values."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "04",
+          "source": "inequality",
+          "definition": "A comparison of expressions using <, >, ≤, or ≥ instead of equality."
+        }
+      ],
+      "translations": {
+        "zh": "不等式",
+        "de": "Ungleichung",
+        "ru": "неравенство",
+        "hi": "असमिका",
+        "ja": "不等式",
+        "ko": "부등식",
+        "it": "disequazione",
+        "bn": "অসমতা"
+      },
+      "reviewNote": "Review mathematical order relation and equation-solving terminology, especially Italian disuguaglianza versus disequazione."
+    },
+    {
+      "headword": "like terms",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "07",
+          "source": "Like terms",
+          "definition": "Terms with exactly the same variable part."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "02",
+          "source": "like terms",
+          "definition": "Terms that have identical variable factors and exponents, so their coefficients can be combined."
+        }
+      ],
+      "translations": {
+        "zh": "同类项",
+        "de": "gleichartige Terme",
+        "ru": "подобные слагаемые",
+        "hi": "सजातीय पद",
+        "ja": "同類項",
+        "ko": "동류항",
+        "it": "termini simili",
+        "bn": "সদৃশ পদ"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "inverse operation",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "00",
+          "source": "Inverse Operation",
+          "definition": "An operation that undoes another operation."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "06",
+          "source": "Inverse operation",
+          "definition": "An operation that reverses the effect of another operation."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "08",
+          "source": "Inverse Operation",
+          "definition": "An operation that undoes another operation."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "09",
+          "source": "inverse operation",
+          "definition": "An operation that undoes another operation."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-03.v1.json",
+          "blobSha": "cfb0518fa462c3d7899bbafab1287f89719224e0",
+          "unit": "13",
+          "source": "inverse operation",
+          "definition": "An operation that reverses another operation."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "03",
+          "source": "inverse operation",
+          "definition": "An operation that undoes another, such as division undoing multiplication."
+        }
+      ],
+      "translations": {
+        "zh": "逆运算",
+        "de": "Umkehroperation",
+        "ru": "обратная операция",
+        "hi": "प्रतिलोम संक्रिया",
+        "ja": "逆演算",
+        "ko": "역연산",
+        "it": "operazione inversa",
+        "bn": "বিপরীত প্রক্রিয়া"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "distributive property",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "07",
+          "source": "Distributive property",
+          "definition": "A property multiplying a factor by every term in a group."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "08",
+          "source": "Distributive Property",
+          "definition": "Multiplying a factor by every term in a grouped sum or difference."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-02.v1.json",
+          "blobSha": "9de2d52a1c8e43838178311e20bdf500158ea98e",
+          "unit": "09",
+          "source": "distributive property",
+          "definition": "A property multiplying a factor across a sum or difference."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-01.v1.json",
+          "blobSha": "3c2b86c86eb84c4660db914d33591139259bdb19",
+          "unit": "02",
+          "source": "distributive property",
+          "definition": "The rule a(b+c)=ab+ac, which also works in reverse for factoring."
+        }
+      ],
+      "translations": {
+        "zh": "分配律",
+        "de": "Distributivgesetz",
+        "ru": "распределительное свойство",
+        "hi": "वितरण नियम",
+        "ja": "分配法則",
+        "ko": "분배법칙",
+        "it": "proprietà distributiva",
+        "bn": "বণ্টন বিধি"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    },
+    {
+      "headword": "solution",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "00",
+          "source": "Solution",
+          "definition": "A value that makes an equation true."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "08",
+          "source": "Solution",
+          "definition": "A value that makes an equation true."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-02.v1.json",
+          "blobSha": "2a26a3a3f068d61b8613d50e982db64aee40830f",
+          "unit": "03",
+          "source": "solution",
+          "definition": "A value of a variable that makes an equation true."
+        }
+      ],
+      "translations": {
+        "zh": "解",
+        "de": "Lösung",
+        "ru": "решение",
+        "hi": "हल",
+        "ja": "解",
+        "ko": "해",
+        "it": "soluzione",
+        "bn": "সমাধান"
+      },
+      "reviewNote": "Distinguish the value satisfying an equation from the procedure used to solve it."
+    },
+    {
+      "headword": "substitution",
+      "scope": "context-only",
+      "contexts": [
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "07",
+          "source": "Substitution",
+          "definition": "Replacing a variable with a specified value."
+        },
+        {
+          "path": "data/curriculum-vocabulary/pre-algebra/headwords-06.v1.json",
+          "blobSha": "93c8e19d3eb8cce4f66661ebf98b4f5b7c5a9fba",
+          "unit": "13",
+          "source": "substitution",
+          "definition": "Replacing a variable with a value or expression."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-02.v1.json",
+          "blobSha": "2a26a3a3f068d61b8613d50e982db64aee40830f",
+          "unit": "02",
+          "source": "substitution",
+          "definition": "Replacing a variable with a specified number or expression."
+        },
+        {
+          "path": "data/curriculum-vocabulary/algebra-1/headwords-02.v1.json",
+          "blobSha": "2a26a3a3f068d61b8613d50e982db64aee40830f",
+          "unit": "07",
+          "source": "substitution",
+          "definition": "Replacing a variable with an equivalent expression."
+        }
+      ],
+      "translations": {
+        "zh": "代入",
+        "de": "Einsetzen",
+        "ru": "подстановка",
+        "hi": "प्रतिस्थापन",
+        "ja": "代入",
+        "ko": "대입",
+        "it": "sostituzione",
+        "bn": "প্রতিস্থাপন"
+      },
+      "reviewNote": "Review against exact curriculum definitions before any release."
+    }
+  ]
+}
