@@ -1,0 +1,20 @@
+name: Expanded vocabulary discovery inventory
+on:
+  pull_request:
+    paths:
+      - 'data/vocabulary-federation-expanded-discovery.v1.json'
+      - 'scripts/expanded-vocabulary-discovery.mjs'
+      - '.github/workflows/expanded-vocabulary-discovery.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/expanded-vocabulary-discovery.mjs > expanded-vocabulary-discovery.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: expanded-vocabulary-discovery
+          path: expanded-vocabulary-discovery.json
