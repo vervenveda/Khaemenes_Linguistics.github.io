@@ -5,6 +5,22 @@ const root=new URL('../',import.meta.url);
 const digest=x=>createHash('sha256').update(x).digest('hex');
 const read=p=>{const bytes=fs.readFileSync(new URL(p,root));return {data:JSON.parse(bytes),sha256:digest(bytes)}};
 const languages=new Set(['es','fr','ar','zh','de','ru','pt','hi','ja','ko','it','bn']);
+// Retain editorial notes and exact source definitions separately; never infer missing text.
+const nonempty=value=>typeof value==='string'&&value.trim().length>0;
+export function resolveEditorialContext(entry,math){
+ if(!math){
+  if(!nonempty(entry.context))throw Error('Missing academic source context');
+  return {context:entry.context,contextOrigin:'academic-source-context',contextReferences:entry.relatedSourceRecords??[]};
+ }
+ if(!Array.isArray(entry.contexts)||!entry.contexts.length)throw Error('Missing mathematics source references');
+ for(const ref of entry.contexts){
+  if(!ref||typeof ref.path!=='string'||!/^data\/curriculum-vocabulary\/[a-z0-9-]+\/headwords-\d+\.v1\.json$/.test(ref.path)||!/^[a-f0-9]{40}$/.test(ref.blobSha)||!nonempty(ref.unit)||!nonempty(ref.source)||!nonempty(ref.definition))throw Error('Invalid mathematics source context');
+ }
+ const definitions=[...new Set(entry.contexts.map(ref=>ref.definition))];
+ if(nonempty(entry.reviewNote))return {context:entry.reviewNote,contextOrigin:'editorial-review-note',sourceDefinitions:definitions,contextReferences:entry.contexts};
+ if(definitions.length!==1)throw Error('Ambiguous mathematics context without review note');
+ return {context:definitions[0],contextOrigin:'source-definition',sourceDefinitions:definitions,contextReferences:entry.contexts};
+}
 export function buildRegistry(){
  const rows=[],ids=new Set();
  const add=(row)=>{
@@ -39,7 +55,9 @@ export function buildRegistry(){
   if(j.runtimeAuthority!==false||j.publicationApproved!==false||j.status!=='unreviewed-editorial-draft')throw Error('Draft authority');
   for(const [i,e] of j.entries.entries()){
    const math=path.includes('/mathematics-');
-   add({term:math?e.headword:e.source,context:math?e.reviewNote:e.context,subject:math?'mathematics':'academic-language',kind:'editorial-translation-proposal',translations:e.translations,contextReferences:math?e.contexts:undefined,provenance:{repository,path,sha256,locator:[i],originalSources:j.sources??(j.source?[j.source]:[]),sourceId:e.sourceId??null,sourcePath:e.sourcePath??null,sourceTree:j.sourceTree??null}});
+   let resolved;
+   try{resolved=resolveEditorialContext(e,math)}catch(error){throw Error(path+' entry '+i+': '+error.message)}
+   add({term:math?e.headword:e.source,...resolved,subject:math?'mathematics':'academic-language',kind:'editorial-translation-proposal',translations:e.translations,scope:e.scope??null,senseRestriction:e.senseRestriction??null,provenance:{repository,path,sha256,locator:[i],originalSources:[...(j.sources??(j.source?[j.source]:[])),...(j.relatedSource?[j.relatedSource]:[])],sourceId:e.sourceId??null,sourcePath:e.sourcePath??null,sourceTree:j.sourceTree??null}});
   }
  }
  const groups=new Map();
