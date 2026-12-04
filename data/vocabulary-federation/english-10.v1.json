@@ -1,0 +1,2150 @@
+{
+  "schema": "khaemenes-curriculum-source-conservation-v1",
+  "repository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "38e906a3880f886f4820b65c5d085af58e24f62b",
+  "subject": "language-arts",
+  "course": "english-10",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "status": "source-attributed-unreviewed",
+  "files": [
+    {
+      "path": "courses/language-arts/english-10/units/unit-01/vocabulary.json",
+      "blobSha": "9739470fa2581937ae5a0ee794b00fee8e89fcfa",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "01",
+        "title": "Foundations of Scholarly Reading & Writing",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u01-01",
+            "term": "diagnostic",
+            "en": "diagnostic",
+            "definition": "An initial task used to identify a learner's present strengths and needs.",
+            "context": "Use “diagnostic” to analyze or explain a specific example from Course Launch, Diagnostic & Scholar Habits. Support your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-02",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information, details, or examples used to support a claim.",
+            "context": "Use “evidence” to analyze or explain a specific example from Course Launch, Diagnostic & Scholar Habits. Support your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-03",
+            "term": "analysis",
+            "en": "analysis",
+            "definition": "Careful examination of parts and relationships to explain meaning or significance.",
+            "context": "Use “analysis” to analyze or explain a specific example from Course Launch, Diagnostic & Scholar Habits. Support your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-04",
+            "term": "portfolio",
+            "en": "portfolio",
+            "definition": "A purposeful collection of work demonstrating learning and development.",
+            "context": "Use “portfolio” to analyze or explain a specific example from Course Launch, Diagnostic & Scholar Habits. Support your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-05",
+            "term": "reflection",
+            "en": "reflection",
+            "definition": "Thoughtful examination of one's choices, learning, and next steps.",
+            "context": "Use “reflection” to analyze or explain a specific example from Course Launch, Diagnostic & Scholar Habits. Support your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-06",
+            "term": "annotation",
+            "en": "annotation",
+            "definition": "A note or mark added to a text to record observations, questions, or interpretations.",
+            "context": "Use “annotation” to analyze or explain a specific example from Close Reading, Annotation & Inference. Support your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-07",
+            "term": "inference",
+            "en": "inference",
+            "definition": "A conclusion reached by reasoning from evidence and what is already known.",
+            "context": "Use “inference” to analyze or explain a specific example from Close Reading, Annotation & Inference. Support your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-08",
+            "term": "significance",
+            "en": "significance",
+            "definition": "The importance of a detail, event, or idea to an interpretation.",
+            "context": "Use “significance” to analyze or explain a specific example from Close Reading, Annotation & Inference. Support your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-09",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Use “context” to analyze or explain a specific example from Close Reading, Annotation & Inference. Support your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-10",
+            "term": "reasoning",
+            "en": "reasoning",
+            "definition": "The process of drawing and explaining conclusions from evidence.",
+            "context": "Use “reasoning” to analyze or explain a specific example from Close Reading, Annotation & Inference. Support your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-11",
+            "term": "paraphrase",
+            "en": "paraphrase",
+            "definition": "Restating a specific idea from a source in your own words while preserving its meaning.",
+            "context": "Use “paraphrase” to analyze or explain a specific example from Paraphrase, Summary, Academic Integrity & FAST Baseline. Support your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-12",
+            "term": "summary",
+            "en": "summary",
+            "definition": "A concise account of a text's main ideas or events.",
+            "context": "Use “summary” to analyze or explain a specific example from Paraphrase, Summary, Academic Integrity & FAST Baseline. Support your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-13",
+            "term": "attribution",
+            "en": "attribution",
+            "definition": "Clearly identifying the source or creator of words, ideas, or evidence.",
+            "context": "Use “attribution” to analyze or explain a specific example from Paraphrase, Summary, Academic Integrity & FAST Baseline. Support your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-14",
+            "term": "integrity",
+            "en": "integrity",
+            "definition": "Honesty and responsibility in representing one's own and others' work.",
+            "context": "Use “integrity” to analyze or explain a specific example from Paraphrase, Summary, Academic Integrity & FAST Baseline. Support your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u01-15",
+            "term": "baseline",
+            "en": "baseline",
+            "definition": "An initial measure against which later progress can be evaluated.",
+            "context": "Use “baseline” to analyze or explain a specific example from Paraphrase, Summary, Academic Integrity & FAST Baseline. Support your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-02/vocabulary.json",
+      "blobSha": "198d88c5a03feaf46ef683d8d1789ff196694e4c",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "02",
+        "title": "Coming-of-Age & Literary Layers",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u02-01",
+            "term": "setting",
+            "en": "setting",
+            "definition": "The time, place, and social conditions of a narrative.",
+            "context": "Use “setting” to analyze or explain a specific example from Literary Elements & Layers of Meaning. Support your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-02",
+            "term": "conflict",
+            "en": "conflict",
+            "definition": "A struggle between opposing forces, desires, or values in a narrative.",
+            "context": "Use “conflict” to analyze or explain a specific example from Literary Elements & Layers of Meaning. Support your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-03",
+            "term": "point of view",
+            "en": "point of view",
+            "definition": "The position or perspective from which a story is told.",
+            "context": "Use “point of view” to analyze or explain a specific example from Literary Elements & Layers of Meaning. Support your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-04",
+            "term": "layer",
+            "en": "layer",
+            "definition": "An additional level of meaning or complexity.",
+            "context": "Use “layer” to analyze or explain a specific example from Literary Elements & Layers of Meaning. Support your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-05",
+            "term": "style",
+            "en": "style",
+            "definition": "The distinctive language and structural choices used by a writer.",
+            "context": "Use “style” to analyze or explain a specific example from Literary Elements & Layers of Meaning. Support your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-06",
+            "term": "characterization",
+            "en": "characterization",
+            "definition": "The ways an author reveals a character's traits, values, and development.",
+            "context": "Use “characterization” to analyze or explain a specific example from Characterization, Conflict & Coming-of-Age. Support your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-07",
+            "term": "motivation",
+            "en": "motivation",
+            "definition": "The reason behind a character's choices or behavior.",
+            "context": "Use “motivation” to analyze or explain a specific example from Characterization, Conflict & Coming-of-Age. Support your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-08",
+            "term": "maturity",
+            "en": "maturity",
+            "definition": "Growth in judgment, responsibility, or emotional understanding.",
+            "context": "Use “maturity” to analyze or explain a specific example from Characterization, Conflict & Coming-of-Age. Support your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-09",
+            "term": "disillusionment",
+            "en": "disillusionment",
+            "definition": "The loss of an idealized belief after confronting a less favorable reality.",
+            "context": "Use “disillusionment” to analyze or explain a specific example from Characterization, Conflict & Coming-of-Age. Support your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-10",
+            "term": "identity",
+            "en": "identity",
+            "definition": "A person's sense of self or defining characteristics.",
+            "context": "Use “identity” to analyze or explain a specific example from Characterization, Conflict & Coming-of-Age. Support your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-11",
+            "term": "perspective",
+            "en": "perspective",
+            "definition": "A particular standpoint through which events or ideas are understood.",
+            "context": "Use “perspective” to analyze or explain a specific example from Conflicting Perspectives & Point of View. Support your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-12",
+            "term": "bias",
+            "en": "bias",
+            "definition": "A tendency or perspective that can shape the selection or interpretation of information.",
+            "context": "Use “bias” to analyze or explain a specific example from Conflicting Perspectives & Point of View. Support your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-13",
+            "term": "empathy",
+            "en": "empathy",
+            "definition": "The capacity to understand or appreciate another person's feelings or situation.",
+            "context": "Use “empathy” to analyze or explain a specific example from Conflicting Perspectives & Point of View. Support your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-14",
+            "term": "tension",
+            "en": "tension",
+            "definition": "A sense of uncertainty or pressure arising from opposing possibilities.",
+            "context": "Use “tension” to analyze or explain a specific example from Conflicting Perspectives & Point of View. Support your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u02-15",
+            "term": "reliability",
+            "en": "reliability",
+            "definition": "The extent to which a narrator's account can be considered credible or accurate.",
+            "context": "Use “reliability” to analyze or explain a specific example from Conflicting Perspectives & Point of View. Support your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-03/vocabulary.json",
+      "blobSha": "8d6598f9c5d70a243db3a6cddd339d87f043d0d0",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "03",
+        "title": "Theme, Voice & Literary Analysis",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u03-01",
+            "term": "theme",
+            "en": "theme",
+            "definition": "A central idea or question developed through a literary work.",
+            "context": "Use “theme” to analyze or explain a specific example from Universal Themes Across Texts. Support your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-02",
+            "term": "universal",
+            "en": "universal",
+            "definition": "Relating broadly across people, cultures, or circumstances, though not necessarily without exceptions.",
+            "context": "Use “universal” to analyze or explain a specific example from Universal Themes Across Texts. Support your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-03",
+            "term": "motif",
+            "en": "motif",
+            "definition": "A recurring element that helps develop a work's ideas or effects.",
+            "context": "Use “motif” to analyze or explain a specific example from Universal Themes Across Texts. Support your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-04",
+            "term": "development",
+            "en": "development",
+            "definition": "The progressive elaboration or change of an idea, character, or structure.",
+            "context": "Use “development” to analyze or explain a specific example from Universal Themes Across Texts. Support your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-05",
+            "term": "comparison",
+            "en": "comparison",
+            "definition": "Examination of similarities and differences to clarify meaning.",
+            "context": "Use “comparison” to analyze or explain a specific example from Universal Themes Across Texts. Support your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-06",
+            "term": "diction",
+            "en": "diction",
+            "definition": "A writer's choice of words and the effects of those choices.",
+            "context": "Use “diction” to analyze or explain a specific example from Diction, Syntax, Voice & Tone. Support your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-07",
+            "term": "syntax",
+            "en": "syntax",
+            "definition": "The arrangement of words and phrases to form meaningful sentences.",
+            "context": "Use “syntax” to analyze or explain a specific example from Diction, Syntax, Voice & Tone. Support your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-08",
+            "term": "voice",
+            "en": "voice",
+            "definition": "The distinctive personality or quality conveyed by a speaker or writer.",
+            "context": "Use “voice” to analyze or explain a specific example from Diction, Syntax, Voice & Tone. Support your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-09",
+            "term": "tone",
+            "en": "tone",
+            "definition": "The attitude toward a subject or audience conveyed by a work's language.",
+            "context": "Use “tone” to analyze or explain a specific example from Diction, Syntax, Voice & Tone. Support your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-10",
+            "term": "cadence",
+            "en": "cadence",
+            "definition": "The rhythmic rise and fall of language as it is spoken or read.",
+            "context": "Use “cadence” to analyze or explain a specific example from Diction, Syntax, Voice & Tone. Support your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-11",
+            "term": "thesis",
+            "en": "thesis",
+            "definition": "The central interpretive claim that an essay develops and supports.",
+            "context": "Use “thesis” to analyze or explain a specific example from Literary Analysis Essay & Revision. Support your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-12",
+            "term": "commentary",
+            "en": "commentary",
+            "definition": "A writer's explanation of how evidence supports an interpretation.",
+            "context": "Use “commentary” to analyze or explain a specific example from Literary Analysis Essay & Revision. Support your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-13",
+            "term": "elaboration",
+            "en": "elaboration",
+            "definition": "Adding meaningful detail, examples, or reasoning to develop a point.",
+            "context": "Use “elaboration” to analyze or explain a specific example from Literary Analysis Essay & Revision. Support your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-14",
+            "term": "cohesion",
+            "en": "cohesion",
+            "definition": "The linguistic connections that help sentences and ideas flow together.",
+            "context": "Use “cohesion” to analyze or explain a specific example from Literary Analysis Essay & Revision. Support your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u03-15",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, organization, and expression.",
+            "context": "Use “revision” to analyze or explain a specific example from Literary Analysis Essay & Revision. Support your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-04/vocabulary.json",
+      "blobSha": "b47185257e3007428107657451be7d72d5083093",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "04",
+        "title": "American Speeches, Essays & Rhetoric",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u04-01",
+            "term": "central idea",
+            "en": "central idea",
+            "definition": "The main point developed throughout an informational text.",
+            "context": "Use “central idea” to analyze or explain a specific example from Historical American Speeches: Central Ideas & Structure. Support your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-02",
+            "term": "structure",
+            "en": "structure",
+            "definition": "The arrangement and relationships of a text's parts.",
+            "context": "Use “structure” to analyze or explain a specific example from Historical American Speeches: Central Ideas & Structure. Support your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-03",
+            "term": "historical context",
+            "en": "historical context",
+            "definition": "The circumstances, beliefs, and events surrounding a text's creation.",
+            "context": "Use “historical context” to analyze or explain a specific example from Historical American Speeches: Central Ideas & Structure. Support your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-04",
+            "term": "development",
+            "en": "development",
+            "definition": "The progressive elaboration or change of an idea, character, or structure.",
+            "context": "Use “development” to analyze or explain a specific example from Historical American Speeches: Central Ideas & Structure. Support your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-05",
+            "term": "support",
+            "en": "support",
+            "definition": "Reasons, examples, and evidence offered to establish a claim.",
+            "context": "Use “support” to analyze or explain a specific example from Historical American Speeches: Central Ideas & Structure. Support your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-06",
+            "term": "purpose",
+            "en": "purpose",
+            "definition": "The aim a writer or speaker hopes to accomplish.",
+            "context": "Use “purpose” to analyze or explain a specific example from Purpose, Audience, Rhetorical Situation & Appeals. Support your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-07",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The people a message is intended to reach or influence.",
+            "context": "Use “audience” to analyze or explain a specific example from Purpose, Audience, Rhetorical Situation & Appeals. Support your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-08",
+            "term": "occasion",
+            "en": "occasion",
+            "definition": "The event or circumstance that prompts a particular message.",
+            "context": "Use “occasion” to analyze or explain a specific example from Purpose, Audience, Rhetorical Situation & Appeals. Support your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-09",
+            "term": "ethos",
+            "en": "ethos",
+            "definition": "An appeal grounded in a speaker's perceived character, credibility, or authority.",
+            "context": "Use “ethos” to analyze or explain a specific example from Purpose, Audience, Rhetorical Situation & Appeals. Support your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-10",
+            "term": "pathos",
+            "en": "pathos",
+            "definition": "An appeal that engages an audience's feelings or values.",
+            "context": "Use “pathos” to analyze or explain a specific example from Purpose, Audience, Rhetorical Situation & Appeals. Support your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-11",
+            "term": "rhetoric",
+            "en": "rhetoric",
+            "definition": "The strategic use of language and other symbols to address an audience for a purpose.",
+            "context": "Use “rhetoric” to analyze or explain a specific example from Rhetorical Devices, Figurative Language & Analysis Essay. Support your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-12",
+            "term": "parallelism",
+            "en": "parallelism",
+            "definition": "The repetition of similar grammatical structures for clarity or emphasis.",
+            "context": "Use “parallelism” to analyze or explain a specific example from Rhetorical Devices, Figurative Language & Analysis Essay. Support your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-13",
+            "term": "anaphora",
+            "en": "anaphora",
+            "definition": "Repetition of a word or phrase at the beginnings of successive clauses or lines.",
+            "context": "Use “anaphora” to analyze or explain a specific example from Rhetorical Devices, Figurative Language & Analysis Essay. Support your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-14",
+            "term": "analogy",
+            "en": "analogy",
+            "definition": "A comparison that explains an unfamiliar idea through a relevant similarity.",
+            "context": "Use “analogy” to analyze or explain a specific example from Rhetorical Devices, Figurative Language & Analysis Essay. Support your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u04-15",
+            "term": "effect",
+            "en": "effect",
+            "definition": "A result produced by a choice, event, or rhetorical technique.",
+            "context": "Use “effect” to analyze or explain a specific example from Rhetorical Devices, Figurative Language & Analysis Essay. Support your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-05/vocabulary.json",
+      "blobSha": "92ff717e4a1097c428243794dadb1693fe9552ca",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "05",
+        "title": "Argument, Debate & Civic Discourse",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u05-01",
+            "term": "claim",
+            "en": "claim",
+            "definition": "A statement or position that requires support through reasoning or evidence.",
+            "context": "Use “claim” to analyze or explain a specific example from Opposing Arguments & Validity. Support your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-02",
+            "term": "validity",
+            "en": "validity",
+            "definition": "The soundness of a reasoning process or the extent to which a measure assesses what it claims.",
+            "context": "Use “validity” to analyze or explain a specific example from Opposing Arguments & Validity. Support your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-03",
+            "term": "reasoning",
+            "en": "reasoning",
+            "definition": "The process of drawing and explaining conclusions from evidence.",
+            "context": "Use “reasoning” to analyze or explain a specific example from Opposing Arguments & Validity. Support your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-04",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information, details, or examples used to support a claim.",
+            "context": "Use “evidence” to analyze or explain a specific example from Opposing Arguments & Validity. Support your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-05",
+            "term": "fallacy",
+            "en": "fallacy",
+            "definition": "An error in reasoning that weakens an argument.",
+            "context": "Use “fallacy” to analyze or explain a specific example from Opposing Arguments & Validity. Support your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-06",
+            "term": "counterclaim",
+            "en": "counterclaim",
+            "definition": "A claim presenting an alternative or opposing position.",
+            "context": "Use “counterclaim” to analyze or explain a specific example from Claim, Evidence, Counterclaim & Rebuttal. Support your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-07",
+            "term": "rebuttal",
+            "en": "rebuttal",
+            "definition": "A reasoned response challenging an opposing claim or evidence.",
+            "context": "Use “rebuttal” to analyze or explain a specific example from Claim, Evidence, Counterclaim & Rebuttal. Support your explanation with evidence.",
+            "weeks": [
+              14,
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-08",
+            "term": "warrant",
+            "en": "warrant",
+            "definition": "Reasoning that explains why particular evidence supports a claim.",
+            "context": "Use “warrant” to analyze or explain a specific example from Claim, Evidence, Counterclaim & Rebuttal. Support your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-09",
+            "term": "qualification",
+            "en": "qualification",
+            "definition": "A limit or condition added to make a claim more accurate.",
+            "context": "Use “qualification” to analyze or explain a specific example from Claim, Evidence, Counterclaim & Rebuttal. Support your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-10",
+            "term": "credibility",
+            "en": "credibility",
+            "definition": "The degree to which a source deserves confidence for a particular claim.",
+            "context": "Use “credibility” to analyze or explain a specific example from Claim, Evidence, Counterclaim & Rebuttal. Support your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-11",
+            "term": "delivery",
+            "en": "delivery",
+            "definition": "The manner in which a speaker presents a message through voice and physical expression.",
+            "context": "Use “delivery” to analyze or explain a specific example from Oral Argument, Discussion & Formal Debate. Support your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-12",
+            "term": "active listening",
+            "en": "active listening",
+            "definition": "Attentive listening that seeks understanding and responds thoughtfully.",
+            "context": "Use “active listening” to analyze or explain a specific example from Oral Argument, Discussion & Formal Debate. Support your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-13",
+            "term": "clarity",
+            "en": "clarity",
+            "definition": "The quality of being understandable and precisely expressed.",
+            "context": "Use “clarity” to analyze or explain a specific example from Oral Argument, Discussion & Formal Debate. Support your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u05-14",
+            "term": "civility",
+            "en": "civility",
+            "definition": "Respectful conduct when discussing or disagreeing with others.",
+            "context": "Use “civility” to analyze or explain a specific example from Oral Argument, Discussion & Formal Debate. Support your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-06/vocabulary.json",
+      "blobSha": "ff5fd85a09647814a69b308cb6c472877d4c13c1",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "06",
+        "title": "Synthesis & Midyear Mastery",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u06-01",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "Combining evidence or ideas from multiple sources into a coherent interpretation.",
+            "context": "Use “synthesis” to analyze or explain a specific example from Expository Synthesis Across Sources. Support your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-02",
+            "term": "connection",
+            "en": "connection",
+            "definition": "A meaningful relationship between ideas or sources.",
+            "context": "Use “connection” to analyze or explain a specific example from Expository Synthesis Across Sources. Support your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-03",
+            "term": "pattern",
+            "en": "pattern",
+            "definition": "A repeated or recognizable arrangement of details or events.",
+            "context": "Use “pattern” to analyze or explain a specific example from Expository Synthesis Across Sources. Support your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-04",
+            "term": "source role",
+            "en": "source role",
+            "definition": "The particular contribution a source makes to a larger argument or explanation.",
+            "context": "Use “source role” to analyze or explain a specific example from Expository Synthesis Across Sources. Support your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-05",
+            "term": "coherence",
+            "en": "coherence",
+            "definition": "The logical and understandable connection among ideas in a text.",
+            "context": "Use “coherence” to analyze or explain a specific example from Expository Synthesis Across Sources. Support your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-06",
+            "term": "convention",
+            "en": "convention",
+            "definition": "An accepted rule or customary practice in language or a genre.",
+            "context": "Use “convention” to analyze or explain a specific example from Grammar, Style, Vocabulary & Writing Portfolio. Support your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-07",
+            "term": "etymology",
+            "en": "etymology",
+            "definition": "The study of a word's origins and historical development.",
+            "context": "Use “etymology” to analyze or explain a specific example from Grammar, Style, Vocabulary & Writing Portfolio. Support your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-08",
+            "term": "derivation",
+            "en": "derivation",
+            "definition": "The formation of a word from another form or root.",
+            "context": "Use “derivation” to analyze or explain a specific example from Grammar, Style, Vocabulary & Writing Portfolio. Support your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-09",
+            "term": "precision",
+            "en": "precision",
+            "definition": "The quality of expressing an idea accurately and specifically.",
+            "context": "Use “precision” to analyze or explain a specific example from Grammar, Style, Vocabulary & Writing Portfolio. Support your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-10",
+            "term": "fluency",
+            "en": "fluency",
+            "definition": "The ability to use language smoothly and effectively.",
+            "context": "Use “fluency” to analyze or explain a specific example from Grammar, Style, Vocabulary & Writing Portfolio. Support your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-11",
+            "term": "mastery",
+            "en": "mastery",
+            "definition": "A demonstrated level of command of defined learning objectives.",
+            "context": "Use “mastery” to analyze or explain a specific example from Midterm Review, Assessment & Reflection. Support your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-12",
+            "term": "transfer",
+            "en": "transfer",
+            "definition": "Applying knowledge or skills learned in one situation to a different one.",
+            "context": "Use “transfer” to analyze or explain a specific example from Midterm Review, Assessment & Reflection. Support your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-13",
+            "term": "correction",
+            "en": "correction",
+            "definition": "A revision that fixes an identified error.",
+            "context": "Use “correction” to analyze or explain a specific example from Midterm Review, Assessment & Reflection. Support your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-14",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information, details, or examples used to support a claim.",
+            "context": "Use “evidence” to analyze or explain a specific example from Midterm Review, Assessment & Reflection. Support your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u06-15",
+            "term": "goal",
+            "en": "goal",
+            "definition": "A clearly defined result toward which learning or work is directed.",
+            "context": "Use “goal” to analyze or explain a specific example from Midterm Review, Assessment & Reflection. Support your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-07/vocabulary.json",
+      "blobSha": "22e46a944889b497c1293a02c33336a4fac86018",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "07",
+        "title": "Poetry, Ambiguity & Sound",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u07-01",
+            "term": "speaker",
+            "en": "speaker",
+            "definition": "The voice that speaks within a poem, not necessarily the poet.",
+            "context": "Use “speaker” to analyze or explain a specific example from Poetic Speaker, Layers & Ambiguity. Support your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-02",
+            "term": "ambiguity",
+            "en": "ambiguity",
+            "definition": "The possibility of more than one defensible interpretation.",
+            "context": "Use “ambiguity” to analyze or explain a specific example from Poetic Speaker, Layers & Ambiguity. Support your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-03",
+            "term": "image",
+            "en": "image",
+            "definition": "A description or representation that appeals to the senses or imagination.",
+            "context": "Use “image” to analyze or explain a specific example from Poetic Speaker, Layers & Ambiguity. Support your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-04",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "An explanation of meaning supported by attention to evidence and context.",
+            "context": "Use “interpretation” to analyze or explain a specific example from Poetic Speaker, Layers & Ambiguity. Support your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-05",
+            "term": "layer",
+            "en": "layer",
+            "definition": "An additional level of meaning or complexity.",
+            "context": "Use “layer” to analyze or explain a specific example from Poetic Speaker, Layers & Ambiguity. Support your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-06",
+            "term": "connotation",
+            "en": "connotation",
+            "definition": "An association or feeling suggested by a word beyond its literal definition.",
+            "context": "Use “connotation” to analyze or explain a specific example from Figurative Language, Mood & Connotation. Support your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-07",
+            "term": "mood",
+            "en": "mood",
+            "definition": "The emotional atmosphere evoked by a text.",
+            "context": "Use “mood” to analyze or explain a specific example from Figurative Language, Mood & Connotation. Support your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-08",
+            "term": "metaphor",
+            "en": "metaphor",
+            "definition": "A comparison that presents one thing as another without using 'like' or 'as'.",
+            "context": "Use “metaphor” to analyze or explain a specific example from Figurative Language, Mood & Connotation. Support your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-09",
+            "term": "symbol",
+            "en": "symbol",
+            "definition": "A person, object, or action that suggests meaning beyond its literal role.",
+            "context": "Use “symbol” to analyze or explain a specific example from Figurative Language, Mood & Connotation. Support your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-10",
+            "term": "imagery",
+            "en": "imagery",
+            "definition": "Descriptive language that evokes sensory experiences.",
+            "context": "Use “imagery” to analyze or explain a specific example from Figurative Language, Mood & Connotation. Support your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-11",
+            "term": "form",
+            "en": "form",
+            "definition": "The structural pattern or shape of a literary work.",
+            "context": "Use “form” to analyze or explain a specific example from Poetic Structure, Sound & Comparative Analysis. Support your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-12",
+            "term": "rhythm",
+            "en": "rhythm",
+            "definition": "The patterned movement of stressed sounds or beats in language.",
+            "context": "Use “rhythm” to analyze or explain a specific example from Poetic Structure, Sound & Comparative Analysis. Support your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-13",
+            "term": "alliteration",
+            "en": "alliteration",
+            "definition": "Repetition of initial consonant sounds in nearby words.",
+            "context": "Use “alliteration” to analyze or explain a specific example from Poetic Structure, Sound & Comparative Analysis. Support your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-14",
+            "term": "volta",
+            "en": "volta",
+            "definition": "A turn or significant shift in thought, emotion, or argument within a poem.",
+            "context": "Use “volta” to analyze or explain a specific example from Poetic Structure, Sound & Comparative Analysis. Support your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u07-15",
+            "term": "stanza",
+            "en": "stanza",
+            "definition": "A group of lines forming a structural unit in a poem.",
+            "context": "Use “stanza” to analyze or explain a specific example from Poetic Structure, Sound & Comparative Analysis. Support your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-08/vocabulary.json",
+      "blobSha": "6eaa308338f4ccca19cbffc75274e6e2188ceaf1",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "08",
+        "title": "Classical, Mythic & Religious Adaptation",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u08-01",
+            "term": "myth",
+            "en": "myth",
+            "definition": "A traditional narrative conveying culturally important beliefs, origins, or values.",
+            "context": "Apply “myth” to a specific example from Mythical & Classical Source Texts; justify the explanation using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-02",
+            "term": "archetype",
+            "en": "archetype",
+            "definition": "A recurring character, situation, or image that appears across different stories and traditions.",
+            "context": "Apply “archetype” to a specific example from Mythical & Classical Source Texts; justify the explanation using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-03",
+            "term": "allusion",
+            "en": "allusion",
+            "definition": "An indirect reference to a person, event, text, or cultural idea.",
+            "context": "Apply “allusion” to a specific example from Mythical & Classical Source Texts; justify the explanation using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-04",
+            "term": "classical",
+            "en": "classical",
+            "definition": "Associated here with the literature and traditions of ancient Greece and Rome.",
+            "context": "Apply “classical” to a specific example from Mythical & Classical Source Texts; justify the explanation using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-05",
+            "term": "cultural value",
+            "en": "cultural value",
+            "definition": "A principle or ideal regarded as important by a particular community.",
+            "context": "Apply “cultural value” to a specific example from Mythical & Classical Source Texts; justify the explanation using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-06",
+            "term": "parable",
+            "en": "parable",
+            "definition": "A brief illustrative story often used to teach an ethical or spiritual lesson.",
+            "context": "Apply “parable” to a specific example from Religious Texts as Literature & Adaptation; justify the explanation using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-07",
+            "term": "sacred text",
+            "en": "sacred text",
+            "definition": "A writing regarded as religiously meaningful or authoritative by a community.",
+            "context": "Apply “sacred text” to a specific example from Religious Texts as Literature & Adaptation; justify the explanation using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-08",
+            "term": "adaptation",
+            "en": "adaptation",
+            "definition": "A creative reworking of an earlier text or story.",
+            "context": "Apply “adaptation” to a specific example from Religious Texts as Literature & Adaptation; justify the explanation using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-09",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Apply “context” to a specific example from Religious Texts as Literature & Adaptation; justify the explanation using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-10",
+            "term": "interpretive lens",
+            "en": "interpretive lens",
+            "definition": "A particular perspective or approach used to analyze a work.",
+            "context": "Apply “interpretive lens” to a specific example from Religious Texts as Literature & Adaptation; justify the explanation using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-11",
+            "term": "medium",
+            "en": "medium",
+            "definition": "The form or channel through which a message or artwork is presented.",
+            "context": "Apply “medium” to a specific example from Adaptation Across Media & Comparative Essay; justify the explanation using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-12",
+            "term": "transformation",
+            "en": "transformation",
+            "definition": "A meaningful change in form, character, condition, or meaning.",
+            "context": "Apply “transformation” to a specific example from Adaptation Across Media & Comparative Essay; justify the explanation using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-13",
+            "term": "omission",
+            "en": "omission",
+            "definition": "Information or material that has been left out.",
+            "context": "Apply “omission” to a specific example from Adaptation Across Media & Comparative Essay; justify the explanation using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-14",
+            "term": "emphasis",
+            "en": "emphasis",
+            "definition": "Extra prominence given to a word or idea to signal importance.",
+            "context": "Apply “emphasis” to a specific example from Adaptation Across Media & Comparative Essay; justify the explanation using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u08-15",
+            "term": "fidelity",
+            "en": "fidelity",
+            "definition": "The degree to which an adaptation preserves features of its source.",
+            "context": "Apply “fidelity” to a specific example from Adaptation Across Media & Comparative Essay; justify the explanation using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-09/vocabulary.json",
+      "blobSha": "f9cba6c68eccc93e7cc20b8734ab599f936a096c",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "09",
+        "title": "Research Foundations",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u09-01",
+            "term": "inquiry",
+            "en": "inquiry",
+            "definition": "A systematic process of asking questions and investigating possible answers.",
+            "context": "Apply “inquiry” to a specific example from Research Questions, Scope & Inquiry Design; justify the explanation using evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-02",
+            "term": "scope",
+            "en": "scope",
+            "definition": "The defined limits of a research question or investigation.",
+            "context": "Apply “scope” to a specific example from Research Questions, Scope & Inquiry Design; justify the explanation using evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-03",
+            "term": "subquestion",
+            "en": "subquestion",
+            "definition": "A focused question investigating one part of a larger research problem.",
+            "context": "Apply “subquestion” to a specific example from Research Questions, Scope & Inquiry Design; justify the explanation using evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-04",
+            "term": "feasibility",
+            "en": "feasibility",
+            "definition": "Whether a plan can be completed given available time, evidence, and resources.",
+            "context": "Apply “feasibility” to a specific example from Research Questions, Scope & Inquiry Design; justify the explanation using evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-05",
+            "term": "significance",
+            "en": "significance",
+            "definition": "The importance of a detail or finding to an interpretation or inquiry.",
+            "context": "Apply “significance” to a specific example from Research Questions, Scope & Inquiry Design; justify the explanation using evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-06",
+            "term": "reliability",
+            "en": "reliability",
+            "definition": "The extent to which a narrator's account can be considered credible or accurate.",
+            "context": "Apply “reliability” to a specific example from Source Reliability, Bias & Lateral Reading; justify the explanation using evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-07",
+            "term": "validity",
+            "en": "validity",
+            "definition": "The soundness of an inference or how well a measure assesses its intended subject.",
+            "context": "Apply “validity” to a specific example from Source Reliability, Bias & Lateral Reading; justify the explanation using evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-08",
+            "term": "bias",
+            "en": "bias",
+            "definition": "A tendency or perspective that can shape the selection or interpretation of information.",
+            "context": "Apply “bias” to a specific example from Source Reliability, Bias & Lateral Reading; justify the explanation using evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-09",
+            "term": "corroboration",
+            "en": "corroboration",
+            "definition": "Checking a claim against independent evidence or additional reliable sources.",
+            "context": "Apply “corroboration” to a specific example from Source Reliability, Bias & Lateral Reading; justify the explanation using evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-10",
+            "term": "lateral reading",
+            "en": "lateral reading",
+            "definition": "Evaluating a source by consulting independent information beyond that source.",
+            "context": "Apply “lateral reading” to a specific example from Source Reliability, Bias & Lateral Reading; justify the explanation using evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-11",
+            "term": "note-taking",
+            "en": "note-taking",
+            "definition": "Recording ideas and source details for later analysis and attribution.",
+            "context": "Apply “note-taking” to a specific example from Note-Taking, Paraphrase, Citation & Synthesis; justify the explanation using evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-12",
+            "term": "citation",
+            "en": "citation",
+            "definition": "A reference identifying the source of borrowed information, words, or ideas.",
+            "context": "Apply “citation” to a specific example from Note-Taking, Paraphrase, Citation & Synthesis; justify the explanation using evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-13",
+            "term": "plagiarism",
+            "en": "plagiarism",
+            "definition": "Presenting someone else's words, ideas, or work as one's own without appropriate acknowledgment.",
+            "context": "Apply “plagiarism” to a specific example from Note-Taking, Paraphrase, Citation & Synthesis; justify the explanation using evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-14",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "Combining evidence or ideas from multiple sources into a coherent interpretation.",
+            "context": "Apply “synthesis” to a specific example from Note-Taking, Paraphrase, Citation & Synthesis; justify the explanation using evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u09-15",
+            "term": "attribution",
+            "en": "attribution",
+            "definition": "Clearly identifying the source or creator of words, ideas, or evidence.",
+            "context": "Apply “attribution” to a specific example from Note-Taking, Paraphrase, Citation & Synthesis; justify the explanation using evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-10/vocabulary.json",
+      "blobSha": "fdb4ddad72af320cf4d032eeb84469bd7bef041d",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "10",
+        "title": "Research Writing & Digital Publication",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u10-01",
+            "term": "controlling idea",
+            "en": "controlling idea",
+            "definition": "The central explanatory point organizing an expository text.",
+            "context": "Apply “controlling idea” to a specific example from Expository Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-02",
+            "term": "organization",
+            "en": "organization",
+            "definition": "The purposeful arrangement of ideas and supporting evidence.",
+            "context": "Apply “organization” to a specific example from Expository Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-03",
+            "term": "explanation",
+            "en": "explanation",
+            "definition": "An account clarifying how or why something happens or means what it does.",
+            "context": "Apply “explanation” to a specific example from Expository Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-04",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "Combining evidence or ideas from multiple sources into a coherent interpretation.",
+            "context": "Apply “synthesis” to a specific example from Expository Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-05",
+            "term": "transition",
+            "en": "transition",
+            "definition": "A word, phrase, or passage connecting ideas or stages of an argument.",
+            "context": "Apply “transition” to a specific example from Expository Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-06",
+            "term": "nuance",
+            "en": "nuance",
+            "definition": "A subtle distinction in meaning, attitude, or interpretation.",
+            "context": "Apply “nuance” to a specific example from Argument Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-07",
+            "term": "counterclaim",
+            "en": "counterclaim",
+            "definition": "A claim presenting an alternative or opposing position.",
+            "context": "Apply “counterclaim” to a specific example from Argument Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-08",
+            "term": "rebuttal",
+            "en": "rebuttal",
+            "definition": "A reasoned response challenging an opposing claim or evidence.",
+            "context": "Apply “rebuttal” to a specific example from Argument Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-09",
+            "term": "limitation",
+            "en": "limitation",
+            "definition": "A restriction affecting the scope or strength of a claim.",
+            "context": "Apply “limitation” to a specific example from Argument Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-10",
+            "term": "implication",
+            "en": "implication",
+            "definition": "A consequence or meaning that may follow from a finding.",
+            "context": "Apply “implication” to a specific example from Argument Research Writing; justify the explanation using evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-11",
+            "term": "multimedia",
+            "en": "multimedia",
+            "definition": "Communication combining forms such as text, image, audio, or video.",
+            "context": "Apply “multimedia” to a specific example from Digital Publication, Multimedia & Presentation; justify the explanation using evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-12",
+            "term": "design",
+            "en": "design",
+            "definition": "Intentional planning of a communication's appearance and function.",
+            "context": "Apply “design” to a specific example from Digital Publication, Multimedia & Presentation; justify the explanation using evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-13",
+            "term": "accessibility",
+            "en": "accessibility",
+            "definition": "Designing information and experiences so people with different abilities can use them.",
+            "context": "Apply “accessibility” to a specific example from Digital Publication, Multimedia & Presentation; justify the explanation using evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-14",
+            "term": "publication",
+            "en": "publication",
+            "definition": "The act or process of making a completed work available to an audience.",
+            "context": "Apply “publication” to a specific example from Digital Publication, Multimedia & Presentation; justify the explanation using evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u10-15",
+            "term": "delivery",
+            "en": "delivery",
+            "definition": "The manner in which a speaker presents a message through voice and physical expression.",
+            "context": "Apply “delivery” to a specific example from Digital Publication, Multimedia & Presentation; justify the explanation using evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-11/vocabulary.json",
+      "blobSha": "5b0c6964d09f754b2cf5e60aa5e6be04306306ae",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "11",
+        "title": "Drama, Shakespeare & Performance",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u11-01",
+            "term": "stage direction",
+            "en": "stage direction",
+            "definition": "An instruction in a dramatic text indicating action, movement, setting, or delivery.",
+            "context": "Apply “stage direction” to a specific example from Drama Elements, Conflict, Irony & Stagecraft; justify the explanation using evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-02",
+            "term": "dramatic irony",
+            "en": "dramatic irony",
+            "definition": "A situation in which the audience knows something important that one or more characters do not.",
+            "context": "Apply “dramatic irony” to a specific example from Drama Elements, Conflict, Irony & Stagecraft; justify the explanation using evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-03",
+            "term": "dialogue",
+            "en": "dialogue",
+            "definition": "Spoken exchange between characters in a literary or dramatic work.",
+            "context": "Apply “dialogue” to a specific example from Drama Elements, Conflict, Irony & Stagecraft; justify the explanation using evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-04",
+            "term": "blocking",
+            "en": "blocking",
+            "definition": "Planned movements and positions of performers on a stage.",
+            "context": "Apply “blocking” to a specific example from Drama Elements, Conflict, Irony & Stagecraft; justify the explanation using evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-05",
+            "term": "scene",
+            "en": "scene",
+            "definition": "A passage that presents action or interaction unfolding in a particular time and place.",
+            "context": "Apply “scene” to a specific example from Drama Elements, Conflict, Irony & Stagecraft; justify the explanation using evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-06",
+            "term": "soliloquy",
+            "en": "soliloquy",
+            "definition": "A speech in which a character voices thoughts aloud, often while alone.",
+            "context": "Apply “soliloquy” to a specific example from Shakespearean Language, Rhetoric & Performance; justify the explanation using evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-07",
+            "term": "blank verse",
+            "en": "blank verse",
+            "definition": "Unrhymed poetry written in a regular meter, commonly iambic pentameter.",
+            "context": "Apply “blank verse” to a specific example from Shakespearean Language, Rhetoric & Performance; justify the explanation using evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-08",
+            "term": "rhetoric",
+            "en": "rhetoric",
+            "definition": "The strategic use of language and other symbols to address an audience for a purpose.",
+            "context": "Apply “rhetoric” to a specific example from Shakespearean Language, Rhetoric & Performance; justify the explanation using evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-09",
+            "term": "aside",
+            "en": "aside",
+            "definition": "A remark intended for the audience or selected characters but not heard by others in the scene.",
+            "context": "Apply “aside” to a specific example from Shakespearean Language, Rhetoric & Performance; justify the explanation using evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-10",
+            "term": "subtext",
+            "en": "subtext",
+            "definition": "An underlying meaning or tension not stated directly in dialogue or action.",
+            "context": "Apply “subtext” to a specific example from Shakespearean Language, Rhetoric & Performance; justify the explanation using evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-11",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "An explanation of meaning supported by attention to evidence and context.",
+            "context": "Apply “interpretation” to a specific example from Drama Analysis & Performance Project; justify the explanation using evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-12",
+            "term": "ensemble",
+            "en": "ensemble",
+            "definition": "Performers collaborating as a coordinated group.",
+            "context": "Apply “ensemble” to a specific example from Drama Analysis & Performance Project; justify the explanation using evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-13",
+            "term": "stagecraft",
+            "en": "stagecraft",
+            "definition": "The techniques and materials used to realize a stage production.",
+            "context": "Apply “stagecraft” to a specific example from Drama Analysis & Performance Project; justify the explanation using evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-14",
+            "term": "motivation",
+            "en": "motivation",
+            "definition": "The reason behind a character's choices or behavior.",
+            "context": "Apply “motivation” to a specific example from Drama Analysis & Performance Project; justify the explanation using evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u11-15",
+            "term": "performance",
+            "en": "performance",
+            "definition": "An enactment or spoken interpretation presented to an audience.",
+            "context": "Apply “performance” to a specific example from Drama Analysis & Performance Project; justify the explanation using evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-10/units/unit-12/vocabulary.json",
+      "blobSha": "877967a19da1eb4adddb1ab12ec763cd20042d30",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-10",
+        "unit": "12",
+        "title": "Novel Study, Final Portfolio & Examination",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e10-u12-01",
+            "term": "motif",
+            "en": "motif",
+            "definition": "A recurring element that helps develop a work's ideas or effects.",
+            "context": "Apply “motif” to a specific example from Long-Form Novel Study: Character, Motif & Structure; justify the explanation using evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-02",
+            "term": "arc",
+            "en": "arc",
+            "definition": "The progression of a character or story through consequential changes.",
+            "context": "Apply “arc” to a specific example from Long-Form Novel Study: Character, Motif & Structure; justify the explanation using evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-03",
+            "term": "subplot",
+            "en": "subplot",
+            "definition": "A secondary storyline related to a narrative's main plot.",
+            "context": "Apply “subplot” to a specific example from Long-Form Novel Study: Character, Motif & Structure; justify the explanation using evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-04",
+            "term": "structure",
+            "en": "structure",
+            "definition": "The arrangement and relationships of a work's component parts.",
+            "context": "Apply “structure” to a specific example from Long-Form Novel Study: Character, Motif & Structure; justify the explanation using evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-05",
+            "term": "foreshadowing",
+            "en": "foreshadowing",
+            "definition": "An earlier detail that hints at a later development in a narrative.",
+            "context": "Apply “foreshadowing” to a specific example from Long-Form Novel Study: Character, Motif & Structure; justify the explanation using evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-06",
+            "term": "portfolio",
+            "en": "portfolio",
+            "definition": "A purposeful collection of work documenting learning and development.",
+            "context": "Apply “portfolio” to a specific example from Novel Themes, Perspectives & Final Portfolio Conference; justify the explanation using evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-07",
+            "term": "artifact",
+            "en": "artifact",
+            "definition": "A piece of student work retained as evidence of learning.",
+            "context": "Apply “artifact” to a specific example from Novel Themes, Perspectives & Final Portfolio Conference; justify the explanation using evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-08",
+            "term": "growth",
+            "en": "growth",
+            "definition": "Development in ability or understanding over time.",
+            "context": "Apply “growth” to a specific example from Novel Themes, Perspectives & Final Portfolio Conference; justify the explanation using evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-09",
+            "term": "readiness",
+            "en": "readiness",
+            "definition": "The degree of preparation for a new challenge or learning stage.",
+            "context": "Apply “readiness” to a specific example from Novel Themes, Perspectives & Final Portfolio Conference; justify the explanation using evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-10",
+            "term": "conference",
+            "en": "conference",
+            "definition": "A structured discussion of progress, evidence, or goals.",
+            "context": "Apply “conference” to a specific example from Novel Themes, Perspectives & Final Portfolio Conference; justify the explanation using evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-11",
+            "term": "transfer",
+            "en": "transfer",
+            "definition": "Applying knowledge or skills learned in one situation to a different one.",
+            "context": "Apply “transfer” to a specific example from Final Review, Final Examination & Completion; justify the explanation using evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-12",
+            "term": "mastery",
+            "en": "mastery",
+            "definition": "A demonstrated level of command of defined learning objectives.",
+            "context": "Apply “mastery” to a specific example from Final Review, Final Examination & Completion; justify the explanation using evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-13",
+            "term": "correction",
+            "en": "correction",
+            "definition": "A revision made to remedy an identified error.",
+            "context": "Apply “correction” to a specific example from Final Review, Final Examination & Completion; justify the explanation using evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-14",
+            "term": "reflection",
+            "en": "reflection",
+            "definition": "Thoughtful examination of one's choices, learning, and next steps.",
+            "context": "Apply “reflection” to a specific example from Final Review, Final Examination & Completion; justify the explanation using evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e10-u12-15",
+            "term": "completion",
+            "en": "completion",
+            "definition": "The satisfactory finishing of a defined task or learning sequence.",
+            "context": "Apply “completion” to a specific example from Final Review, Final Examination & Completion; justify the explanation using evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    }
+  ]
+}
