@@ -1,0 +1,3387 @@
+{
+  "schema": "khaemenes-curriculum-source-conservation-v1",
+  "repository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "38e906a3880f886f4820b65c5d085af58e24f62b",
+  "subject": "language-arts",
+  "course": "english-9",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "status": "source-attributed-unreviewed",
+  "files": [
+    {
+      "path": "courses/language-arts/english-9/units/unit-01/vocabulary.json",
+      "blobSha": "9472b200fb221e833756755d756e1228985b610a",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "01",
+        "title": "Foundations of Scholarly Reading & Writing",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u01-01",
+            "term": "annotation",
+            "en": "annotation",
+            "definition": "A note or mark added to a text to record observations, questions, or interpretations.",
+            "context": "Annotate a sentence and explain why it matters.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "annotate",
+              "annotated"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “annotation” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-02",
+            "term": "inference",
+            "en": "inference",
+            "definition": "A conclusion reached by reasoning from evidence and what is already known.",
+            "context": "Infer a character's motive and cite a supporting detail.",
+            "weeks": [
+              1,
+              2
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "infer",
+              "inferential"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “inference” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-03",
+            "term": "thesis",
+            "en": "thesis",
+            "definition": "The central interpretive claim that an essay develops and supports.",
+            "context": "Write a thesis that someone could reasonably question.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "theses"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “thesis” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-04",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information, details, or examples used to support a claim.",
+            "context": "Choose a quotation that supports your interpretation.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "evident",
+              "evidentiary"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “evidence” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-05",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, organization, and expression.",
+            "context": "Revise the explanation, not just the punctuation.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "revise",
+              "revised"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “revision” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-06",
+            "term": "claim",
+            "en": "claim",
+            "definition": "A statement or position that requires support through reasoning or evidence.",
+            "context": "Make a specific claim about a passage.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "claimant"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “claim” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-07",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Read the surrounding paragraph before interpreting a phrase.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "contextual",
+              "contextualize"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “context” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-08",
+            "term": "warrant",
+            "en": "warrant",
+            "definition": "Reasoning that explains why particular evidence supports a claim.",
+            "context": "Explain how your quotation justifies the claim.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "warranted"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “warrant” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-09",
+            "term": "connotation",
+            "en": "connotation",
+            "definition": "An association or feeling suggested by a word beyond its literal definition.",
+            "context": "Explain how the word 'home' affects the tone.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "connote",
+              "connotative"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “connotation” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-10",
+            "term": "precision",
+            "en": "precision",
+            "definition": "The quality of expressing an idea accurately and specifically.",
+            "context": "Replace an imprecise adjective with a better-supported description.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "precise",
+              "precisely"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “precision” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-11",
+            "term": "paraphrase",
+            "en": "paraphrase",
+            "definition": "Restating a specific idea from a source in your own words while preserving its meaning.",
+            "context": "Paraphrase a sentence and still credit its source.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "paraphrasing"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “paraphrase” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-12",
+            "term": "summary",
+            "en": "summary",
+            "definition": "A concise account of a text's main ideas or events.",
+            "context": "Summarize the passage without adding your opinion.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "summarize",
+              "summarization"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “summary” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-13",
+            "term": "plagiarism",
+            "en": "plagiarism",
+            "definition": "Presenting someone else's words, ideas, or work as one's own without appropriate acknowledgment.",
+            "context": "Identify a borrowed claim requiring attribution.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "plagiarize",
+              "plagiarized"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “plagiarism” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-14",
+            "term": "attribution",
+            "en": "attribution",
+            "definition": "Clearly identifying the source or creator of words, ideas, or evidence.",
+            "context": "Attribute a statistic to the original report.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "attribute",
+              "attributed"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “attribution” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-15",
+            "term": "coherence",
+            "en": "coherence",
+            "definition": "The logical and understandable connection among ideas in a text.",
+            "context": "Reorder sentences to strengthen paragraph coherence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "coherent",
+              "cohesion"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “coherence” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u01-16",
+            "term": "syntax",
+            "en": "syntax",
+            "definition": "The arrangement of words and phrases to form meaningful sentences.",
+            "context": "Compare how two sentence structures change emphasis.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "syntactic"
+            ],
+            "applicationPrompt": "Annotate a passage, then explain how one detail supports an inference or thesis. Explain how the term “syntax” applies, citing a specific example."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-02/vocabulary.json",
+      "blobSha": "2e55d26dd0f323ae1de8f5de1bea6935a8ab1a93",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "02",
+        "title": "Myth, Epic & Archetype",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u02-01",
+            "term": "archetype",
+            "en": "archetype",
+            "definition": "A recurring character, situation, or image that appears across different stories and traditions.",
+            "context": "In Why Humans Make Myths, use “archetype” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "archetypal"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “archetype” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-02",
+            "term": "cosmology",
+            "en": "cosmology",
+            "definition": "An account or theory of the origin, structure, and order of the universe.",
+            "context": "In Why Humans Make Myths, use “cosmology” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "cosmological"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “cosmology” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-03",
+            "term": "motif",
+            "en": "motif",
+            "definition": "A recurring element that helps develop a work's ideas or effects.",
+            "context": "In Why Humans Make Myths, use “motif” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "motifs"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “motif” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-04",
+            "term": "symbol",
+            "en": "symbol",
+            "definition": "A person, object, or action that suggests meaning beyond its literal role.",
+            "context": "In Why Humans Make Myths, use “symbol” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "symbolic",
+              "symbolism"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “symbol” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-05",
+            "term": "oral tradition",
+            "en": "oral tradition",
+            "definition": "The transmission of stories, knowledge, and customs through spoken performance.",
+            "context": "In Why Humans Make Myths, use “oral tradition” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "oral",
+              "traditional"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “oral tradition” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-06",
+            "term": "worldview",
+            "en": "worldview",
+            "definition": "A set of assumptions through which a person or culture interprets the world.",
+            "context": "In Why Humans Make Myths, use “worldview” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "worldviews"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “worldview” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-07",
+            "term": "epic",
+            "en": "epic",
+            "definition": "A long narrative poem recounting consequential deeds, often involving heroic figures.",
+            "context": "In Epic Heroes & Cultural Values, use “epic” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "epics"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “epic” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-08",
+            "term": "invocation",
+            "en": "invocation",
+            "definition": "An opening appeal for inspiration or aid, often addressed to a muse or deity.",
+            "context": "In Epic Heroes & Cultural Values, use “invocation” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "invoke"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “invocation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-09",
+            "term": "epithet",
+            "en": "epithet",
+            "definition": "A descriptive word or phrase repeatedly associated with a person or thing.",
+            "context": "In Epic Heroes & Cultural Values, use “epithet” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "epithets"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “epithet” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-10",
+            "term": "hubris",
+            "en": "hubris",
+            "definition": "Excessive pride or overconfidence that can contribute to a character's downfall.",
+            "context": "In Epic Heroes & Cultural Values, use “hubris” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "hubristic"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “hubris” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-11",
+            "term": "quest",
+            "en": "quest",
+            "definition": "A journey undertaken to achieve a significant goal.",
+            "context": "In Epic Heroes & Cultural Values, use “quest” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "quests"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “quest” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-12",
+            "term": "hospitality",
+            "en": "hospitality",
+            "definition": "The practice of receiving and treating guests; a significant ethical duty in many epics.",
+            "context": "In Epic Heroes & Cultural Values, use “hospitality” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "hospitable"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “hospitality” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-13",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "Combining evidence or ideas from multiple sources into a coherent interpretation.",
+            "context": "In Comparative Myth Synthesis, use “synthesis” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "synthesize"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “synthesis” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-14",
+            "term": "transformation",
+            "en": "transformation",
+            "definition": "A meaningful change in form, character, condition, or meaning.",
+            "context": "In Comparative Myth Synthesis, use “transformation” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "transform"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “transformation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-15",
+            "term": "allusion",
+            "en": "allusion",
+            "definition": "An indirect reference to a person, event, text, or cultural idea.",
+            "context": "In Comparative Myth Synthesis, use “allusion” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "allude"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “allusion” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-16",
+            "term": "context",
+            "en": "context",
+            "definition": "The surrounding circumstances needed to interpret a work or claim.",
+            "context": "In Comparative Myth Synthesis, use “context” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "contextualize"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “context” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-17",
+            "term": "nuance",
+            "en": "nuance",
+            "definition": "A subtle distinction in meaning, attitude, or interpretation.",
+            "context": "In Comparative Myth Synthesis, use “nuance” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "nuanced"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “nuance” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u02-18",
+            "term": "universality",
+            "en": "universality",
+            "definition": "The quality of relating to experiences or questions that extend across different settings or communities.",
+            "context": "In Comparative Myth Synthesis, use “universality” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "universal"
+            ],
+            "applicationPrompt": "Compare two mythic or epic passages. Identify a specific detail, explain its cultural or narrative function, and note a possible alternative interpretation. In your response, use “universality” accurately and explain its relevance to your evidence."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-03/vocabulary.json",
+      "blobSha": "642b3704465700eb55bd9ecdc14addd554d9f841",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "03",
+        "title": "Short Fiction & Narrative Craft",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u03-01",
+            "term": "protagonist",
+            "en": "protagonist",
+            "definition": "A central character whose goals and choices help drive a narrative.",
+            "context": "In Character, Conflict & Setting, use “protagonist” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "protagonists"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “protagonist” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-02",
+            "term": "antagonist",
+            "en": "antagonist",
+            "definition": "A character or force that opposes the protagonist's aims.",
+            "context": "In Character, Conflict & Setting, use “antagonist” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "antagonistic"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “antagonist” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-03",
+            "term": "motivation",
+            "en": "motivation",
+            "definition": "The reason behind a character's choices or behavior.",
+            "context": "In Character, Conflict & Setting, use “motivation” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "motivate"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “motivation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-04",
+            "term": "conflict",
+            "en": "conflict",
+            "definition": "A struggle between opposing forces, desires, or values in a narrative.",
+            "context": "In Character, Conflict & Setting, use “conflict” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "conflicting"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “conflict” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-05",
+            "term": "atmosphere",
+            "en": "atmosphere",
+            "definition": "The emotional quality or mood created by a story's details and setting.",
+            "context": "In Character, Conflict & Setting, use “atmosphere” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "atmospheric"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “atmosphere” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-06",
+            "term": "characterization",
+            "en": "characterization",
+            "definition": "The ways an author reveals a character's traits, values, and development.",
+            "context": "In Character, Conflict & Setting, use “characterization” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "characterize"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “characterization” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-07",
+            "term": "narrator",
+            "en": "narrator",
+            "definition": "The voice or persona through which a narrative is told.",
+            "context": "In Point of View, Structure & Irony, use “narrator” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "narrate",
+              "narration"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “narrator” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-08",
+            "term": "reliability",
+            "en": "reliability",
+            "definition": "The extent to which a narrator's account can be considered credible or accurate.",
+            "context": "In Point of View, Structure & Irony, use “reliability” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "reliable",
+              "unreliable"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “reliability” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-09",
+            "term": "irony",
+            "en": "irony",
+            "definition": "A contrast between expectation and reality, or between stated and intended meaning.",
+            "context": "In Point of View, Structure & Irony, use “irony” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "ironic"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “irony” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-10",
+            "term": "foreshadowing",
+            "en": "foreshadowing",
+            "definition": "An earlier detail that hints at a later development in a narrative.",
+            "context": "In Point of View, Structure & Irony, use “foreshadowing” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "foreshadow"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “foreshadowing” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-11",
+            "term": "pacing",
+            "en": "pacing",
+            "definition": "The rate at which a narrative presents events and information.",
+            "context": "In Point of View, Structure & Irony, use “pacing” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "pace"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “pacing” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-12",
+            "term": "frame",
+            "en": "frame",
+            "definition": "A narrative structure in which one story encloses or introduces another.",
+            "context": "In Point of View, Structure & Irony, use “frame” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "framing"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “frame” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-13",
+            "term": "scene",
+            "en": "scene",
+            "definition": "A passage that presents action or interaction unfolding in a particular time and place.",
+            "context": "In Narrative Workshop, use “scene” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "scenic"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “scene” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-14",
+            "term": "exposition",
+            "en": "exposition",
+            "definition": "Information introducing relevant characters, situations, or background.",
+            "context": "In Narrative Workshop, use “exposition” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "expository"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “exposition” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-15",
+            "term": "climax",
+            "en": "climax",
+            "definition": "A point of heightened tension or decisive change in a narrative.",
+            "context": "In Narrative Workshop, use “climax” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "climactic"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “climax” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-16",
+            "term": "denouement",
+            "en": "denouement",
+            "definition": "The concluding stage in which consequences or remaining tensions are clarified.",
+            "context": "In Narrative Workshop, use “denouement” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "denouements"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “denouement” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-17",
+            "term": "subtext",
+            "en": "subtext",
+            "definition": "An underlying meaning or tension not stated directly in dialogue or action.",
+            "context": "In Narrative Workshop, use “subtext” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "subtextual"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “subtext” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u03-18",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, structure, or expression.",
+            "context": "In Narrative Workshop, use “revision” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "revise"
+            ],
+            "applicationPrompt": "Analyze an original or assigned short-fiction passage. Explain how a precise narrative choice affects character, reader expectation, or meaning. In your response, use “revision” accurately and explain its relevance to your evidence."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-04/vocabulary.json",
+      "blobSha": "55e80a436bd74f95f38301d110c0077dcb78096e",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "04",
+        "title": "Poetry, Voice & Form",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u04-01",
+            "term": "imagery",
+            "en": "imagery",
+            "definition": "Descriptive language that evokes sensory experiences.",
+            "context": "In Image, Diction & Figurative Language, use “imagery” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "image",
+              "imagine"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “imagery” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-02",
+            "term": "metaphor",
+            "en": "metaphor",
+            "definition": "A comparison that presents one thing as another without using 'like' or 'as'.",
+            "context": "In Image, Diction & Figurative Language, use “metaphor” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "metaphorical"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “metaphor” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-03",
+            "term": "simile",
+            "en": "simile",
+            "definition": "A comparison that explicitly uses 'like' or 'as'.",
+            "context": "In Image, Diction & Figurative Language, use “simile” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "similes"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “simile” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-04",
+            "term": "personification",
+            "en": "personification",
+            "definition": "Attributing human traits or actions to something nonhuman.",
+            "context": "In Image, Diction & Figurative Language, use “personification” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "personify"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “personification” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-05",
+            "term": "diction",
+            "en": "diction",
+            "definition": "A writer's choice of words and the effects of those choices.",
+            "context": "In Image, Diction & Figurative Language, use “diction” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft",
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “diction” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-06",
+            "term": "tone",
+            "en": "tone",
+            "definition": "The attitude toward a subject or audience conveyed by a work's language.",
+            "context": "In Image, Diction & Figurative Language, use “tone” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "tonal"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “tone” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-07",
+            "term": "meter",
+            "en": "meter",
+            "definition": "An organized pattern of stressed and unstressed syllables in verse.",
+            "context": "In Sound, Rhythm & Form, use “meter” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "metrical"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “meter” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-08",
+            "term": "rhyme",
+            "en": "rhyme",
+            "definition": "Correspondence of sounds, commonly at the ends of words or poetic lines.",
+            "context": "In Sound, Rhythm & Form, use “rhyme” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "rhyming"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “rhyme” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-09",
+            "term": "stanza",
+            "en": "stanza",
+            "definition": "A group of lines forming a structural unit in a poem.",
+            "context": "In Sound, Rhythm & Form, use “stanza” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "stanzas"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “stanza” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-10",
+            "term": "caesura",
+            "en": "caesura",
+            "definition": "A pause within a line of poetry, whether marked by punctuation or rhythm.",
+            "context": "In Sound, Rhythm & Form, use “caesura” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "caesurae"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “caesura” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-11",
+            "term": "enjambment",
+            "en": "enjambment",
+            "definition": "The continuation of a phrase beyond a line ending without a syntactic stop.",
+            "context": "In Sound, Rhythm & Form, use “enjambment” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "enjambed"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “enjambment” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-12",
+            "term": "volta",
+            "en": "volta",
+            "definition": "A turn or significant shift in thought, emotion, or argument within a poem.",
+            "context": "In Sound, Rhythm & Form, use “volta” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "voltas"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “volta” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-13",
+            "term": "translation",
+            "en": "translation",
+            "definition": "Rendering a text from one language into another while making interpretive choices.",
+            "context": "In Comparison, Translation & Performance, use “translation” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "translate",
+              "translator"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “translation” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-14",
+            "term": "speaker",
+            "en": "speaker",
+            "definition": "The voice that speaks within a poem, not necessarily the poet.",
+            "context": "In Comparison, Translation & Performance, use “speaker” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "speak",
+              "speaking"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “speaker” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-15",
+            "term": "persona",
+            "en": "persona",
+            "definition": "A role or constructed voice adopted in a literary work.",
+            "context": "In Comparison, Translation & Performance, use “persona” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "personae"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “persona” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-16",
+            "term": "cadence",
+            "en": "cadence",
+            "definition": "The rhythmic rise and fall of language as it is spoken or read.",
+            "context": "In Comparison, Translation & Performance, use “cadence” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "cadenced"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “cadence” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-17",
+            "term": "ambiguity",
+            "en": "ambiguity",
+            "definition": "The possibility of more than one defensible interpretation.",
+            "context": "In Comparison, Translation & Performance, use “ambiguity” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "ambiguous"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “ambiguity” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u04-18",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "An explanation of meaning supported by attention to evidence and context.",
+            "context": "In Comparison, Translation & Performance, use “interpretation” to explain a specific choice or feature in a studied text.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "interpret",
+              "interpretive"
+            ],
+            "applicationPrompt": "Compare two lines of poetry and explain how a sound or figurative-language choice shapes tone. Explain how the term “interpretation” applies, citing a specific example."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-05/vocabulary.json",
+      "blobSha": "7df2dee2141533ecaea083ae69dae983ac9d8b77",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "05",
+        "title": "Drama, Choice & Consequence",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u05-01",
+            "term": "scene",
+            "en": "scene",
+            "definition": "A division of a play presenting action in a particular setting or dramatic moment.",
+            "context": "Apply “scene” to a specific passage, example, or task in Reading Drama as Literature and Performance. Explain the choice using evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "scenic"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “scene” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-02",
+            "term": "act",
+            "en": "act",
+            "definition": "A major structural division of a play, often containing several scenes.",
+            "context": "Apply “act” to a specific passage, example, or task in Reading Drama as Literature and Performance. Explain the choice using evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "action"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “act” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-03",
+            "term": "stage direction",
+            "en": "stage direction",
+            "definition": "An instruction in a dramatic text indicating action, movement, setting, or delivery.",
+            "context": "Apply “stage direction” to a specific passage, example, or task in Reading Drama as Literature and Performance. Explain the choice using evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "stage directions"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “stage direction” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-04",
+            "term": "soliloquy",
+            "en": "soliloquy",
+            "definition": "A speech in which a character voices thoughts aloud, often while alone.",
+            "context": "Apply “soliloquy” to a specific passage, example, or task in Reading Drama as Literature and Performance. Explain the choice using evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "soliloquies"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “soliloquy” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-05",
+            "term": "aside",
+            "en": "aside",
+            "definition": "A remark intended for the audience or selected characters but not heard by others in the scene.",
+            "context": "Apply “aside” to a specific passage, example, or task in Reading Drama as Literature and Performance. Explain the choice using evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "asides"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “aside” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-06",
+            "term": "dramatic irony",
+            "en": "dramatic irony",
+            "definition": "A situation in which the audience knows something important that one or more characters do not.",
+            "context": "Apply “dramatic irony” to a specific passage, example, or task in Reading Drama as Literature and Performance. Explain the choice using evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "dramatically ironic"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “dramatic irony” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-07",
+            "term": "tragedy",
+            "en": "tragedy",
+            "definition": "A dramatic genre portraying serious conflict, suffering, or downfall.",
+            "context": "Apply “tragedy” to a specific passage, example, or task in Duty, Power & Consequence. Explain the choice using evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "tragic"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “tragedy” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-08",
+            "term": "catharsis",
+            "en": "catharsis",
+            "definition": "The emotional clarification or release associated with experiencing tragedy in classical theory.",
+            "context": "Apply “catharsis” to a specific passage, example, or task in Duty, Power & Consequence. Explain the choice using evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "cathartic"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “catharsis” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-09",
+            "term": "reversal",
+            "en": "reversal",
+            "definition": "A significant turn in a character's circumstances, often called peripeteia in classical tragedy.",
+            "context": "Apply “reversal” to a specific passage, example, or task in Duty, Power & Consequence. Explain the choice using evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "reverse"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “reversal” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-10",
+            "term": "recognition",
+            "en": "recognition",
+            "definition": "A discovery that changes a character's understanding of identity or circumstances.",
+            "context": "Apply “recognition” to a specific passage, example, or task in Duty, Power & Consequence. Explain the choice using evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "recognize"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “recognition” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-11",
+            "term": "rhetoric",
+            "en": "rhetoric",
+            "definition": "The strategic use of language and other symbols to address an audience for a purpose.",
+            "context": "Apply “rhetoric” to a specific passage, example, or task in Duty, Power & Consequence. Explain the choice using evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "rhetorical"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “rhetoric” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-12",
+            "term": "consequence",
+            "en": "consequence",
+            "definition": "A result that follows from a choice, action, or event.",
+            "context": "Apply “consequence” to a specific passage, example, or task in Duty, Power & Consequence. Explain the choice using evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "consequential"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “consequence” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-13",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "An evidence-based explanation of a text, performance, or its possible meanings.",
+            "context": "Apply “interpretation” to a specific passage, example, or task in Seminar & Dramatic Interpretation. Explain the choice using evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "interpret"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “interpretation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-14",
+            "term": "staging",
+            "en": "staging",
+            "definition": "The arrangement and presentation of dramatic action in performance.",
+            "context": "Apply “staging” to a specific passage, example, or task in Seminar & Dramatic Interpretation. Explain the choice using evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "stage"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “staging” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-15",
+            "term": "blocking",
+            "en": "blocking",
+            "definition": "Planned movements and positions of performers on a stage.",
+            "context": "Apply “blocking” to a specific passage, example, or task in Seminar & Dramatic Interpretation. Explain the choice using evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "block"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “blocking” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-16",
+            "term": "seminar",
+            "en": "seminar",
+            "definition": "A structured discussion in which participants examine ideas and support their reasoning.",
+            "context": "Apply “seminar” to a specific passage, example, or task in Seminar & Dramatic Interpretation. Explain the choice using evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "seminars"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “seminar” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-17",
+            "term": "counterreading",
+            "en": "counterreading",
+            "definition": "An alternative interpretation that challenges an initial reading of a text.",
+            "context": "Apply “counterreading” to a specific passage, example, or task in Seminar & Dramatic Interpretation. Explain the choice using evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "counterreadings"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “counterreading” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u05-18",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Relevant details or sources offered to support a claim.",
+            "context": "Apply “evidence” to a specific passage, example, or task in Seminar & Dramatic Interpretation. Explain the choice using evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "evidentiary"
+            ],
+            "applicationPrompt": "Analyze a dramatic moment as both written text and potential performance. Explain how a precise staging or language choice affects interpretation. In your response, use “evidence” accurately and explain its relevance to your evidence."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-06/vocabulary.json",
+      "blobSha": "2a5f15413d46dbd9778a3cfe7c3eaf2e49f82c75",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "06",
+        "title": "Rhetoric & Public Voice",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u06-01",
+            "term": "rhetoric",
+            "en": "rhetoric",
+            "definition": "The strategic use of language and other symbols to address an audience for a purpose.",
+            "context": "Apply “rhetoric” to a specific passage, example, or task in The Rhetorical Situation. Explain the choice using evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "rhetorical"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “rhetoric” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-02",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The people a message is intended to reach or influence.",
+            "context": "Apply “audience” to a specific passage, example, or task in The Rhetorical Situation. Explain the choice using evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "audiences"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “audience” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-03",
+            "term": "purpose",
+            "en": "purpose",
+            "definition": "The aim a writer or speaker hopes to accomplish.",
+            "context": "Apply “purpose” to a specific passage, example, or task in The Rhetorical Situation. Explain the choice using evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "purposeful"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “purpose” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-04",
+            "term": "exigence",
+            "en": "exigence",
+            "definition": "An urgent need, problem, or situation that helps prompt a rhetorical response.",
+            "context": "Apply “exigence” to a specific passage, example, or task in The Rhetorical Situation. Explain the choice using evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "exigent"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “exigence” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-05",
+            "term": "ethos",
+            "en": "ethos",
+            "definition": "An appeal grounded in a speaker's perceived character, credibility, or authority.",
+            "context": "Apply “ethos” to a specific passage, example, or task in The Rhetorical Situation. Explain the choice using evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “ethos” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-06",
+            "term": "pathos",
+            "en": "pathos",
+            "definition": "An appeal that engages an audience's feelings or values.",
+            "context": "Apply “pathos” to a specific passage, example, or task in The Rhetorical Situation. Explain the choice using evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “pathos” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-07",
+            "term": "logos",
+            "en": "logos",
+            "definition": "An appeal that relies on reasons, evidence, and inferential connections.",
+            "context": "Apply “logos” to a specific passage, example, or task in The Rhetorical Situation. Explain the choice using evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “logos” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-08",
+            "term": "premise",
+            "en": "premise",
+            "definition": "A proposition offered as support for a conclusion.",
+            "context": "Apply “premise” to a specific passage, example, or task in Reasoning, Evidence & Fallacies. Explain the choice using evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "premises"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “premise” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-09",
+            "term": "warrant",
+            "en": "warrant",
+            "definition": "Reasoning that connects evidence or premises to a claim.",
+            "context": "Apply “warrant” to a specific passage, example, or task in Reasoning, Evidence & Fallacies. Explain the choice using evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "warranted"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “warrant” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-10",
+            "term": "fallacy",
+            "en": "fallacy",
+            "definition": "An error in reasoning that weakens an argument.",
+            "context": "Apply “fallacy” to a specific passage, example, or task in Reasoning, Evidence & Fallacies. Explain the choice using evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "fallacious"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “fallacy” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-11",
+            "term": "concession",
+            "en": "concession",
+            "definition": "An acknowledgment of a reasonable point made by an opposing position.",
+            "context": "Apply “concession” to a specific passage, example, or task in Reasoning, Evidence & Fallacies. Explain the choice using evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "concede"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “concession” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-12",
+            "term": "rebuttal",
+            "en": "rebuttal",
+            "definition": "A reasoned response challenging an opposing claim or evidence.",
+            "context": "Apply “rebuttal” to a specific passage, example, or task in Reasoning, Evidence & Fallacies. Explain the choice using evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "rebut"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “rebuttal” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-13",
+            "term": "qualification",
+            "en": "qualification",
+            "definition": "A limit or condition added to make a claim more accurate.",
+            "context": "Apply “qualification” to a specific passage, example, or task in Reasoning, Evidence & Fallacies. Explain the choice using evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "qualify"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “qualification” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-14",
+            "term": "anaphora",
+            "en": "anaphora",
+            "definition": "Repetition of a word or phrase at the beginnings of successive clauses or lines.",
+            "context": "Apply “anaphora” to a specific passage, example, or task in Speech Writing & Delivery. Explain the choice using evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "anaphoric"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “anaphora” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-15",
+            "term": "antithesis",
+            "en": "antithesis",
+            "definition": "A contrast expressed through balanced or parallel language.",
+            "context": "Apply “antithesis” to a specific passage, example, or task in Speech Writing & Delivery. Explain the choice using evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "antithetical"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “antithesis” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-16",
+            "term": "cadence",
+            "en": "cadence",
+            "definition": "The rhythmic pattern or flow of spoken language.",
+            "context": "Apply “cadence” to a specific passage, example, or task in Speech Writing & Delivery. Explain the choice using evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "cadenced"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “cadence” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-17",
+            "term": "delivery",
+            "en": "delivery",
+            "definition": "The manner in which a speaker presents a message through voice and physical expression.",
+            "context": "Apply “delivery” to a specific passage, example, or task in Speech Writing & Delivery. Explain the choice using evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "deliver"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “delivery” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-18",
+            "term": "emphasis",
+            "en": "emphasis",
+            "definition": "Extra prominence given to a word or idea to signal importance.",
+            "context": "Apply “emphasis” to a specific passage, example, or task in Speech Writing & Delivery. Explain the choice using evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "emphasize"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “emphasis” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u06-19",
+            "term": "gesture",
+            "en": "gesture",
+            "definition": "A meaningful movement used to support communication.",
+            "context": "Apply “gesture” to a specific passage, example, or task in Speech Writing & Delivery. Explain the choice using evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "gestural"
+            ],
+            "applicationPrompt": "Evaluate a short speech or argument. Identify the technique, cite evidence, and explain the effect on an intended audience without assuming persuasion proves truth. In your response, use “gesture” accurately and explain its relevance to your evidence."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-07/vocabulary.json",
+      "blobSha": "c19a3ae82365cc6dfc0885c182615a94d9703e82",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "07",
+        "title": "Research, Evidence & Media Literacy",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u07-01",
+            "term": "inquiry",
+            "en": "inquiry",
+            "definition": "A systematic process of asking questions and investigating possible answers.",
+            "context": "Apply “inquiry” to a specific passage, example, or task in Research Questions & Search Strategy. Explain the choice using evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "inquire"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “inquiry” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-02",
+            "term": "scope",
+            "en": "scope",
+            "definition": "The defined limits of a research question or investigation.",
+            "context": "Apply “scope” to a specific passage, example, or task in Research Questions & Search Strategy. Explain the choice using evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "scoped"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “scope” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-03",
+            "term": "keyword",
+            "en": "keyword",
+            "definition": "A significant search term used to locate relevant information.",
+            "context": "Apply “keyword” to a specific passage, example, or task in Research Questions & Search Strategy. Explain the choice using evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "keywords"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “keyword” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-04",
+            "term": "primary source",
+            "en": "primary source",
+            "definition": "A firsthand record or original material connected directly to the event or question studied.",
+            "context": "Apply “primary source” to a specific passage, example, or task in Research Questions & Search Strategy. Explain the choice using evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "primary sources"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “primary source” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-05",
+            "term": "secondary source",
+            "en": "secondary source",
+            "definition": "An account or analysis that interprets or synthesizes primary sources or other evidence.",
+            "context": "Apply “secondary source” to a specific passage, example, or task in Research Questions & Search Strategy. Explain the choice using evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "secondary sources"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “secondary source” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-06",
+            "term": "database",
+            "en": "database",
+            "definition": "An organized collection of information that can be searched or queried.",
+            "context": "Apply “database” to a specific passage, example, or task in Research Questions & Search Strategy. Explain the choice using evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "databases"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “database” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-07",
+            "term": "credibility",
+            "en": "credibility",
+            "definition": "The degree to which a source deserves confidence for a particular claim.",
+            "context": "Apply “credibility” to a specific passage, example, or task in Credibility, Bias & Lateral Reading. Explain the choice using evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "credible"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “credibility” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-08",
+            "term": "bias",
+            "en": "bias",
+            "definition": "A tendency or perspective that can shape the selection or interpretation of information.",
+            "context": "Apply “bias” to a specific passage, example, or task in Credibility, Bias & Lateral Reading. Explain the choice using evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "biased"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “bias” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-09",
+            "term": "corroboration",
+            "en": "corroboration",
+            "definition": "Checking a claim against independent evidence or additional reliable sources.",
+            "context": "Apply “corroboration” to a specific passage, example, or task in Credibility, Bias & Lateral Reading. Explain the choice using evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "corroborate"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “corroboration” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-10",
+            "term": "provenance",
+            "en": "provenance",
+            "definition": "The origin and documented history of a source or object.",
+            "context": "Apply “provenance” to a specific passage, example, or task in Credibility, Bias & Lateral Reading. Explain the choice using evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “provenance” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-11",
+            "term": "currency",
+            "en": "currency",
+            "definition": "How recent information is and whether its date suits the research question.",
+            "context": "Apply “currency” to a specific passage, example, or task in Credibility, Bias & Lateral Reading. Explain the choice using evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "current"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “currency” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-12",
+            "term": "expertise",
+            "en": "expertise",
+            "definition": "Knowledge or skill developed through relevant study or experience.",
+            "context": "Apply “expertise” to a specific passage, example, or task in Credibility, Bias & Lateral Reading. Explain the choice using evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "expert"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “expertise” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-13",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "Combining findings from multiple sources into a reasoned account.",
+            "context": "Apply “synthesis” to a specific passage, example, or task in Synthesis, Citation & Research Reporting. Explain the choice using evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "synthesize"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “synthesis” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-14",
+            "term": "citation",
+            "en": "citation",
+            "definition": "A reference identifying the source of borrowed information, words, or ideas.",
+            "context": "Apply “citation” to a specific passage, example, or task in Synthesis, Citation & Research Reporting. Explain the choice using evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "cite"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “citation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-15",
+            "term": "bibliography",
+            "en": "bibliography",
+            "definition": "A list of sources consulted or cited in a research project.",
+            "context": "Apply “bibliography” to a specific passage, example, or task in Synthesis, Citation & Research Reporting. Explain the choice using evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "bibliographic"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “bibliography” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-16",
+            "term": "paraphrase",
+            "en": "paraphrase",
+            "definition": "Expressing a source's specific meaning in new wording while providing proper credit.",
+            "context": "Apply “paraphrase” to a specific passage, example, or task in Synthesis, Citation & Research Reporting. Explain the choice using evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "paraphrasing"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “paraphrase” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-17",
+            "term": "integration",
+            "en": "integration",
+            "definition": "Incorporating quoted, paraphrased, or summarized evidence into one's own reasoning.",
+            "context": "Apply “integration” to a specific passage, example, or task in Synthesis, Citation & Research Reporting. Explain the choice using evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "integrate"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “integration” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u07-18",
+            "term": "plagiarism",
+            "en": "plagiarism",
+            "definition": "Presenting another person's words or ideas as one's own without appropriate acknowledgment.",
+            "context": "Apply “plagiarism” to a specific passage, example, or task in Synthesis, Citation & Research Reporting. Explain the choice using evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "plagiarize"
+            ],
+            "applicationPrompt": "Assess two sources about the same research question. Explain what can and cannot be concluded from their origin, evidence, and limitations. In your response, use “plagiarism” accurately and explain its relevance to your evidence."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-08/vocabulary.json",
+      "blobSha": "45c542f85c1b31a308a43d068710313fc6aeb64b",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "08",
+        "title": "Informational & Technical Communication",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u08-01",
+            "term": "classification",
+            "en": "classification",
+            "definition": "Organizing information into categories based on shared characteristics.",
+            "context": "Apply “classification” to a specific passage, example, or task in Structures of Explanation. Explain the choice using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "classify",
+              "classified"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “classification” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-02",
+            "term": "sequence",
+            "en": "sequence",
+            "definition": "An ordered arrangement of events, stages, or instructions.",
+            "context": "Apply “sequence” to a specific passage, example, or task in Structures of Explanation. Explain the choice using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "sequential"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “sequence” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-03",
+            "term": "causation",
+            "en": "causation",
+            "definition": "The relationship in which an event or condition contributes to an effect.",
+            "context": "Apply “causation” to a specific passage, example, or task in Structures of Explanation. Explain the choice using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "cause",
+              "causal"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “causation” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-04",
+            "term": "analogy",
+            "en": "analogy",
+            "definition": "A comparison that explains an unfamiliar idea through a relevant similarity.",
+            "context": "Apply “analogy” to a specific passage, example, or task in Structures of Explanation. Explain the choice using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "analogous"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “analogy” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-05",
+            "term": "definition",
+            "en": "definition",
+            "definition": "A statement explaining what a term means in a particular context.",
+            "context": "Apply “definition” to a specific passage, example, or task in Structures of Explanation. Explain the choice using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "define",
+              "definitional"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “definition” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-06",
+            "term": "coherence",
+            "en": "coherence",
+            "definition": "The logical connection and understandable flow among ideas.",
+            "context": "Apply “coherence” to a specific passage, example, or task in Structures of Explanation. Explain the choice using evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "coherent",
+              "cohesion"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “coherence” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-07",
+            "term": "procedure",
+            "en": "procedure",
+            "definition": "A set of ordered steps for completing a task.",
+            "context": "Apply “procedure” to a specific passage, example, or task in Technical Reading & Procedural Writing. Explain the choice using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "procedural"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “procedure” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-08",
+            "term": "specification",
+            "en": "specification",
+            "definition": "A precise description of required features, dimensions, or performance.",
+            "context": "Apply “specification” to a specific passage, example, or task in Technical Reading & Procedural Writing. Explain the choice using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "specify",
+              "specific"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “specification” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-09",
+            "term": "variable",
+            "en": "variable",
+            "definition": "A quantity or factor that may change or take different values.",
+            "context": "Apply “variable” to a specific passage, example, or task in Technical Reading & Procedural Writing. Explain the choice using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "variation",
+              "vary"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “variable” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-10",
+            "term": "constraint",
+            "en": "constraint",
+            "definition": "A limitation or requirement that shapes possible solutions.",
+            "context": "Apply “constraint” to a specific passage, example, or task in Technical Reading & Procedural Writing. Explain the choice using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "constrain"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “constraint” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-11",
+            "term": "troubleshooting",
+            "en": "troubleshooting",
+            "definition": "A systematic process of identifying and resolving a malfunction or problem.",
+            "context": "Apply “troubleshooting” to a specific passage, example, or task in Technical Reading & Procedural Writing. Explain the choice using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "troubleshoot"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “troubleshooting” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-12",
+            "term": "usability",
+            "en": "usability",
+            "definition": "The ease and effectiveness with which people can use a tool or document.",
+            "context": "Apply “usability” to a specific passage, example, or task in Technical Reading & Procedural Writing. Explain the choice using evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "usable"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “usability” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-13",
+            "term": "visual rhetoric",
+            "en": "visual rhetoric",
+            "definition": "The use of layout, images, typography, or visual arrangement to shape meaning.",
+            "context": "Apply “visual rhetoric” to a specific passage, example, or task in Data, Visuals & Accessible Information. Explain the choice using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “visual rhetoric” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-14",
+            "term": "hierarchy",
+            "en": "hierarchy",
+            "definition": "An arrangement that signals relative importance or levels of organization.",
+            "context": "Apply “hierarchy” to a specific passage, example, or task in Data, Visuals & Accessible Information. Explain the choice using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "hierarchical"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “hierarchy” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-15",
+            "term": "caption",
+            "en": "caption",
+            "definition": "Brief explanatory text accompanying an image, chart, or figure.",
+            "context": "Apply “caption” to a specific passage, example, or task in Data, Visuals & Accessible Information. Explain the choice using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "captioned"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “caption” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-16",
+            "term": "alt text",
+            "en": "alt text",
+            "definition": "A concise text alternative describing an image's relevant information or function.",
+            "context": "Apply “alt text” to a specific passage, example, or task in Data, Visuals & Accessible Information. Explain the choice using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “alt text” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-17",
+            "term": "accessibility",
+            "en": "accessibility",
+            "definition": "Designing information and experiences so people with different abilities can use them.",
+            "context": "Apply “accessibility” to a specific passage, example, or task in Data, Visuals & Accessible Information. Explain the choice using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "accessible"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “accessibility” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u08-18",
+            "term": "attribution",
+            "en": "attribution",
+            "definition": "Acknowledging the creator or source of borrowed material.",
+            "context": "Apply “attribution” to a specific passage, example, or task in Data, Visuals & Accessible Information. Explain the choice using evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "attribute",
+              "attributed"
+            ],
+            "applicationPrompt": "Revise a technical instruction for clarity and accessibility, explaining the specific improvement. Explain how the term “attribution” applies, citing a specific example."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-09/vocabulary.json",
+      "blobSha": "153689cf9b7abb4b1a7ee6c812c12d744eda565d",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "09",
+        "title": "The Novel & Sustained Inquiry",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u09-01",
+            "term": "motif",
+            "en": "motif",
+            "definition": "A recurring element that contributes to a literary work's meaning.",
+            "context": "Use “motif” in an evidence-based explanation or original product for Launching a Sustained Novel Study.",
+            "weeks": [
+              25,
+              26
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "motifs"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “motif” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-02",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding information needed to interpret something accurately.",
+            "context": "Use “context” in an evidence-based explanation or original product for Launching a Sustained Novel Study.",
+            "weeks": [
+              25,
+              27
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "contextualize"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “context” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-03",
+            "term": "annotation",
+            "en": "annotation",
+            "definition": "A note or mark recording an observation, question, or interpretation of a text.",
+            "context": "Use “annotation” in an evidence-based explanation or original product for Launching a Sustained Novel Study.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "annotate"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “annotation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-04",
+            "term": "chronology",
+            "en": "chronology",
+            "definition": "The ordering of events according to when they occur.",
+            "context": "Use “chronology” in an evidence-based explanation or original product for Launching a Sustained Novel Study.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "chronological"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “chronology” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-05",
+            "term": "pattern",
+            "en": "pattern",
+            "definition": "A repeated or recognizable arrangement of details or events.",
+            "context": "Use “pattern” in an evidence-based explanation or original product for Launching a Sustained Novel Study.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "patterned"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “pattern” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-06",
+            "term": "hypothesis",
+            "en": "hypothesis",
+            "definition": "A provisional explanation that can be tested against evidence.",
+            "context": "Use “hypothesis” in an evidence-based explanation or original product for Launching a Sustained Novel Study.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "hypotheses"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “hypothesis” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-07",
+            "term": "arc",
+            "en": "arc",
+            "definition": "The progression of a character or story through consequential changes.",
+            "context": "Use “arc” in an evidence-based explanation or original product for Character Arcs, Motifs & Themes.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "arcs"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “arc” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-08",
+            "term": "foil",
+            "en": "foil",
+            "definition": "A character whose contrasting traits illuminate another character.",
+            "context": "Use “foil” in an evidence-based explanation or original product for Character Arcs, Motifs & Themes.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "foils"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “foil” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-09",
+            "term": "theme",
+            "en": "theme",
+            "definition": "A central idea or question developed through a literary work.",
+            "context": "Use “theme” in an evidence-based explanation or original product for Character Arcs, Motifs & Themes.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "thematic"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “theme” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-10",
+            "term": "tension",
+            "en": "tension",
+            "definition": "A sense of uncertainty or pressure arising from opposing possibilities.",
+            "context": "Use “tension” in an evidence-based explanation or original product for Character Arcs, Motifs & Themes.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "tense"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “tension” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-11",
+            "term": "complexity",
+            "en": "complexity",
+            "definition": "The presence of interacting, nuanced, or sometimes conflicting features.",
+            "context": "Use “complexity” in an evidence-based explanation or original product for Character Arcs, Motifs & Themes.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "complex"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “complexity” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-12",
+            "term": "lens",
+            "en": "lens",
+            "definition": "A particular critical perspective used to analyze a text.",
+            "context": "Use “lens” in an evidence-based explanation or original product for Critical Perspectives & Literary Analysis.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "lenses"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “lens” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-13",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "A reasoned account of a text's meaning supported by evidence.",
+            "context": "Use “interpretation” in an evidence-based explanation or original product for Critical Perspectives & Literary Analysis.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "interpret"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “interpretation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-14",
+            "term": "thesis",
+            "en": "thesis",
+            "definition": "A central arguable claim developed and supported in an essay.",
+            "context": "Use “thesis” in an evidence-based explanation or original product for Critical Perspectives & Literary Analysis.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "theses"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “thesis” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-15",
+            "term": "counterreading",
+            "en": "counterreading",
+            "definition": "An alternative interpretation that challenges an initial reading.",
+            "context": "Use “counterreading” in an evidence-based explanation or original product for Critical Perspectives & Literary Analysis.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "counterreadings"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “counterreading” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u09-16",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "The integration of ideas or findings into a coherent understanding.",
+            "context": "Use “synthesis” in an evidence-based explanation or original product for Critical Perspectives & Literary Analysis.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "synthesize"
+            ],
+            "applicationPrompt": "Track a development across two sections of a novel. Support a precise interpretive claim with two details and consider a competing reading. In your response, use “synthesis” accurately and explain its relevance to your evidence."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-10/vocabulary.json",
+      "blobSha": "a9963ac810b02cd56665175ec1e0a2e275fde261",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "10",
+        "title": "Argument, Debate & Civic Reasoning",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u10-01",
+            "term": "stakeholder",
+            "en": "stakeholder",
+            "definition": "A person or group affected by or invested in an issue.",
+            "context": "Use “stakeholder” in an evidence-based explanation or original product for Issue Framing & Counterclaims.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "stakeholders"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “stakeholder” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-02",
+            "term": "framing",
+            "en": "framing",
+            "definition": "The selection and presentation of information that shapes how an issue is understood.",
+            "context": "Use “framing” in an evidence-based explanation or original product for Issue Framing & Counterclaims.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "frame"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “framing” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-03",
+            "term": "claim",
+            "en": "claim",
+            "definition": "A proposition advanced for acceptance on the basis of reasons or evidence.",
+            "context": "Use “claim” in an evidence-based explanation or original product for Issue Framing & Counterclaims.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "claims"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “claim” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-04",
+            "term": "counterclaim",
+            "en": "counterclaim",
+            "definition": "A claim presenting an alternative or opposing position.",
+            "context": "Use “counterclaim” in an evidence-based explanation or original product for Issue Framing & Counterclaims.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "counterclaims"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “counterclaim” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-05",
+            "term": "qualification",
+            "en": "qualification",
+            "definition": "A condition or limit that makes a claim more precise.",
+            "context": "Use “qualification” in an evidence-based explanation or original product for Issue Framing & Counterclaims.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "qualify"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “qualification” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-06",
+            "term": "common ground",
+            "en": "common ground",
+            "definition": "Shared values, goals, or premises between differing positions.",
+            "context": "Use “common ground” in an evidence-based explanation or original product for Issue Framing & Counterclaims.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft",
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “common ground” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-07",
+            "term": "relevance",
+            "en": "relevance",
+            "definition": "The degree to which evidence actually bears on the question or claim.",
+            "context": "Use “relevance” in an evidence-based explanation or original product for Evidence, Rebuttal & Ethical Persuasion.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "relevant"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “relevance” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-08",
+            "term": "sufficiency",
+            "en": "sufficiency",
+            "definition": "Whether the amount and quality of evidence adequately support a conclusion.",
+            "context": "Use “sufficiency” in an evidence-based explanation or original product for Evidence, Rebuttal & Ethical Persuasion.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "sufficient"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “sufficiency” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-09",
+            "term": "representativeness",
+            "en": "representativeness",
+            "definition": "The degree to which evidence reflects the broader group or situation it purports to describe.",
+            "context": "Use “representativeness” in an evidence-based explanation or original product for Evidence, Rebuttal & Ethical Persuasion.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "representative"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “representativeness” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-10",
+            "term": "concession",
+            "en": "concession",
+            "definition": "An acknowledgment of a valid point in an opposing position.",
+            "context": "Use “concession” in an evidence-based explanation or original product for Evidence, Rebuttal & Ethical Persuasion.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "concede"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “concession” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-11",
+            "term": "rebuttal",
+            "en": "rebuttal",
+            "definition": "A reasoned response challenging an opposing position.",
+            "context": "Use “rebuttal” in an evidence-based explanation or original product for Evidence, Rebuttal & Ethical Persuasion.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "rebut"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “rebuttal” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-12",
+            "term": "ethics",
+            "en": "ethics",
+            "definition": "Principles used to judge responsible and fair conduct.",
+            "context": "Use “ethics” in an evidence-based explanation or original product for Evidence, Rebuttal & Ethical Persuasion.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "ethical"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “ethics” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-13",
+            "term": "cross-examination",
+            "en": "cross-examination",
+            "definition": "Questioning another speaker to probe the basis and implications of their claims.",
+            "context": "Use “cross-examination” in an evidence-based explanation or original product for Debate & Position Paper.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "cross-examine"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “cross-examination” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-14",
+            "term": "refutation",
+            "en": "refutation",
+            "definition": "An argument that demonstrates a claim or line of reasoning is mistaken or inadequately supported.",
+            "context": "Use “refutation” in an evidence-based explanation or original product for Debate & Position Paper.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "refute"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “refutation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-15",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "The integration of ideas or findings into a coherent understanding.",
+            "context": "Use “synthesis” in an evidence-based explanation or original product for Debate & Position Paper.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "synthesize"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “synthesis” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-16",
+            "term": "deliberation",
+            "en": "deliberation",
+            "definition": "Careful consideration and discussion of competing reasons before deciding.",
+            "context": "Use “deliberation” in an evidence-based explanation or original product for Debate & Position Paper.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "deliberate"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “deliberation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-17",
+            "term": "consensus",
+            "en": "consensus",
+            "definition": "A broadly shared agreement reached by a group.",
+            "context": "Use “consensus” in an evidence-based explanation or original product for Debate & Position Paper.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "consensual"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “consensus” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u10-18",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reworking a draft to improve ideas, evidence, organization, or language.",
+            "context": "Use “revision” in an evidence-based explanation or original product for Debate & Position Paper.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "revise"
+            ],
+            "applicationPrompt": "Compare two positions on a civic question. Evaluate relevant evidence and explain how a fair response addresses an opposing concern. In your response, use “revision” accurately and explain its relevance to your evidence."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-11/vocabulary.json",
+      "blobSha": "805fac1495b5591745ea6d1288e1497b811189b5",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "11",
+        "title": "Creative Media & Publication",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u11-01",
+            "term": "multimodal",
+            "en": "multimodal",
+            "definition": "Using more than one mode of communication, such as text, image, and audio.",
+            "context": "Use “multimodal” in an evidence-based explanation or original product for Audience, Genre & Multimodal Composition.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "multimodality"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “multimodal” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-02",
+            "term": "genre",
+            "en": "genre",
+            "definition": "A recognizable category of communication with characteristic forms and conventions.",
+            "context": "Use “genre” in an evidence-based explanation or original product for Audience, Genre & Multimodal Composition.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "genres"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “genre” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-03",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The intended readers, listeners, or viewers of a message.",
+            "context": "Use “audience” in an evidence-based explanation or original product for Audience, Genre & Multimodal Composition.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "audiences"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “audience” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-04",
+            "term": "editorial",
+            "en": "editorial",
+            "definition": "An article or statement expressing an argued opinion or editorial judgment.",
+            "context": "Use “editorial” in an evidence-based explanation or original product for Audience, Genre & Multimodal Composition.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "editor"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “editorial” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-05",
+            "term": "curation",
+            "en": "curation",
+            "definition": "The purposeful selection, organization, and presentation of material.",
+            "context": "Use “curation” in an evidence-based explanation or original product for Audience, Genre & Multimodal Composition.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "curate"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “curation” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-06",
+            "term": "platform",
+            "en": "platform",
+            "definition": "A medium or system through which communication is published or shared.",
+            "context": "Use “platform” in an evidence-based explanation or original product for Audience, Genre & Multimodal Composition.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "platforms"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “platform” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-07",
+            "term": "layout",
+            "en": "layout",
+            "definition": "The spatial arrangement of text and visual elements.",
+            "context": "Use “layout” in an evidence-based explanation or original product for Editing, Layout & Visual Rhetoric.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "layouts"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “layout” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-08",
+            "term": "hierarchy",
+            "en": "hierarchy",
+            "definition": "An organization that shows relative importance or relationships among elements.",
+            "context": "Use “hierarchy” in an evidence-based explanation or original product for Editing, Layout & Visual Rhetoric.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "hierarchical"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “hierarchy” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-09",
+            "term": "typography",
+            "en": "typography",
+            "definition": "The selection and arrangement of type to support meaning and readability.",
+            "context": "Use “typography” in an evidence-based explanation or original product for Editing, Layout & Visual Rhetoric.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "typographic"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “typography” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-10",
+            "term": "white space",
+            "en": "white space",
+            "definition": "Unoccupied space used to organize content and improve visual clarity.",
+            "context": "Use “white space” in an evidence-based explanation or original product for Editing, Layout & Visual Rhetoric.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft",
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “white space” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-11",
+            "term": "caption",
+            "en": "caption",
+            "definition": "Brief explanatory text accompanying an image, chart, or figure.",
+            "context": "Use “caption” in an evidence-based explanation or original product for Editing, Layout & Visual Rhetoric.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "captioned"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “caption” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-12",
+            "term": "rights",
+            "en": "rights",
+            "definition": "Legal or ethical entitlements governing use, attribution, or distribution of creative work.",
+            "context": "Use “rights” in an evidence-based explanation or original product for Editing, Layout & Visual Rhetoric.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft",
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “rights” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-13",
+            "term": "proof",
+            "en": "proof",
+            "definition": "A version of a work checked for errors before final publication.",
+            "context": "Use “proof” in an evidence-based explanation or original product for Publication Studio.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "proofread"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “proof” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-14",
+            "term": "masthead",
+            "en": "masthead",
+            "definition": "A publication section identifying its title and often its editorial contributors.",
+            "context": "Use “masthead” in an evidence-based explanation or original product for Publication Studio.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "mastheads"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “masthead” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-15",
+            "term": "attribution",
+            "en": "attribution",
+            "definition": "Acknowledgment of the source or creator of borrowed material.",
+            "context": "Use “attribution” in an evidence-based explanation or original product for Publication Studio.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "attribute"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “attribution” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-16",
+            "term": "permission",
+            "en": "permission",
+            "definition": "Authorization to use or share a work or resource.",
+            "context": "Use “permission” in an evidence-based explanation or original product for Publication Studio.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "permit"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “permission” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-17",
+            "term": "version",
+            "en": "version",
+            "definition": "A distinguishable state of a document at a particular stage of development.",
+            "context": "Use “version” in an evidence-based explanation or original product for Publication Studio.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "versions"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “version” accurately and explain its relevance to your evidence."
+          },
+          {
+            "id": "e9-u11-18",
+            "term": "publication",
+            "en": "publication",
+            "definition": "The act or process of making a completed work available to an audience.",
+            "context": "Use “publication” in an evidence-based explanation or original product for Publication Studio.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "publish"
+            ],
+            "applicationPrompt": "Review a draft multimedia publication. Explain how a design, ethical-use, or editorial choice affects its audience and revise it. In your response, use “publication” accurately and explain its relevance to your evidence."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    },
+    {
+      "path": "courses/language-arts/english-9/units/unit-12/vocabulary.json",
+      "blobSha": "76e26cd4d8562e3006751b42658c6a1e3ae51c74",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-9",
+        "unit": "12",
+        "title": "Capstone Portfolio & Oral Defense",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e9-u12-01",
+            "term": "artifact",
+            "en": "artifact",
+            "definition": "A piece of student work retained as evidence of learning.",
+            "context": "Use “artifact” in an evidence-based explanation or original product for Portfolio Curation & Reflection.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "artifacts"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “artifact” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-02",
+            "term": "benchmark",
+            "en": "benchmark",
+            "definition": "A stated standard or reference point used to evaluate progress.",
+            "context": "Use “benchmark” in an evidence-based explanation or original product for Portfolio Curation & Reflection.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "benchmarking"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “benchmark” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-03",
+            "term": "reflection",
+            "en": "reflection",
+            "definition": "Thoughtful examination of one's choices, learning, and next steps.",
+            "context": "Use “reflection” in an evidence-based explanation or original product for Portfolio Curation & Reflection.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "reflect",
+              "reflective"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “reflection” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-04",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reworking a draft to improve ideas, evidence, organization, or language.",
+            "context": "Use “revision” in an evidence-based explanation or original product for Portfolio Curation & Reflection.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "revise",
+              "revised"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “revision” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-05",
+            "term": "competency",
+            "en": "competency",
+            "definition": "The demonstrated ability to apply a particular knowledge or skill.",
+            "context": "Use “competency” in an evidence-based explanation or original product for Portfolio Curation & Reflection.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "competent"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “competency” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-06",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information or work used to support a claim or demonstrate learning.",
+            "context": "Use “evidence” in an evidence-based explanation or original product for Portfolio Curation & Reflection.",
+            "weeks": [
+              34,
+              36
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "evident",
+              "evidentiary"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “evidence” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-07",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "The integration of ideas or findings into a coherent understanding.",
+            "context": "Use “synthesis” in an evidence-based explanation or original product for Capstone Synthesis Project.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "synthesize",
+              "synthetic"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “synthesis” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-08",
+            "term": "inquiry",
+            "en": "inquiry",
+            "definition": "A systematic investigation guided by questions and evidence.",
+            "context": "Use “inquiry” in an evidence-based explanation or original product for Capstone Synthesis Project.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "inquire"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “inquiry” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-09",
+            "term": "methodology",
+            "en": "methodology",
+            "definition": "The set of methods and reasons governing an investigation.",
+            "context": "Use “methodology” in an evidence-based explanation or original product for Capstone Synthesis Project.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "method",
+              "methodological"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “methodology” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-10",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The intended readers, listeners, or viewers of a message.",
+            "context": "Use “audience” in an evidence-based explanation or original product for Capstone Synthesis Project.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "audiences"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “audience” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-11",
+            "term": "integration",
+            "en": "integration",
+            "definition": "The meaningful incorporation of multiple elements into a coherent product.",
+            "context": "Use “integration” in an evidence-based explanation or original product for Capstone Synthesis Project.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "integrate",
+              "integrated"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “integration” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-12",
+            "term": "originality",
+            "en": "originality",
+            "definition": "The presence of independently developed ideas or creative choices.",
+            "context": "Use “originality” in an evidence-based explanation or original product for Capstone Synthesis Project.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "original",
+              "originally"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “originality” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-13",
+            "term": "defense",
+            "en": "defense",
+            "definition": "An explanation and justification of one's work in response to questions.",
+            "context": "Use “defense” in an evidence-based explanation or original product for Cumulative Examination & Oral Defense.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "defend",
+              "defensible"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “defense” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-14",
+            "term": "growth",
+            "en": "growth",
+            "definition": "Development in ability or understanding over time.",
+            "context": "Use “growth” in an evidence-based explanation or original product for Cumulative Examination & Oral Defense.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "grow",
+              "growing"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “growth” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-15",
+            "term": "transfer",
+            "en": "transfer",
+            "definition": "Applying knowledge or skills learned in one situation to a different one.",
+            "context": "Use “transfer” in an evidence-based explanation or original product for Cumulative Examination & Oral Defense.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "transferable"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “transfer” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-16",
+            "term": "mastery",
+            "en": "mastery",
+            "definition": "A demonstrated level of command of defined learning objectives.",
+            "context": "Use “mastery” in an evidence-based explanation or original product for Cumulative Examination & Oral Defense.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "master"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “mastery” applies, citing a specific example."
+          },
+          {
+            "id": "e9-u12-17",
+            "term": "independence",
+            "en": "independence",
+            "definition": "The capacity to plan, judge, and carry out work with appropriate self-direction.",
+            "context": "Use “independence” in an evidence-based explanation or original product for Cumulative Examination & Oral Defense.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft",
+            "wordFamily": [
+              "independent"
+            ],
+            "applicationPrompt": "Select a portfolio artifact and defend a claim about demonstrated growth with specific evidence. Explain how the term “independence” applies, citing a specific example."
+          }
+        ],
+        "enrichmentStatus": "editorial-draft"
+      }
+    }
+  ]
+}
