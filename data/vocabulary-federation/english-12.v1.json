@@ -1,0 +1,2130 @@
+{
+  "schema": "khaemenes-curriculum-source-conservation-v1",
+  "repository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "38e906a3880f886f4820b65c5d085af58e24f62b",
+  "subject": "language-arts",
+  "course": "english-12",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "status": "source-attributed-unreviewed",
+  "files": [
+    {
+      "path": "courses/language-arts/english-12/units/unit-01/vocabulary.json",
+      "blobSha": "cc08039c77ccf9932bc384a97d39d573cdc871a1",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "01",
+        "title": "Senior Scholar Foundations & Independent Literacy",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u01-01",
+            "term": "diagnostic",
+            "en": "diagnostic",
+            "definition": "An initial assessment used to identify current strengths and learning needs.",
+            "context": "Apply “diagnostic” to a specific passage or task in Senior Diagnostic & Independent Scholar Habits, supporting your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-02",
+            "term": "independence",
+            "en": "independence",
+            "definition": "The ability to plan, judge, and complete work with appropriate self-direction.",
+            "context": "Apply “independence” to a specific passage or task in Senior Diagnostic & Independent Scholar Habits, supporting your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-03",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information, details, or examples used to support a claim.",
+            "context": "Apply “evidence” to a specific passage or task in Senior Diagnostic & Independent Scholar Habits, supporting your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-04",
+            "term": "metacognition",
+            "en": "metacognition",
+            "definition": "Awareness and regulation of one's own thinking and learning.",
+            "context": "Apply “metacognition” to a specific passage or task in Senior Diagnostic & Independent Scholar Habits, supporting your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-05",
+            "term": "integrity",
+            "en": "integrity",
+            "definition": "Honest, responsible treatment of evidence, ideas, and authorship.",
+            "context": "Apply “integrity” to a specific passage or task in Senior Diagnostic & Independent Scholar Habits, supporting your explanation with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-06",
+            "term": "complexity",
+            "en": "complexity",
+            "definition": "The presence of interacting layers, factors, or interpretations.",
+            "context": "Apply “complexity” to a specific passage or task in Reading at the High End of Text Complexity, supporting your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-07",
+            "term": "ambiguity",
+            "en": "ambiguity",
+            "definition": "The possibility of more than one defensible interpretation.",
+            "context": "Apply “ambiguity” to a specific passage or task in Reading at the High End of Text Complexity, supporting your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-08",
+            "term": "inference",
+            "en": "inference",
+            "definition": "A conclusion reached by reasoning from evidence and what is already known.",
+            "context": "Apply “inference” to a specific passage or task in Reading at the High End of Text Complexity, supporting your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-09",
+            "term": "structure",
+            "en": "structure",
+            "definition": "The arrangement and relationships of a text's parts.",
+            "context": "Apply “structure” to a specific passage or task in Reading at the High End of Text Complexity, supporting your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-10",
+            "term": "qualification",
+            "en": "qualification",
+            "definition": "A limitation or condition added to make a claim more accurate.",
+            "context": "Apply “qualification” to a specific passage or task in Reading at the High End of Text Complexity, supporting your explanation with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-11",
+            "term": "etymology",
+            "en": "etymology",
+            "definition": "The study of a word's origins and historical development.",
+            "context": "Apply “etymology” to a specific passage or task in Academic Language, Revision & Responsible Technology, supporting your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-12",
+            "term": "syntax",
+            "en": "syntax",
+            "definition": "The arrangement of words and phrases to form meaningful sentences.",
+            "context": "Apply “syntax” to a specific passage or task in Academic Language, Revision & Responsible Technology, supporting your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-13",
+            "term": "authorship",
+            "en": "authorship",
+            "definition": "The creation of a work and responsibility for its intellectual content.",
+            "context": "Apply “authorship” to a specific passage or task in Academic Language, Revision & Responsible Technology, supporting your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-14",
+            "term": "attribution",
+            "en": "attribution",
+            "definition": "Explicit acknowledgment of a source or creator.",
+            "context": "Apply “attribution” to a specific passage or task in Academic Language, Revision & Responsible Technology, supporting your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u01-15",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, organization, and expression.",
+            "context": "Apply “revision” to a specific passage or task in Academic Language, Revision & Responsible Technology, supporting your explanation with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-02/vocabulary.json",
+      "blobSha": "279fafb3a463068483066c44c54f851c8c877b8f",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "02",
+        "title": "Epic, Tragedy & World Literary Foundations",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u02-01",
+            "term": "epic",
+            "en": "epic",
+            "definition": "A long narrative poem or related tradition recounting consequential deeds within a culture.",
+            "context": "Apply “epic” to a specific passage or task in Epic, Myth, Archetype & Allusion, supporting your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-02",
+            "term": "archetype",
+            "en": "archetype",
+            "definition": "A recurring character, situation, or pattern found across multiple works.",
+            "context": "Apply “archetype” to a specific passage or task in Epic, Myth, Archetype & Allusion, supporting your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-03",
+            "term": "allusion",
+            "en": "allusion",
+            "definition": "An indirect reference to a person, event, text, or cultural idea.",
+            "context": "Apply “allusion” to a specific passage or task in Epic, Myth, Archetype & Allusion, supporting your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-04",
+            "term": "invocation",
+            "en": "invocation",
+            "definition": "A formal appeal, often to a muse or divine power, at the opening of an epic.",
+            "context": "Apply “invocation” to a specific passage or task in Epic, Myth, Archetype & Allusion, supporting your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-05",
+            "term": "cultural context",
+            "en": "cultural context",
+            "definition": "The social beliefs, practices, and historical conditions influencing a work.",
+            "context": "Apply “cultural context” to a specific passage or task in Epic, Myth, Archetype & Allusion, supporting your explanation with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-06",
+            "term": "tragedy",
+            "en": "tragedy",
+            "definition": "A dramatic work in which serious conflict leads to suffering or ruin.",
+            "context": "Apply “tragedy” to a specific passage or task in Tragedy, Character & Moral Choice, supporting your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-07",
+            "term": "hamartia",
+            "en": "hamartia",
+            "definition": "An error or failing contributing to a tragic character's reversal.",
+            "context": "Apply “hamartia” to a specific passage or task in Tragedy, Character & Moral Choice, supporting your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-08",
+            "term": "catharsis",
+            "en": "catharsis",
+            "definition": "An emotional response of clarification or release associated with tragedy.",
+            "context": "Apply “catharsis” to a specific passage or task in Tragedy, Character & Moral Choice, supporting your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-09",
+            "term": "conflict",
+            "en": "conflict",
+            "definition": "A struggle between opposing forces, desires, or values in a narrative.",
+            "context": "Apply “conflict” to a specific passage or task in Tragedy, Character & Moral Choice, supporting your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-10",
+            "term": "responsibility",
+            "en": "responsibility",
+            "definition": "Accountability for choices, actions, or their consequences.",
+            "context": "Apply “responsibility” to a specific passage or task in Tragedy, Character & Moral Choice, supporting your explanation with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-11",
+            "term": "adaptation",
+            "en": "adaptation",
+            "definition": "A reinterpretation of an earlier work in a new form or context.",
+            "context": "Apply “adaptation” to a specific passage or task in Comparative Foundations & Contemporary Adaptation, supporting your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-12",
+            "term": "intertextuality",
+            "en": "intertextuality",
+            "definition": "The ways a text draws meaning from, echoes, or responds to other texts.",
+            "context": "Apply “intertextuality” to a specific passage or task in Comparative Foundations & Contemporary Adaptation, supporting your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-13",
+            "term": "transformation",
+            "en": "transformation",
+            "definition": "A substantial change in form, meaning, or identity.",
+            "context": "Apply “transformation” to a specific passage or task in Comparative Foundations & Contemporary Adaptation, supporting your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-14",
+            "term": "continuity",
+            "en": "continuity",
+            "definition": "An element or pattern that persists across changes or versions.",
+            "context": "Apply “continuity” to a specific passage or task in Comparative Foundations & Contemporary Adaptation, supporting your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u02-15",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, organization, and expression.",
+            "context": "Apply “revision” to a specific passage or task in Comparative Foundations & Contemporary Adaptation, supporting your explanation with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-03/vocabulary.json",
+      "blobSha": "af8f11e36cc72a86f0044368f5e39e432bc72a47",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "03",
+        "title": "Poetry, Voice, Form & Advanced Interpretation",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u03-01",
+            "term": "speaker",
+            "en": "speaker",
+            "definition": "The voice presented as speaking within a poem, distinct from its author.",
+            "context": "Apply “speaker” to a specific passage or task in Poetic Speaker, Situation & Form, supporting your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-02",
+            "term": "persona",
+            "en": "persona",
+            "definition": "An adopted voice or identity through which a literary work speaks.",
+            "context": "Apply “persona” to a specific passage or task in Poetic Speaker, Situation & Form, supporting your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-03",
+            "term": "form",
+            "en": "form",
+            "definition": "The structural pattern or shape of a literary work.",
+            "context": "Apply “form” to a specific passage or task in Poetic Speaker, Situation & Form, supporting your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-04",
+            "term": "stanza",
+            "en": "stanza",
+            "definition": "A grouped set of poetic lines, often separated by spacing.",
+            "context": "Apply “stanza” to a specific passage or task in Poetic Speaker, Situation & Form, supporting your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-05",
+            "term": "situation",
+            "en": "situation",
+            "definition": "The circumstances in which a speaker's words or actions occur.",
+            "context": "Apply “situation” to a specific passage or task in Poetic Speaker, Situation & Form, supporting your explanation with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-06",
+            "term": "conceit",
+            "en": "conceit",
+            "definition": "An extended, often elaborate metaphor organizing a poem or argument.",
+            "context": "Apply “conceit” to a specific passage or task in Figurative Language, Sound, Ambiguity & Image, supporting your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-07",
+            "term": "caesura",
+            "en": "caesura",
+            "definition": "A pause within a line of poetry, sometimes marked by punctuation.",
+            "context": "Apply “caesura” to a specific passage or task in Figurative Language, Sound, Ambiguity & Image, supporting your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-08",
+            "term": "enjambment",
+            "en": "enjambment",
+            "definition": "The continuation of a phrase beyond the end of a poetic line.",
+            "context": "Apply “enjambment” to a specific passage or task in Figurative Language, Sound, Ambiguity & Image, supporting your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-09",
+            "term": "ambiguity",
+            "en": "ambiguity",
+            "definition": "The possibility of more than one defensible interpretation.",
+            "context": "Apply “ambiguity” to a specific passage or task in Figurative Language, Sound, Ambiguity & Image, supporting your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-10",
+            "term": "imagery",
+            "en": "imagery",
+            "definition": "Language that evokes sensory impressions.",
+            "context": "Apply “imagery” to a specific passage or task in Figurative Language, Sound, Ambiguity & Image, supporting your explanation with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-11",
+            "term": "movement",
+            "en": "movement",
+            "definition": "A literary or artistic tendency shared among writers in a period.",
+            "context": "Apply “movement” to a specific passage or task in Major Poets in Historical Context, supporting your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-12",
+            "term": "historicism",
+            "en": "historicism",
+            "definition": "An approach emphasizing the historical conditions shaping texts and interpretations.",
+            "context": "Apply “historicism” to a specific passage or task in Major Poets in Historical Context, supporting your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-13",
+            "term": "tradition",
+            "en": "tradition",
+            "definition": "Practices, ideas, and forms transmitted and adapted over generations.",
+            "context": "Apply “tradition” to a specific passage or task in Major Poets in Historical Context, supporting your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-14",
+            "term": "voice",
+            "en": "voice",
+            "definition": "The distinctive personality or quality conveyed by a speaker or writer.",
+            "context": "Apply “voice” to a specific passage or task in Major Poets in Historical Context, supporting your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u03-15",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Apply “context” to a specific passage or task in Major Poets in Historical Context, supporting your explanation with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-04/vocabulary.json",
+      "blobSha": "d51ba64d46879a4edcdd97074b05731c2ecfd0d6",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "04",
+        "title": "Rhetoric, Public Discourse & Ethical Persuasion",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u04-01",
+            "term": "exigence",
+            "en": "exigence",
+            "definition": "A pressing situation or problem that prompts a rhetorical response.",
+            "context": "Apply “exigence” to a specific passage or task in Rhetorical Situation, Purpose & Ethical Appeals, supporting your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-02",
+            "term": "ethos",
+            "en": "ethos",
+            "definition": "An appeal grounded in a speaker's perceived character, credibility, or authority.",
+            "context": "Apply “ethos” to a specific passage or task in Rhetorical Situation, Purpose & Ethical Appeals, supporting your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-03",
+            "term": "logos",
+            "en": "logos",
+            "definition": "Persuasion based on reasons, evidence, and logical relationships.",
+            "context": "Apply “logos” to a specific passage or task in Rhetorical Situation, Purpose & Ethical Appeals, supporting your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-04",
+            "term": "pathos",
+            "en": "pathos",
+            "definition": "An appeal that engages an audience's feelings or values.",
+            "context": "Apply “pathos” to a specific passage or task in Rhetorical Situation, Purpose & Ethical Appeals, supporting your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-05",
+            "term": "kairos",
+            "en": "kairos",
+            "definition": "The timeliness or situational appropriateness of a rhetorical choice.",
+            "context": "Apply “kairos” to a specific passage or task in Rhetorical Situation, Purpose & Ethical Appeals, supporting your explanation with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-06",
+            "term": "rhetoric",
+            "en": "rhetoric",
+            "definition": "The strategic use of language and other symbols to address an audience for a purpose.",
+            "context": "Apply “rhetoric” to a specific passage or task in Rhetorical Analysis Across Speeches & Essays, supporting your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-07",
+            "term": "anaphora",
+            "en": "anaphora",
+            "definition": "Repetition of a word or phrase at the beginning of successive clauses.",
+            "context": "Apply “anaphora” to a specific passage or task in Rhetorical Analysis Across Speeches & Essays, supporting your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-08",
+            "term": "antithesis",
+            "en": "antithesis",
+            "definition": "A sharp contrast between ideas, often expressed through balanced syntax.",
+            "context": "Apply “antithesis” to a specific passage or task in Rhetorical Analysis Across Speeches & Essays, supporting your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-09",
+            "term": "parallelism",
+            "en": "parallelism",
+            "definition": "Use of similar grammatical structures to connect or emphasize ideas.",
+            "context": "Apply “parallelism” to a specific passage or task in Rhetorical Analysis Across Speeches & Essays, supporting your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-10",
+            "term": "tone",
+            "en": "tone",
+            "definition": "The attitude toward a subject or audience conveyed by a work's language.",
+            "context": "Apply “tone” to a specific passage or task in Rhetorical Analysis Across Speeches & Essays, supporting your explanation with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-11",
+            "term": "delivery",
+            "en": "delivery",
+            "definition": "The vocal and physical presentation of a message.",
+            "context": "Apply “delivery” to a specific passage or task in Public Speaking, Debate & Civic Discourse, supporting your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-12",
+            "term": "rebuttal",
+            "en": "rebuttal",
+            "definition": "A reasoned response challenging an opposing argument.",
+            "context": "Apply “rebuttal” to a specific passage or task in Public Speaking, Debate & Civic Discourse, supporting your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-13",
+            "term": "concession",
+            "en": "concession",
+            "definition": "Acknowledgment of a valid point in an opposing position.",
+            "context": "Apply “concession” to a specific passage or task in Public Speaking, Debate & Civic Discourse, supporting your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-14",
+            "term": "credibility",
+            "en": "credibility",
+            "definition": "The degree to which a speaker or source merits trust.",
+            "context": "Apply “credibility” to a specific passage or task in Public Speaking, Debate & Civic Discourse, supporting your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u04-15",
+            "term": "civility",
+            "en": "civility",
+            "definition": "Respectful conduct in discussion, including disagreement.",
+            "context": "Apply “civility” to a specific passage or task in Public Speaking, Debate & Civic Discourse, supporting your explanation with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-05/vocabulary.json",
+      "blobSha": "c58eab4db8cb26aa4d2fa2d0d817dfbe88f477f1",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "05",
+        "title": "Argument, Logic, Media & Information Literacy",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u05-01",
+            "term": "claim",
+            "en": "claim",
+            "definition": "A statement or position that requires support through reasoning or evidence.",
+            "context": "Apply “claim” to a specific passage or task in Argument Architecture: Claims, Evidence & Warrants, supporting your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-02",
+            "term": "warrant",
+            "en": "warrant",
+            "definition": "The reasoning that connects evidence to a claim.",
+            "context": "Apply “warrant” to a specific passage or task in Argument Architecture: Claims, Evidence & Warrants, supporting your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-03",
+            "term": "premise",
+            "en": "premise",
+            "definition": "A statement offered as a basis for an argument's conclusion.",
+            "context": "Apply “premise” to a specific passage or task in Argument Architecture: Claims, Evidence & Warrants, supporting your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-04",
+            "term": "validity",
+            "en": "validity",
+            "definition": "The soundness of a reasoning process or the extent to which a measure assesses what it claims.",
+            "context": "Apply “validity” to a specific passage or task in Argument Architecture: Claims, Evidence & Warrants, supporting your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-05",
+            "term": "sufficiency",
+            "en": "sufficiency",
+            "definition": "The extent to which evidence is enough to support a claim.",
+            "context": "Apply “sufficiency” to a specific passage or task in Argument Architecture: Claims, Evidence & Warrants, supporting your explanation with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-06",
+            "term": "fallacy",
+            "en": "fallacy",
+            "definition": "A flaw in reasoning that weakens an argument.",
+            "context": "Apply “fallacy” to a specific passage or task in Fallacies, Counterargument & Intellectual Fairness, supporting your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-07",
+            "term": "assumption",
+            "en": "assumption",
+            "definition": "An unstated or stated proposition treated as true for an argument.",
+            "context": "Apply “assumption” to a specific passage or task in Fallacies, Counterargument & Intellectual Fairness, supporting your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-08",
+            "term": "steelman",
+            "en": "steelman",
+            "definition": "A fair reconstruction of an opposing position in its strongest defensible form.",
+            "context": "Apply “steelman” to a specific passage or task in Fallacies, Counterargument & Intellectual Fairness, supporting your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-09",
+            "term": "concession",
+            "en": "concession",
+            "definition": "Acknowledgment of a valid point in an opposing position.",
+            "context": "Apply “concession” to a specific passage or task in Fallacies, Counterargument & Intellectual Fairness, supporting your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-10",
+            "term": "rebuttal",
+            "en": "rebuttal",
+            "definition": "A reasoned response challenging an opposing argument.",
+            "context": "Apply “rebuttal” to a specific passage or task in Fallacies, Counterargument & Intellectual Fairness, supporting your explanation with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-11",
+            "term": "provenance",
+            "en": "provenance",
+            "definition": "The origin and history of a document, object, or piece of evidence.",
+            "context": "Apply “provenance” to a specific passage or task in Media Literacy, Misinformation & Quantitative Evidence, supporting your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-12",
+            "term": "corroboration",
+            "en": "corroboration",
+            "definition": "Independent evidence that supports or verifies an account.",
+            "context": "Apply “corroboration” to a specific passage or task in Media Literacy, Misinformation & Quantitative Evidence, supporting your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-13",
+            "term": "misinformation",
+            "en": "misinformation",
+            "definition": "False or misleading information, regardless of whether it was shared intentionally.",
+            "context": "Apply “misinformation” to a specific passage or task in Media Literacy, Misinformation & Quantitative Evidence, supporting your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-14",
+            "term": "visual rhetoric",
+            "en": "visual rhetoric",
+            "definition": "The use of images, arrangement, and design to influence interpretation.",
+            "context": "Apply “visual rhetoric” to a specific passage or task in Media Literacy, Misinformation & Quantitative Evidence, supporting your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u05-15",
+            "term": "quantitative evidence",
+            "en": "quantitative evidence",
+            "definition": "Numerical measurements or data used to examine a claim.",
+            "context": "Apply “quantitative evidence” to a specific passage or task in Media Literacy, Misinformation & Quantitative Evidence, supporting your explanation with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-06/vocabulary.json",
+      "blobSha": "2758a7c0babe3eb8b83d476c4e1a050dafbfd00c",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "06",
+        "title": "Synthesis, Research Design & Midyear Mastery",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u06-01",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "Combining evidence or ideas from multiple sources into a coherent interpretation.",
+            "context": "Apply “synthesis” to a specific passage or task in Source-Based Synthesis & Cross-Text Reasoning, supporting your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-02",
+            "term": "relationship",
+            "en": "relationship",
+            "definition": "A meaningful connection between ideas, people, sources, or conditions.",
+            "context": "Apply “relationship” to a specific passage or task in Source-Based Synthesis & Cross-Text Reasoning, supporting your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-03",
+            "term": "tension",
+            "en": "tension",
+            "definition": "A conflict or unresolved pressure between ideas or elements.",
+            "context": "Apply “tension” to a specific passage or task in Source-Based Synthesis & Cross-Text Reasoning, supporting your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-04",
+            "term": "corroboration",
+            "en": "corroboration",
+            "definition": "Independent evidence that supports or verifies an account.",
+            "context": "Apply “corroboration” to a specific passage or task in Source-Based Synthesis & Cross-Text Reasoning, supporting your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-05",
+            "term": "qualification",
+            "en": "qualification",
+            "definition": "A limitation or condition added to make a claim more accurate.",
+            "context": "Apply “qualification” to a specific passage or task in Source-Based Synthesis & Cross-Text Reasoning, supporting your explanation with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-06",
+            "term": "inquiry",
+            "en": "inquiry",
+            "definition": "A structured process of asking and investigating questions.",
+            "context": "Apply “inquiry” to a specific passage or task in Research Question, Scope & Annotated Bibliography, supporting your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-07",
+            "term": "scope",
+            "en": "scope",
+            "definition": "The defined limits of a research question or investigation.",
+            "context": "Apply “scope” to a specific passage or task in Research Question, Scope & Annotated Bibliography, supporting your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-08",
+            "term": "methodology",
+            "en": "methodology",
+            "definition": "The principles and procedures guiding an investigation.",
+            "context": "Apply “methodology” to a specific passage or task in Research Question, Scope & Annotated Bibliography, supporting your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-09",
+            "term": "authority",
+            "en": "authority",
+            "definition": "Relevant expertise or recognized standing, which still requires critical evaluation.",
+            "context": "Apply “authority” to a specific passage or task in Research Question, Scope & Annotated Bibliography, supporting your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-10",
+            "term": "annotation",
+            "en": "annotation",
+            "definition": "A note or mark added to a text to record observations, questions, or interpretations.",
+            "context": "Apply “annotation” to a specific passage or task in Research Question, Scope & Annotated Bibliography, supporting your explanation with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-11",
+            "term": "cumulative",
+            "en": "cumulative",
+            "definition": "Building upon knowledge or results accumulated over time.",
+            "context": "Apply “cumulative” to a specific passage or task in Midterm Examination & Midyear Conference, supporting your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-12",
+            "term": "transfer",
+            "en": "transfer",
+            "definition": "Applying a learned skill or idea in a new context.",
+            "context": "Apply “transfer” to a specific passage or task in Midterm Examination & Midyear Conference, supporting your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-13",
+            "term": "correction",
+            "en": "correction",
+            "definition": "A change made to remedy an identified error.",
+            "context": "Apply “correction” to a specific passage or task in Midterm Examination & Midyear Conference, supporting your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-14",
+            "term": "mastery",
+            "en": "mastery",
+            "definition": "A demonstrated level of command of defined learning objectives.",
+            "context": "Apply “mastery” to a specific passage or task in Midterm Examination & Midyear Conference, supporting your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u06-15",
+            "term": "reflection",
+            "en": "reflection",
+            "definition": "Thoughtful examination of one's choices, learning, and next steps.",
+            "context": "Apply “reflection” to a specific passage or task in Midterm Examination & Midyear Conference, supporting your explanation with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-07/vocabulary.json",
+      "blobSha": "9c78ddfb855bfd713bcece5361892baa2c597dc6",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "07",
+        "title": "Modern & Contemporary World Literature",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u07-01",
+            "term": "modernism",
+            "en": "modernism",
+            "definition": "Literary movements experimenting with form and questioning inherited conventions.",
+            "context": "Apply “modernism” to a specific passage or task in Modern World Short Fiction & Perspective, supporting your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-02",
+            "term": "fragmentation",
+            "en": "fragmentation",
+            "definition": "An intentionally discontinuous arrangement of narrative, time, or perspective.",
+            "context": "Apply “fragmentation” to a specific passage or task in Modern World Short Fiction & Perspective, supporting your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-03",
+            "term": "focalization",
+            "en": "focalization",
+            "definition": "The viewpoint through which events and information are perceived in a narrative.",
+            "context": "Apply “focalization” to a specific passage or task in Modern World Short Fiction & Perspective, supporting your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-04",
+            "term": "memory",
+            "en": "memory",
+            "definition": "Recollection of the past, potentially shaped by perspective and later experience.",
+            "context": "Apply “memory” to a specific passage or task in Modern World Short Fiction & Perspective, supporting your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-05",
+            "term": "uncertainty",
+            "en": "uncertainty",
+            "definition": "A condition in which available evidence leaves more than one possible conclusion.",
+            "context": "Apply “uncertainty” to a specific passage or task in Modern World Short Fiction & Perspective, supporting your explanation with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-06",
+            "term": "diaspora",
+            "en": "diaspora",
+            "definition": "The dispersal of people from a homeland and the identities and communities formed across places.",
+            "context": "Apply “diaspora” to a specific passage or task in Postcolonial, Diasporic & Displacement Narratives, supporting your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-07",
+            "term": "postcolonial",
+            "en": "postcolonial",
+            "definition": "Examining the historical and continuing cultural, social, and political effects of colonial power.",
+            "context": "Apply “postcolonial” to a specific passage or task in Postcolonial, Diasporic & Displacement Narratives, supporting your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-08",
+            "term": "displacement",
+            "en": "displacement",
+            "definition": "Movement or removal that separates people from familiar places or communities.",
+            "context": "Apply “displacement” to a specific passage or task in Postcolonial, Diasporic & Displacement Narratives, supporting your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-09",
+            "term": "hybridity",
+            "en": "hybridity",
+            "definition": "The interaction and mixing of cultural forms, practices, or identities.",
+            "context": "Apply “hybridity” to a specific passage or task in Postcolonial, Diasporic & Displacement Narratives, supporting your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-10",
+            "term": "belonging",
+            "en": "belonging",
+            "definition": "A sense of connection and acceptance within a place or community.",
+            "context": "Apply “belonging” to a specific passage or task in Postcolonial, Diasporic & Displacement Narratives, supporting your explanation with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-11",
+            "term": "translation",
+            "en": "translation",
+            "definition": "Rendering the meaning of a text from one language into another.",
+            "context": "Apply “translation” to a specific passage or task in Translation, Adaptation & Intertextuality, supporting your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-12",
+            "term": "equivalence",
+            "en": "equivalence",
+            "definition": "Correspondence between meanings, expressions, or effects across texts.",
+            "context": "Apply “equivalence” to a specific passage or task in Translation, Adaptation & Intertextuality, supporting your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-13",
+            "term": "adaptation",
+            "en": "adaptation",
+            "definition": "Creative reworking of an existing work in a different setting or form.",
+            "context": "Apply “adaptation” to a specific passage or task in Translation, Adaptation & Intertextuality, supporting your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-14",
+            "term": "register",
+            "en": "register",
+            "definition": "Language choices appropriate to a particular audience, context, or purpose.",
+            "context": "Apply “register” to a specific passage or task in Translation, Adaptation & Intertextuality, supporting your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u07-15",
+            "term": "intertextuality",
+            "en": "intertextuality",
+            "definition": "The relationships through which texts echo, adapt, or respond to other texts.",
+            "context": "Apply “intertextuality” to a specific passage or task in Translation, Adaptation & Intertextuality, supporting your explanation with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-08/vocabulary.json",
+      "blobSha": "064bea6d6b85125a795df69228de97b00973474a",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "08",
+        "title": "Language, Power, Culture & Global Issues",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u08-01",
+            "term": "dialect",
+            "en": "dialect",
+            "definition": "A language variety distinguished by patterns of pronunciation, vocabulary, or grammar.",
+            "context": "Apply “dialect” to a specific passage or task in Language, Identity, Dialect & Code-Switching, supporting your explanation with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-02",
+            "term": "register",
+            "en": "register",
+            "definition": "Language choices appropriate to a particular audience, context, or purpose.",
+            "context": "Apply “register” to a specific passage or task in Language, Identity, Dialect & Code-Switching, supporting your explanation with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-03",
+            "term": "code-switching",
+            "en": "code-switching",
+            "definition": "Alternation between languages or varieties according to social or communicative context.",
+            "context": "Apply “code-switching” to a specific passage or task in Language, Identity, Dialect & Code-Switching, supporting your explanation with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-04",
+            "term": "discourse community",
+            "en": "discourse community",
+            "definition": "A group whose members share characteristic purposes and ways of communicating.",
+            "context": "Apply “discourse community” to a specific passage or task in Language, Identity, Dialect & Code-Switching, supporting your explanation with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-05",
+            "term": "linguistic identity",
+            "en": "linguistic identity",
+            "definition": "How language practices contribute to a person's sense of self and belonging.",
+            "context": "Apply “linguistic identity” to a specific passage or task in Language, Identity, Dialect & Code-Switching, supporting your explanation with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-06",
+            "term": "mise-en-scène",
+            "en": "mise-en-scène",
+            "definition": "The arrangement of performers, setting, lighting, and objects within a dramatic or filmed scene.",
+            "context": "Apply “mise-en-scène” to a specific passage or task in Visual Rhetoric, Film & Digital Texts, supporting your explanation with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-07",
+            "term": "montage",
+            "en": "montage",
+            "definition": "Editing or arranging shots and images in sequence to generate meaning.",
+            "context": "Apply “montage” to a specific passage or task in Visual Rhetoric, Film & Digital Texts, supporting your explanation with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-08",
+            "term": "framing",
+            "en": "framing",
+            "definition": "The deliberate selection and presentation of visual or verbal information.",
+            "context": "Apply “framing” to a specific passage or task in Visual Rhetoric, Film & Digital Texts, supporting your explanation with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-09",
+            "term": "modality",
+            "en": "modality",
+            "definition": "A mode of communication, such as text, speech, image, or sound.",
+            "context": "Apply “modality” to a specific passage or task in Visual Rhetoric, Film & Digital Texts, supporting your explanation with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-10",
+            "term": "accessibility",
+            "en": "accessibility",
+            "definition": "Design that enables people with diverse abilities to perceive and use content.",
+            "context": "Apply “accessibility” to a specific passage or task in Visual Rhetoric, Film & Digital Texts, supporting your explanation with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-11",
+            "term": "global issue",
+            "en": "global issue",
+            "definition": "A consequential concern affecting people across communities or national boundaries.",
+            "context": "Apply “global issue” to a specific passage or task in Global Issue Comparative Oral, supporting your explanation with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-12",
+            "term": "line of inquiry",
+            "en": "line of inquiry",
+            "definition": "A focused set of questions guiding sustained investigation.",
+            "context": "Apply “line of inquiry” to a specific passage or task in Global Issue Comparative Oral, supporting your explanation with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-13",
+            "term": "authorial choice",
+            "en": "authorial choice",
+            "definition": "A deliberate decision about expression, structure, form, or perspective.",
+            "context": "Apply “authorial choice” to a specific passage or task in Global Issue Comparative Oral, supporting your explanation with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-14",
+            "term": "oral commentary",
+            "en": "oral commentary",
+            "definition": "A structured spoken interpretation supported by textual evidence.",
+            "context": "Apply “oral commentary” to a specific passage or task in Global Issue Comparative Oral, supporting your explanation with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u08-15",
+            "term": "scope",
+            "en": "scope",
+            "definition": "The defined limits of a research question or investigation.",
+            "context": "Apply “scope” to a specific passage or task in Global Issue Comparative Oral, supporting your explanation with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-09/vocabulary.json",
+      "blobSha": "1e858160a78471d5df7a1ee0fb35b90fe640a097",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "09",
+        "title": "Advanced Research & Academic Writing",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u09-01",
+            "term": "database",
+            "en": "database",
+            "definition": "An organized, searchable collection of information.",
+            "context": "Apply “database” to a specific passage or task in Advanced Search, Databases & Research Methods, supporting your explanation with evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-02",
+            "term": "method",
+            "en": "method",
+            "definition": "A systematic procedure for gathering or analyzing evidence.",
+            "context": "Apply “method” to a specific passage or task in Advanced Search, Databases & Research Methods, supporting your explanation with evidence.",
+            "weeks": [
+              25,
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-03",
+            "term": "primary source",
+            "en": "primary source",
+            "definition": "Original evidence directly connected to the work, period, or question studied.",
+            "context": "Apply “primary source” to a specific passage or task in Advanced Search, Databases & Research Methods, supporting your explanation with evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-04",
+            "term": "secondary source",
+            "en": "secondary source",
+            "definition": "An interpretation or analysis of original evidence or scholarship.",
+            "context": "Apply “secondary source” to a specific passage or task in Advanced Search, Databases & Research Methods, supporting your explanation with evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-05",
+            "term": "limitations",
+            "en": "limitations",
+            "definition": "Constraints affecting the scope, reliability, or interpretation of findings.",
+            "context": "Apply “limitations” to a specific passage or task in Advanced Search, Databases & Research Methods, supporting your explanation with evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-06",
+            "term": "literature review",
+            "en": "literature review",
+            "definition": "A critical overview of existing scholarship on a research question.",
+            "context": "Apply “literature review” to a specific passage or task in Literature Review & Synthesis of Scholarship, supporting your explanation with evidence.",
+            "weeks": [
+              26,
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-07",
+            "term": "consensus",
+            "en": "consensus",
+            "definition": "Substantial agreement among relevant participants or researchers.",
+            "context": "Apply “consensus” to a specific passage or task in Literature Review & Synthesis of Scholarship, supporting your explanation with evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-08",
+            "term": "disagreement",
+            "en": "disagreement",
+            "definition": "A difference in evidence, interpretation, or position.",
+            "context": "Apply “disagreement” to a specific passage or task in Literature Review & Synthesis of Scholarship, supporting your explanation with evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-09",
+            "term": "gap",
+            "en": "gap",
+            "definition": "An underexplored question or limitation in existing research.",
+            "context": "Apply “gap” to a specific passage or task in Literature Review & Synthesis of Scholarship, supporting your explanation with evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-10",
+            "term": "significance",
+            "en": "significance",
+            "definition": "The importance of a detail, event, or idea to an interpretation.",
+            "context": "Apply “significance” to a specific passage or task in Literature Review & Synthesis of Scholarship, supporting your explanation with evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-11",
+            "term": "thesis",
+            "en": "thesis",
+            "definition": "The central interpretive claim that an essay develops and supports.",
+            "context": "Apply “thesis” to a specific passage or task in Academic Argument Draft, Citation & Peer Review, supporting your explanation with evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-12",
+            "term": "citation",
+            "en": "citation",
+            "definition": "A reference identifying the source of an idea, statement, or evidence.",
+            "context": "Apply “citation” to a specific passage or task in Academic Argument Draft, Citation & Peer Review, supporting your explanation with evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u09-13",
+            "term": "original contribution",
+            "en": "original contribution",
+            "definition": "A new interpretation, finding, synthesis, or useful outcome resulting from one's work.",
+            "context": "Apply “original contribution” to a specific passage or task in Academic Argument Draft, Citation & Peer Review, supporting your explanation with evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-10/vocabulary.json",
+      "blobSha": "0f8e8a64f0b73a56667ed9a9e6ef7b2ff5fbd91b",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "10",
+        "title": "College, Career, Civic & Digital Communication",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u10-01",
+            "term": "reflection",
+            "en": "reflection",
+            "definition": "Thoughtful examination of one's choices, learning, and next steps.",
+            "context": "Apply “reflection” to a specific passage or task in College, Scholarship & Reflective Narrative, supporting your explanation with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-02",
+            "term": "specificity",
+            "en": "specificity",
+            "definition": "Precision achieved through concrete, relevant details.",
+            "context": "Apply “specificity” to a specific passage or task in College, Scholarship & Reflective Narrative, supporting your explanation with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-03",
+            "term": "voice",
+            "en": "voice",
+            "definition": "The distinctive personality or quality conveyed by a speaker or writer.",
+            "context": "Apply “voice” to a specific passage or task in College, Scholarship & Reflective Narrative, supporting your explanation with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-04",
+            "term": "trajectory",
+            "en": "trajectory",
+            "definition": "A course or pattern of change over time.",
+            "context": "Apply “trajectory” to a specific passage or task in College, Scholarship & Reflective Narrative, supporting your explanation with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-05",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The people a message is intended to reach or influence.",
+            "context": "Apply “audience” to a specific passage or task in College, Scholarship & Reflective Narrative, supporting your explanation with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-06",
+            "term": "résumé",
+            "en": "résumé",
+            "definition": "A concise summary of qualifications, skills, and experience.",
+            "context": "Apply “résumé” to a specific passage or task in Workplace, Civic & Professional Communication, supporting your explanation with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-07",
+            "term": "proposal",
+            "en": "proposal",
+            "definition": "A planned course of action presented for consideration.",
+            "context": "Apply “proposal” to a specific passage or task in Workplace, Civic & Professional Communication, supporting your explanation with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-08",
+            "term": "memo",
+            "en": "memo",
+            "definition": "A brief written communication of information or recommendations.",
+            "context": "Apply “memo” to a specific passage or task in Workplace, Civic & Professional Communication, supporting your explanation with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-09",
+            "term": "executive summary",
+            "en": "executive summary",
+            "definition": "A concise overview of a longer report's purpose, findings, and recommendations.",
+            "context": "Apply “executive summary” to a specific passage or task in Workplace, Civic & Professional Communication, supporting your explanation with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-10",
+            "term": "call to action",
+            "en": "call to action",
+            "definition": "A direct invitation or instruction urging a particular audience response.",
+            "context": "Apply “call to action” to a specific passage or task in Workplace, Civic & Professional Communication, supporting your explanation with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-11",
+            "term": "accessibility",
+            "en": "accessibility",
+            "definition": "Design that enables people with diverse abilities to perceive and use content.",
+            "context": "Apply “accessibility” to a specific passage or task in Accessible Multimedia Publication & Digital Citizenship, supporting your explanation with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-12",
+            "term": "alt text",
+            "en": "alt text",
+            "definition": "Text conveying an image's informational purpose for people who cannot see it.",
+            "context": "Apply “alt text” to a specific passage or task in Accessible Multimedia Publication & Digital Citizenship, supporting your explanation with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-13",
+            "term": "captioning",
+            "en": "captioning",
+            "definition": "Displayed text communicating speech and meaningful audio in a recording.",
+            "context": "Apply “captioning” to a specific passage or task in Accessible Multimedia Publication & Digital Citizenship, supporting your explanation with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-14",
+            "term": "license",
+            "en": "license",
+            "definition": "Permission to use protected material under specified conditions.",
+            "context": "Apply “license” to a specific passage or task in Accessible Multimedia Publication & Digital Citizenship, supporting your explanation with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u10-15",
+            "term": "digital citizenship",
+            "en": "digital citizenship",
+            "definition": "Responsible and ethical participation in online environments.",
+            "context": "Apply “digital citizenship” to a specific passage or task in Accessible Multimedia Publication & Digital Citizenship, supporting your explanation with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-11/vocabulary.json",
+      "blobSha": "60401653dce62509ca3266bd6484b92a8a2cc0e4",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "11",
+        "title": "Long-Form Literature, Theory & Independent Seminar",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u11-01",
+            "term": "motif",
+            "en": "motif",
+            "definition": "A recurring element that helps develop a work's ideas or effects.",
+            "context": "Apply “motif” to a specific passage or task in Long-Form Novel or Drama: Independent Reading, supporting your explanation with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-02",
+            "term": "arc",
+            "en": "arc",
+            "definition": "A pattern of development across a narrative or a character's experiences.",
+            "context": "Apply “arc” to a specific passage or task in Long-Form Novel or Drama: Independent Reading, supporting your explanation with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-03",
+            "term": "structure",
+            "en": "structure",
+            "definition": "The arrangement and relationships of a text's parts.",
+            "context": "Apply “structure” to a specific passage or task in Long-Form Novel or Drama: Independent Reading, supporting your explanation with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-04",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Apply “context” to a specific passage or task in Long-Form Novel or Drama: Independent Reading, supporting your explanation with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-05",
+            "term": "sustained reading",
+            "en": "sustained reading",
+            "definition": "Focused engagement with an extended work over time.",
+            "context": "Apply “sustained reading” to a specific passage or task in Long-Form Novel or Drama: Independent Reading, supporting your explanation with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-06",
+            "term": "critical lens",
+            "en": "critical lens",
+            "definition": "A perspective or theoretical approach used to analyze a work.",
+            "context": "Apply “critical lens” to a specific passage or task in Critical Lenses & Competing Interpretations, supporting your explanation with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-07",
+            "term": "formalist",
+            "en": "formalist",
+            "definition": "Concerned primarily with a text's language, patterns, and structure.",
+            "context": "Apply “formalist” to a specific passage or task in Critical Lenses & Competing Interpretations, supporting your explanation with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-08",
+            "term": "historical",
+            "en": "historical",
+            "definition": "Considering the conditions of a particular past period.",
+            "context": "Apply “historical” to a specific passage or task in Critical Lenses & Competing Interpretations, supporting your explanation with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-09",
+            "term": "cultural",
+            "en": "cultural",
+            "definition": "Concerned with shared practices, beliefs, and artistic expression.",
+            "context": "Apply “cultural” to a specific passage or task in Critical Lenses & Competing Interpretations, supporting your explanation with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-10",
+            "term": "counterreading",
+            "en": "counterreading",
+            "definition": "An interpretation that offers a defensible alternative to a prevailing interpretation.",
+            "context": "Apply “counterreading” to a specific passage or task in Critical Lenses & Competing Interpretations, supporting your explanation with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-11",
+            "term": "seminar",
+            "en": "seminar",
+            "definition": "A structured, evidence-based discussion guided by inquiry.",
+            "context": "Apply “seminar” to a specific passage or task in Independent Seminar & Literary Argument, supporting your explanation with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-12",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "An explanation of meaning supported by attention to evidence and context.",
+            "context": "Apply “interpretation” to a specific passage or task in Independent Seminar & Literary Argument, supporting your explanation with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-13",
+            "term": "defense",
+            "en": "defense",
+            "definition": "A reasoned justification of a claim using relevant evidence.",
+            "context": "Apply “defense” to a specific passage or task in Independent Seminar & Literary Argument, supporting your explanation with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-14",
+            "term": "counterargument",
+            "en": "counterargument",
+            "definition": "A substantive objection to an argument.",
+            "context": "Apply “counterargument” to a specific passage or task in Independent Seminar & Literary Argument, supporting your explanation with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u11-15",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "Combining evidence or ideas from multiple sources into a coherent interpretation.",
+            "context": "Apply “synthesis” to a specific passage or task in Independent Seminar & Literary Argument, supporting your explanation with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-12/units/unit-12/vocabulary.json",
+      "blobSha": "774dc0535c2905476bf33b31192ffab28d169de7",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-12",
+        "unit": "12",
+        "title": "Capstone Inquiry, Graduation Portfolio & Final",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e12-u12-01",
+            "term": "capstone",
+            "en": "capstone",
+            "definition": "A culminating project synthesizing knowledge and skills.",
+            "context": "Apply “capstone” to a specific passage or task in Senior Capstone: Inquiry, Creation & Contribution, supporting your explanation with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-02",
+            "term": "contribution",
+            "en": "contribution",
+            "definition": "A distinct addition to knowledge, discussion, or practice.",
+            "context": "Apply “contribution” to a specific passage or task in Senior Capstone: Inquiry, Creation & Contribution, supporting your explanation with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-03",
+            "term": "method",
+            "en": "method",
+            "definition": "A systematic procedure for gathering or analyzing evidence.",
+            "context": "Apply “method” to a specific passage or task in Senior Capstone: Inquiry, Creation & Contribution, supporting your explanation with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-04",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The people a message is intended to reach or influence.",
+            "context": "Apply “audience” to a specific passage or task in Senior Capstone: Inquiry, Creation & Contribution, supporting your explanation with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-05",
+            "term": "impact",
+            "en": "impact",
+            "definition": "The consequences or effects of an action or work.",
+            "context": "Apply “impact” to a specific passage or task in Senior Capstone: Inquiry, Creation & Contribution, supporting your explanation with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-06",
+            "term": "portfolio",
+            "en": "portfolio",
+            "definition": "A purposeful collection of work demonstrating learning and development.",
+            "context": "Apply “portfolio” to a specific passage or task in Graduation Portfolio & Oral Defense, supporting your explanation with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-07",
+            "term": "curation",
+            "en": "curation",
+            "definition": "The purposeful selection, organization, and presentation of materials.",
+            "context": "Apply “curation” to a specific passage or task in Graduation Portfolio & Oral Defense, supporting your explanation with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-08",
+            "term": "mastery",
+            "en": "mastery",
+            "definition": "A demonstrated level of command of defined learning objectives.",
+            "context": "Apply “mastery” to a specific passage or task in Graduation Portfolio & Oral Defense, supporting your explanation with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-09",
+            "term": "defense",
+            "en": "defense",
+            "definition": "A reasoned justification of a claim using relevant evidence.",
+            "context": "Apply “defense” to a specific passage or task in Graduation Portfolio & Oral Defense, supporting your explanation with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-10",
+            "term": "readiness",
+            "en": "readiness",
+            "definition": "The degree of preparation for a task or next level.",
+            "context": "Apply “readiness” to a specific passage or task in Graduation Portfolio & Oral Defense, supporting your explanation with evidence.",
+            "weeks": [
+              35,
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-11",
+            "term": "transfer",
+            "en": "transfer",
+            "definition": "Application of knowledge or skills in a different context.",
+            "context": "Apply “transfer” to a specific passage or task in Cumulative Final & Postsecondary Literacy Plan, supporting your explanation with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-12",
+            "term": "independence",
+            "en": "independence",
+            "definition": "Capacity to direct one's work and make judgments responsibly.",
+            "context": "Apply “independence” to a specific passage or task in Cumulative Final & Postsecondary Literacy Plan, supporting your explanation with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-13",
+            "term": "reflection",
+            "en": "reflection",
+            "definition": "Thoughtful examination of one's choices, learning, and next steps.",
+            "context": "Apply “reflection” to a specific passage or task in Cumulative Final & Postsecondary Literacy Plan, supporting your explanation with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e12-u12-14",
+            "term": "lifelong learning",
+            "en": "lifelong learning",
+            "definition": "Continuing to develop knowledge and abilities throughout life.",
+            "context": "Apply “lifelong learning” to a specific passage or task in Cumulative Final & Postsecondary Literacy Plan, supporting your explanation with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    }
+  ]
+}

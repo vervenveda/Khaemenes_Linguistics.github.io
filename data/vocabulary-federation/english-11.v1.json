@@ -1,0 +1,2198 @@
+{
+  "schema": "khaemenes-curriculum-source-conservation-v1",
+  "repository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "38e906a3880f886f4820b65c5d085af58e24f62b",
+  "subject": "language-arts",
+  "course": "english-11",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "status": "source-attributed-unreviewed",
+  "files": [
+    {
+      "path": "courses/language-arts/english-11/units/unit-01/vocabulary.json",
+      "blobSha": "cefe6d3b4cdabad621fb221adc015f7d41b7e220",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "01",
+        "title": "Advanced Foundations of Reading, Writing & Language",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u01-01",
+            "term": "evaluation",
+            "en": "evaluation",
+            "definition": "Judging a text, claim, or performance using explicit and relevant criteria.",
+            "context": "Apply “evaluation” to a specific example from Course Launch: English III Scholar Habits, explaining its relevance with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-02",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "An explanation of meaning supported by attention to evidence and context.",
+            "context": "Apply “interpretation” to a specific example from Course Launch: English III Scholar Habits, explaining its relevance with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-03",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information, details, or examples used to support a claim.",
+            "context": "Apply “evidence” to a specific example from Course Launch: English III Scholar Habits, explaining its relevance with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-04",
+            "term": "portfolio",
+            "en": "portfolio",
+            "definition": "A purposeful collection of work demonstrating learning and development.",
+            "context": "Apply “portfolio” to a specific example from Course Launch: English III Scholar Habits, explaining its relevance with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-05",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, organization, and expression.",
+            "context": "Apply “revision” to a specific example from Course Launch: English III Scholar Habits, explaining its relevance with evidence.",
+            "weeks": [
+              1
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-06",
+            "term": "paraphrase",
+            "en": "paraphrase",
+            "definition": "Restating a specific idea from a source in your own words while preserving its meaning.",
+            "context": "Apply “paraphrase” to a specific example from Close Reading, Inference, and Paraphrase, explaining its relevance with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-07",
+            "term": "inference",
+            "en": "inference",
+            "definition": "A conclusion reached by reasoning from evidence and what is already known.",
+            "context": "Apply “inference” to a specific example from Close Reading, Inference, and Paraphrase, explaining its relevance with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-08",
+            "term": "annotation",
+            "en": "annotation",
+            "definition": "A note or mark added to a text to record observations, questions, or interpretations.",
+            "context": "Apply “annotation” to a specific example from Close Reading, Inference, and Paraphrase, explaining its relevance with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-09",
+            "term": "significance",
+            "en": "significance",
+            "definition": "The importance of a detail, event, or idea to an interpretation.",
+            "context": "Apply “significance” to a specific example from Close Reading, Inference, and Paraphrase, explaining its relevance with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-10",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Apply “context” to a specific example from Close Reading, Inference, and Paraphrase, explaining its relevance with evidence.",
+            "weeks": [
+              2
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-11",
+            "term": "etymology",
+            "en": "etymology",
+            "definition": "The study of a word's origins and historical development.",
+            "context": "Apply “etymology” to a specific example from Academic Vocabulary, Syntax & Revision, explaining its relevance with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-12",
+            "term": "derivation",
+            "en": "derivation",
+            "definition": "The formation of a word from another form or root.",
+            "context": "Apply “derivation” to a specific example from Academic Vocabulary, Syntax & Revision, explaining its relevance with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-13",
+            "term": "denotation",
+            "en": "denotation",
+            "definition": "The direct or conventional meaning of a word, apart from its associations.",
+            "context": "Apply “denotation” to a specific example from Academic Vocabulary, Syntax & Revision, explaining its relevance with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-14",
+            "term": "connotation",
+            "en": "connotation",
+            "definition": "An association or feeling suggested by a word beyond its literal definition.",
+            "context": "Apply “connotation” to a specific example from Academic Vocabulary, Syntax & Revision, explaining its relevance with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-15",
+            "term": "usage",
+            "en": "usage",
+            "definition": "The ways a word or expression is actually used in particular contexts.",
+            "context": "Apply “usage” to a specific example from Academic Vocabulary, Syntax & Revision, explaining its relevance with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-16",
+            "term": "flow",
+            "en": "flow",
+            "definition": "The smooth progression of ideas through clear connections and sentence rhythms.",
+            "context": "Apply “flow” to a specific example from Academic Vocabulary, Syntax & Revision, explaining its relevance with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u01-17",
+            "term": "syntax",
+            "en": "syntax",
+            "definition": "The arrangement of words and phrases to form meaningful sentences.",
+            "context": "Apply “syntax” to a specific example from Academic Vocabulary, Syntax & Revision, explaining its relevance with evidence.",
+            "weeks": [
+              3
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-02/vocabulary.json",
+      "blobSha": "ae4396f1cc68bf974ee7fe114febb5b4d39bc227",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "02",
+        "title": "Literary Layers, Style & Universal Themes",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u02-01",
+            "term": "layer",
+            "en": "layer",
+            "definition": "An additional level of meaning or complexity.",
+            "context": "Apply “layer” to a specific example from Literary Elements: Evaluating Layers of Meaning, explaining its relevance with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-02",
+            "term": "literal",
+            "en": "literal",
+            "definition": "Expressing the direct meaning of words rather than a figurative one.",
+            "context": "Apply “literal” to a specific example from Literary Elements: Evaluating Layers of Meaning, explaining its relevance with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-03",
+            "term": "mood",
+            "en": "mood",
+            "definition": "The emotional atmosphere evoked by a text.",
+            "context": "Apply “mood” to a specific example from Literary Elements: Evaluating Layers of Meaning, explaining its relevance with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-04",
+            "term": "tone",
+            "en": "tone",
+            "definition": "The attitude toward a subject or audience conveyed by a work's language.",
+            "context": "Apply “tone” to a specific example from Literary Elements: Evaluating Layers of Meaning, explaining its relevance with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-05",
+            "term": "purpose",
+            "en": "purpose",
+            "definition": "The aim a writer or speaker hopes to accomplish.",
+            "context": "Apply “purpose” to a specific example from Literary Elements: Evaluating Layers of Meaning, explaining its relevance with evidence.",
+            "weeks": [
+              4
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-06",
+            "term": "diction",
+            "en": "diction",
+            "definition": "A writer's choice of words and the effects of those choices.",
+            "context": "Apply “diction” to a specific example from Style, Diction, Syntax, and Author Voice, explaining its relevance with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-07",
+            "term": "syntax",
+            "en": "syntax",
+            "definition": "The arrangement of words and phrases to form meaningful sentences.",
+            "context": "Apply “syntax” to a specific example from Style, Diction, Syntax, and Author Voice, explaining its relevance with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-08",
+            "term": "voice",
+            "en": "voice",
+            "definition": "The distinctive personality or quality conveyed by a speaker or writer.",
+            "context": "Apply “voice” to a specific example from Style, Diction, Syntax, and Author Voice, explaining its relevance with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-09",
+            "term": "figurative language",
+            "en": "figurative language",
+            "definition": "Language that conveys meaning through comparison, imagery, or nonliteral expression.",
+            "context": "Apply “figurative language” to a specific example from Style, Diction, Syntax, and Author Voice, explaining its relevance with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-10",
+            "term": "effect",
+            "en": "effect",
+            "definition": "A result produced by a choice, event, or rhetorical technique.",
+            "context": "Apply “effect” to a specific example from Style, Diction, Syntax, and Author Voice, explaining its relevance with evidence.",
+            "weeks": [
+              5
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-11",
+            "term": "universal theme",
+            "en": "universal theme",
+            "definition": "A broad human concern explored across works and cultures, without assuming all experiences are identical.",
+            "context": "Apply “universal theme” to a specific example from Universal Themes from Different Times and Places, explaining its relevance with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-12",
+            "term": "time period",
+            "en": "time period",
+            "definition": "A defined span of history relevant to interpreting a text.",
+            "context": "Apply “time period” to a specific example from Universal Themes from Different Times and Places, explaining its relevance with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-13",
+            "term": "place",
+            "en": "place",
+            "definition": "A geographic or social setting that shapes a text's circumstances.",
+            "context": "Apply “place” to a specific example from Universal Themes from Different Times and Places, explaining its relevance with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-14",
+            "term": "pattern",
+            "en": "pattern",
+            "definition": "A repeated or recognizable arrangement of details or events.",
+            "context": "Apply “pattern” to a specific example from Universal Themes from Different Times and Places, explaining its relevance with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u02-15",
+            "term": "insight",
+            "en": "insight",
+            "definition": "A meaningful understanding supported by close attention to evidence.",
+            "context": "Apply “insight” to a specific example from Universal Themes from Different Times and Places, explaining its relevance with evidence.",
+            "weeks": [
+              6
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-03/vocabulary.json",
+      "blobSha": "e19ab105441dac3bd2cc4c4797be51f7dd82efcc",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "03",
+        "title": "Perspective, Juxtaposition & Literary Argument",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u03-01",
+            "term": "juxtaposition",
+            "en": "juxtaposition",
+            "definition": "Placing elements near each other to emphasize their differences or relationships.",
+            "context": "Apply “juxtaposition” to a specific example from Juxtaposition and Character Perspective, explaining its relevance with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-02",
+            "term": "perspective",
+            "en": "perspective",
+            "definition": "A particular standpoint through which events or ideas are understood.",
+            "context": "Apply “perspective” to a specific example from Juxtaposition and Character Perspective, explaining its relevance with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-03",
+            "term": "contrast",
+            "en": "contrast",
+            "definition": "A difference between elements that helps explain meaning or effect.",
+            "context": "Apply “contrast” to a specific example from Juxtaposition and Character Perspective, explaining its relevance with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-04",
+            "term": "character",
+            "en": "character",
+            "definition": "A person or figure represented in a literary work.",
+            "context": "Apply “character” to a specific example from Juxtaposition and Character Perspective, explaining its relevance with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-05",
+            "term": "motive",
+            "en": "motive",
+            "definition": "A reason underlying a character's choice or action.",
+            "context": "Apply “motive” to a specific example from Juxtaposition and Character Perspective, explaining its relevance with evidence.",
+            "weeks": [
+              7
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-06",
+            "term": "metaphor",
+            "en": "metaphor",
+            "definition": "A comparison that presents one thing as another without using 'like' or 'as'.",
+            "context": "Apply “metaphor” to a specific example from Mood Through Figurative Language, explaining its relevance with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-07",
+            "term": "allusion",
+            "en": "allusion",
+            "definition": "An indirect reference to a person, event, text, or cultural idea.",
+            "context": "Apply “allusion” to a specific example from Mood Through Figurative Language, explaining its relevance with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-08",
+            "term": "hyperbole",
+            "en": "hyperbole",
+            "definition": "Deliberate exaggeration used for rhetorical or literary effect.",
+            "context": "Apply “hyperbole” to a specific example from Mood Through Figurative Language, explaining its relevance with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-09",
+            "term": "understatement",
+            "en": "understatement",
+            "definition": "Deliberately presenting something as less significant than it is.",
+            "context": "Apply “understatement” to a specific example from Mood Through Figurative Language, explaining its relevance with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-10",
+            "term": "idiom",
+            "en": "idiom",
+            "definition": "An established expression whose meaning cannot be inferred solely from its individual words.",
+            "context": "Apply “idiom” to a specific example from Mood Through Figurative Language, explaining its relevance with evidence.",
+            "weeks": [
+              8
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-11",
+            "term": "thesis",
+            "en": "thesis",
+            "definition": "The central interpretive claim that an essay develops and supports.",
+            "context": "Apply “thesis” to a specific example from Literary Analysis, Revision & Portfolio, explaining its relevance with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-12",
+            "term": "claim",
+            "en": "claim",
+            "definition": "A statement or position that requires support through reasoning or evidence.",
+            "context": "Apply “claim” to a specific example from Literary Analysis, Revision & Portfolio, explaining its relevance with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-13",
+            "term": "elaboration",
+            "en": "elaboration",
+            "definition": "Adding meaningful detail, examples, or reasoning to develop a point.",
+            "context": "Apply “elaboration” to a specific example from Literary Analysis, Revision & Portfolio, explaining its relevance with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-14",
+            "term": "logical reasoning",
+            "en": "logical reasoning",
+            "definition": "Drawing conclusions through coherent connections among claims, assumptions, and evidence.",
+            "context": "Apply “logical reasoning” to a specific example from Literary Analysis, Revision & Portfolio, explaining its relevance with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-15",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, organization, and expression.",
+            "context": "Apply “revision” to a specific example from Literary Analysis, Revision & Portfolio, explaining its relevance with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-16",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The people a message is intended to reach or influence.",
+            "context": "Apply “audience” to a specific example from Literary Analysis, Revision & Portfolio, explaining its relevance with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u03-17",
+            "term": "clarity",
+            "en": "clarity",
+            "definition": "The quality of being understandable and precisely expressed.",
+            "context": "Apply “clarity” to a specific example from Literary Analysis, Revision & Portfolio, explaining its relevance with evidence.",
+            "weeks": [
+              9
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-04/vocabulary.json",
+      "blobSha": "87d692d6b6f589ff83f7038ea4d1fb0fc817d91d",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "04",
+        "title": "Classical Rhetoric, Structure & Persuasion",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u04-01",
+            "term": "Classical Period",
+            "en": "Classical Period",
+            "definition": "An era associated here with ancient Greek and Roman literary and rhetorical traditions.",
+            "context": "Apply “Classical Period” to a specific example from Classical Period Speeches and Essays: Context, explaining its relevance with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-02",
+            "term": "central idea",
+            "en": "central idea",
+            "definition": "The main point developed throughout an informational text.",
+            "context": "Apply “central idea” to a specific example from Classical Period Speeches and Essays: Context, explaining its relevance with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-03",
+            "term": "purpose",
+            "en": "purpose",
+            "definition": "The aim a writer or speaker hopes to accomplish.",
+            "context": "Apply “purpose” to a specific example from Classical Period Speeches and Essays: Context, explaining its relevance with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-04",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Apply “context” to a specific example from Classical Period Speeches and Essays: Context, explaining its relevance with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-05",
+            "term": "occasion",
+            "en": "occasion",
+            "definition": "The event or circumstance that prompts a particular message.",
+            "context": "Apply “occasion” to a specific example from Classical Period Speeches and Essays: Context, explaining its relevance with evidence.",
+            "weeks": [
+              10
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-06",
+            "term": "structure",
+            "en": "structure",
+            "definition": "The arrangement and relationships of a text's parts.",
+            "context": "Apply “structure” to a specific example from Evaluating Text Structures and Features, explaining its relevance with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-07",
+            "term": "feature",
+            "en": "feature",
+            "definition": "A distinguishable element or characteristic of a work.",
+            "context": "Apply “feature” to a specific example from Evaluating Text Structures and Features, explaining its relevance with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-08",
+            "term": "sequence",
+            "en": "sequence",
+            "definition": "The ordered arrangement of events, ideas, or stages.",
+            "context": "Apply “sequence” to a specific example from Evaluating Text Structures and Features, explaining its relevance with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-09",
+            "term": "cause/effect",
+            "en": "cause/effect",
+            "definition": "A relationship in which a cause contributes to an observed outcome.",
+            "context": "Apply “cause/effect” to a specific example from Evaluating Text Structures and Features, explaining its relevance with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-10",
+            "term": "appendix",
+            "en": "appendix",
+            "definition": "Supplementary material placed after the main body of a document.",
+            "context": "Apply “appendix” to a specific example from Evaluating Text Structures and Features, explaining its relevance with evidence.",
+            "weeks": [
+              11
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-11",
+            "term": "logos",
+            "en": "logos",
+            "definition": "Persuasion based on reasons, evidence, and logical relationships.",
+            "context": "Apply “logos” to a specific example from Rhetorical Appeals: Logos, Ethos, Pathos, Kairos, explaining its relevance with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-12",
+            "term": "ethos",
+            "en": "ethos",
+            "definition": "An appeal grounded in a speaker's perceived character, credibility, or authority.",
+            "context": "Apply “ethos” to a specific example from Rhetorical Appeals: Logos, Ethos, Pathos, Kairos, explaining its relevance with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-13",
+            "term": "pathos",
+            "en": "pathos",
+            "definition": "An appeal that engages an audience's feelings or values.",
+            "context": "Apply “pathos” to a specific example from Rhetorical Appeals: Logos, Ethos, Pathos, Kairos, explaining its relevance with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-14",
+            "term": "kairos",
+            "en": "kairos",
+            "definition": "The timeliness or situational appropriateness of a rhetorical choice.",
+            "context": "Apply “kairos” to a specific example from Rhetorical Appeals: Logos, Ethos, Pathos, Kairos, explaining its relevance with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u04-15",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The people a message is intended to reach or influence.",
+            "context": "Apply “audience” to a specific example from Rhetorical Appeals: Logos, Ethos, Pathos, Kairos, explaining its relevance with evidence.",
+            "weeks": [
+              12
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-05/vocabulary.json",
+      "blobSha": "8b9819e3ce87b15a74882870a8b930c71f254fe5",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "05",
+        "title": "Comparative Argument & Civic Discourse",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u05-01",
+            "term": "antithesis",
+            "en": "antithesis",
+            "definition": "A sharp contrast between ideas, often expressed through balanced syntax.",
+            "context": "Apply “antithesis” to a specific example from Rhetorical Devices and Figurative Force, explaining its relevance with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-02",
+            "term": "chiasmus",
+            "en": "chiasmus",
+            "definition": "A reversal of corresponding elements in paired phrases, often in ABBA order.",
+            "context": "Apply “chiasmus” to a specific example from Rhetorical Devices and Figurative Force, explaining its relevance with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-03",
+            "term": "asyndeton",
+            "en": "asyndeton",
+            "definition": "Omitting conjunctions in a sequence for emphasis or speed.",
+            "context": "Apply “asyndeton” to a specific example from Rhetorical Devices and Figurative Force, explaining its relevance with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-04",
+            "term": "synecdoche",
+            "en": "synecdoche",
+            "definition": "Using a part to represent a whole, or a whole to represent a part.",
+            "context": "Apply “synecdoche” to a specific example from Rhetorical Devices and Figurative Force, explaining its relevance with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-05",
+            "term": "metonymy",
+            "en": "metonymy",
+            "definition": "Referring to something by the name of a closely associated thing.",
+            "context": "Apply “metonymy” to a specific example from Rhetorical Devices and Figurative Force, explaining its relevance with evidence.",
+            "weeks": [
+              13
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-06",
+            "term": "validity",
+            "en": "validity",
+            "definition": "The soundness of a reasoning process or the extent to which a measure assesses what it claims.",
+            "context": "Apply “validity” to a specific example from Multiple Arguments on the Same Topic, explaining its relevance with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-07",
+            "term": "reasoning",
+            "en": "reasoning",
+            "definition": "The process of drawing and explaining conclusions from evidence.",
+            "context": "Apply “reasoning” to a specific example from Multiple Arguments on the Same Topic, explaining its relevance with evidence.",
+            "weeks": [
+              14,
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-08",
+            "term": "same information",
+            "en": "same information",
+            "definition": "Shared facts or evidence that different speakers may interpret differently.",
+            "context": "Apply “same information” to a specific example from Multiple Arguments on the Same Topic, explaining its relevance with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-09",
+            "term": "different ends",
+            "en": "different ends",
+            "definition": "Different purposes pursued with the same information.",
+            "context": "Apply “different ends” to a specific example from Multiple Arguments on the Same Topic, explaining its relevance with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-10",
+            "term": "effectiveness",
+            "en": "effectiveness",
+            "definition": "How successfully a technique achieves a particular purpose for its intended audience.",
+            "context": "Apply “effectiveness” to a specific example from Multiple Arguments on the Same Topic, explaining its relevance with evidence.",
+            "weeks": [
+              14
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-11",
+            "term": "contemporaneous",
+            "en": "contemporaneous",
+            "definition": "Existing or occurring in the same historical period.",
+            "context": "Apply “contemporaneous” to a specific example from Contemporaneous Authors and Shared Topics, explaining its relevance with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-12",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Apply “context” to a specific example from Contemporaneous Authors and Shared Topics, explaining its relevance with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-13",
+            "term": "topic",
+            "en": "topic",
+            "definition": "The subject addressed by a text or discussion.",
+            "context": "Apply “topic” to a specific example from Contemporaneous Authors and Shared Topics, explaining its relevance with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u05-14",
+            "term": "comparison",
+            "en": "comparison",
+            "definition": "Examination of similarities and differences to clarify meaning.",
+            "context": "Apply “comparison” to a specific example from Contemporaneous Authors and Shared Topics, explaining its relevance with evidence.",
+            "weeks": [
+              15
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-06/vocabulary.json",
+      "blobSha": "a2aa0c874d7d85ec877993e2e870940a15af729e",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "06",
+        "title": "Rhetorical Composition & Midyear Mastery",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u06-01",
+            "term": "rhetorical situation",
+            "en": "rhetorical situation",
+            "definition": "The speaker, audience, purpose, occasion, and context shaping a message.",
+            "context": "Apply “rhetorical situation” to a specific example from Rhetorical Analysis Essay Workshop, explaining its relevance with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-02",
+            "term": "appeal",
+            "en": "appeal",
+            "definition": "A persuasive strategy grounded in reasons, credibility, or emotions.",
+            "context": "Apply “appeal” to a specific example from Rhetorical Analysis Essay Workshop, explaining its relevance with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-03",
+            "term": "device",
+            "en": "device",
+            "definition": "A deliberate technique in language or structure used to produce an effect.",
+            "context": "Apply “device” to a specific example from Rhetorical Analysis Essay Workshop, explaining its relevance with evidence.",
+            "weeks": [
+              16,
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-04",
+            "term": "effectiveness",
+            "en": "effectiveness",
+            "definition": "How successfully a technique achieves a particular purpose for its intended audience.",
+            "context": "Apply “effectiveness” to a specific example from Rhetorical Analysis Essay Workshop, explaining its relevance with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-05",
+            "term": "commentary",
+            "en": "commentary",
+            "definition": "A writer's explanation of how evidence supports an interpretation.",
+            "context": "Apply “commentary” to a specific example from Rhetorical Analysis Essay Workshop, explaining its relevance with evidence.",
+            "weeks": [
+              16
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-06",
+            "term": "seminar",
+            "en": "seminar",
+            "definition": "A structured, evidence-based discussion guided by inquiry.",
+            "context": "Apply “seminar” to a specific example from Oral Rhetoric and Seminar, explaining its relevance with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-07",
+            "term": "oral presentation",
+            "en": "oral presentation",
+            "definition": "An organized spoken communication designed for an audience.",
+            "context": "Apply “oral presentation” to a specific example from Oral Rhetoric and Seminar, explaining its relevance with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-08",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information, details, or examples used to support a claim.",
+            "context": "Apply “evidence” to a specific example from Oral Rhetoric and Seminar, explaining its relevance with evidence.",
+            "weeks": [
+              17,
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-09",
+            "term": "listening",
+            "en": "listening",
+            "definition": "Attending to and interpreting spoken information thoughtfully.",
+            "context": "Apply “listening” to a specific example from Oral Rhetoric and Seminar, explaining its relevance with evidence.",
+            "weeks": [
+              17
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-10",
+            "term": "midterm",
+            "en": "midterm",
+            "definition": "An assessment or review near the midpoint of a course.",
+            "context": "Apply “midterm” to a specific example from Midterm Review and Midterm Test, explaining its relevance with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-11",
+            "term": "mastery",
+            "en": "mastery",
+            "definition": "A demonstrated level of command of defined learning objectives.",
+            "context": "Apply “mastery” to a specific example from Midterm Review and Midterm Test, explaining its relevance with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-12",
+            "term": "review",
+            "en": "review",
+            "definition": "Revisiting material to strengthen learning and correct misconceptions.",
+            "context": "Apply “review” to a specific example from Midterm Review and Midterm Test, explaining its relevance with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u06-13",
+            "term": "goal",
+            "en": "goal",
+            "definition": "A clearly defined result toward which learning or work is directed.",
+            "context": "Apply “goal” to a specific example from Midterm Review and Midterm Test, explaining its relevance with evidence.",
+            "weeks": [
+              18
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-07/vocabulary.json",
+      "blobSha": "c99e966722468215a5b50bb35b57f899b2a4ffa7",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "07",
+        "title": "Poetry Across Periods, Places & Traditions",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u07-01",
+            "term": "literary period",
+            "en": "literary period",
+            "definition": "A historical grouping of literary works with associated styles or concerns.",
+            "context": "Apply “literary period” to a specific example from Poetry and the Issues of Its Time Period, explaining its relevance with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-02",
+            "term": "issue",
+            "en": "issue",
+            "definition": "A question, problem, or controversy examined in a text.",
+            "context": "Apply “issue” to a specific example from Poetry and the Issues of Its Time Period, explaining its relevance with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-03",
+            "term": "theme",
+            "en": "theme",
+            "definition": "A central idea or question developed through a literary work.",
+            "context": "Apply “theme” to a specific example from Poetry and the Issues of Its Time Period, explaining its relevance with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-04",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Apply “context” to a specific example from Poetry and the Issues of Its Time Period, explaining its relevance with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-05",
+            "term": "poem",
+            "en": "poem",
+            "definition": "A composition using deliberate patterns of language, imagery, rhythm, or lineation.",
+            "context": "Apply “poem” to a specific example from Poetry and the Issues of Its Time Period, explaining its relevance with evidence.",
+            "weeks": [
+              19
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-06",
+            "term": "Classical",
+            "en": "Classical",
+            "definition": "Relating here to literary traditions of ancient Greece and Rome.",
+            "context": "Apply “Classical” to a specific example from Poetry Across Classical, Medieval, Renaissance, British & Colonial Traditions, explaining its relevance with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-07",
+            "term": "Medieval",
+            "en": "Medieval",
+            "definition": "Relating to the Middle Ages, with differing regional chronologies.",
+            "context": "Apply “Medieval” to a specific example from Poetry Across Classical, Medieval, Renaissance, British & Colonial Traditions, explaining its relevance with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-08",
+            "term": "Renaissance",
+            "en": "Renaissance",
+            "definition": "A historical movement associated with renewed classical learning and cultural innovation.",
+            "context": "Apply “Renaissance” to a specific example from Poetry Across Classical, Medieval, Renaissance, British & Colonial Traditions, explaining its relevance with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-09",
+            "term": "form",
+            "en": "form",
+            "definition": "The structural pattern or shape of a literary work.",
+            "context": "Apply “form” to a specific example from Poetry Across Classical, Medieval, Renaissance, British & Colonial Traditions, explaining its relevance with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-10",
+            "term": "tradition",
+            "en": "tradition",
+            "definition": "Practices, ideas, and forms transmitted and adapted over generations.",
+            "context": "Apply “tradition” to a specific example from Poetry Across Classical, Medieval, Renaissance, British & Colonial Traditions, explaining its relevance with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-11",
+            "term": "Romanticism",
+            "en": "Romanticism",
+            "definition": "Literary movements emphasizing imagination, emotion, individuality, and nature.",
+            "context": "Apply “Romanticism” to a specific example from Poetry Across Classical, Medieval, Renaissance, British & Colonial Traditions, explaining its relevance with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-12",
+            "term": "Colonial",
+            "en": "Colonial",
+            "definition": "Relating to territorial control or settlement under colonial power.",
+            "context": "Apply “Colonial” to a specific example from Poetry Across Classical, Medieval, Renaissance, British & Colonial Traditions, explaining its relevance with evidence.",
+            "weeks": [
+              20
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-13",
+            "term": "Realism",
+            "en": "Realism",
+            "definition": "A literary approach portraying plausible everyday social experience.",
+            "context": "Apply “Realism” to a specific example from Realism, Naturalism, Modernism, and Contemporary Poetry, explaining its relevance with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-14",
+            "term": "Naturalism",
+            "en": "Naturalism",
+            "definition": "A literary approach highlighting environmental, social, and hereditary influences.",
+            "context": "Apply “Naturalism” to a specific example from Realism, Naturalism, Modernism, and Contemporary Poetry, explaining its relevance with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-15",
+            "term": "Modernism",
+            "en": "Modernism",
+            "definition": "Literary movements experimenting with form and questioning inherited conventions.",
+            "context": "Apply “Modernism” to a specific example from Realism, Naturalism, Modernism, and Contemporary Poetry, explaining its relevance with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-16",
+            "term": "contemporary",
+            "en": "contemporary",
+            "definition": "Associated with the present or with the same time as another event.",
+            "context": "Apply “contemporary” to a specific example from Realism, Naturalism, Modernism, and Contemporary Poetry, explaining its relevance with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u07-17",
+            "term": "ambiguity",
+            "en": "ambiguity",
+            "definition": "The possibility of more than one defensible interpretation.",
+            "context": "Apply “ambiguity” to a specific example from Realism, Naturalism, Modernism, and Contemporary Poetry, explaining its relevance with evidence.",
+            "weeks": [
+              21
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-08/vocabulary.json",
+      "blobSha": "0b3a72d4e45a5a45eed3e8626f187a56bd10bfb2",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "08",
+        "title": "Comparative Poetry, Performance & Digital Interpretation",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u08-01",
+            "term": "contemporaneous",
+            "en": "contemporaneous",
+            "definition": "Existing or occurring in the same historical period.",
+            "context": "Apply “contemporaneous” to a specific example from Comparing Contemporaneous Poets, explaining its relevance with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-02",
+            "term": "reasoning",
+            "en": "reasoning",
+            "definition": "The process of drawing and explaining conclusions from evidence.",
+            "context": "Apply “reasoning” to a specific example from Comparing Contemporaneous Poets, explaining its relevance with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-03",
+            "term": "topic",
+            "en": "topic",
+            "definition": "The subject addressed by a text or discussion.",
+            "context": "Apply “topic” to a specific example from Comparing Contemporaneous Poets, explaining its relevance with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-04",
+            "term": "voice",
+            "en": "voice",
+            "definition": "The distinctive personality or quality conveyed by a speaker or writer.",
+            "context": "Apply “voice” to a specific example from Comparing Contemporaneous Poets, explaining its relevance with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-05",
+            "term": "contrast",
+            "en": "contrast",
+            "definition": "A difference between elements that helps clarify meaning.",
+            "context": "Apply “contrast” to a specific example from Comparing Contemporaneous Poets, explaining its relevance with evidence.",
+            "weeks": [
+              22
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-06",
+            "term": "thesis",
+            "en": "thesis",
+            "definition": "The central interpretive claim that an essay develops and supports.",
+            "context": "Apply “thesis” to a specific example from Poetry Analysis Essay, explaining its relevance with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-07",
+            "term": "context",
+            "en": "context",
+            "definition": "The circumstances or surrounding material needed to understand a statement or event.",
+            "context": "Apply “context” to a specific example from Poetry Analysis Essay, explaining its relevance with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-08",
+            "term": "mood",
+            "en": "mood",
+            "definition": "The emotional atmosphere evoked by a text.",
+            "context": "Apply “mood” to a specific example from Poetry Analysis Essay, explaining its relevance with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-09",
+            "term": "theme",
+            "en": "theme",
+            "definition": "A central idea or question developed through a literary work.",
+            "context": "Apply “theme” to a specific example from Poetry Analysis Essay, explaining its relevance with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-10",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, organization, and expression.",
+            "context": "Apply “revision” to a specific example from Poetry Analysis Essay, explaining its relevance with evidence.",
+            "weeks": [
+              23
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-11",
+            "term": "performance",
+            "en": "performance",
+            "definition": "The enactment or oral interpretation of material for an audience.",
+            "context": "Apply “performance” to a specific example from Poetry Performance and Digital Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-12",
+            "term": "multimedia",
+            "en": "multimedia",
+            "definition": "Communication combining text, audio, images, video, or related media.",
+            "context": "Apply “multimedia” to a specific example from Poetry Performance and Digital Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-13",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The people a message is intended to reach or influence.",
+            "context": "Apply “audience” to a specific example from Poetry Performance and Digital Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-14",
+            "term": "tone",
+            "en": "tone",
+            "definition": "The attitude toward a subject or audience conveyed by a work's language.",
+            "context": "Apply “tone” to a specific example from Poetry Performance and Digital Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u08-15",
+            "term": "emphasis",
+            "en": "emphasis",
+            "definition": "Extra prominence given to a word or idea to signal importance.",
+            "context": "Apply “emphasis” to a specific example from Poetry Performance and Digital Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              24
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-09/vocabulary.json",
+      "blobSha": "cf352fd30542bfed60826720985e74ee39802141",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "09",
+        "title": "Literary Research, Source Evaluation & Synthesis",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u09-01",
+            "term": "literary research",
+            "en": "literary research",
+            "definition": "Systematic investigation of literary texts, contexts, and interpretations using documented evidence.",
+            "context": "Apply “literary research” to a specific example from Literary Research Questions and Scope, explaining its relevance with evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-02",
+            "term": "primary source",
+            "en": "primary source",
+            "definition": "Original evidence directly connected to the work, period, or question studied.",
+            "context": "Apply “primary source” to a specific example from Literary Research Questions and Scope, explaining its relevance with evidence.",
+            "weeks": [
+              25,
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-03",
+            "term": "secondary source",
+            "en": "secondary source",
+            "definition": "An interpretation or analysis of original evidence or scholarship.",
+            "context": "Apply “secondary source” to a specific example from Literary Research Questions and Scope, explaining its relevance with evidence.",
+            "weeks": [
+              25,
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-04",
+            "term": "scope",
+            "en": "scope",
+            "definition": "The defined limits of a research question or investigation.",
+            "context": "Apply “scope” to a specific example from Literary Research Questions and Scope, explaining its relevance with evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-05",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "An explanation of meaning supported by attention to evidence and context.",
+            "context": "Apply “interpretation” to a specific example from Literary Research Questions and Scope, explaining its relevance with evidence.",
+            "weeks": [
+              25
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-06",
+            "term": "relevance",
+            "en": "relevance",
+            "definition": "How directly evidence bears on a specific claim or question.",
+            "context": "Apply “relevance” to a specific example from Primary and Secondary Sources, explaining its relevance with evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-07",
+            "term": "discernment",
+            "en": "discernment",
+            "definition": "Careful judgment in evaluating the usefulness and reliability of information.",
+            "context": "Apply “discernment” to a specific example from Primary and Secondary Sources, explaining its relevance with evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-08",
+            "term": "trustworthy",
+            "en": "trustworthy",
+            "definition": "Deserving confidence because of verifiable evidence and transparent methods.",
+            "context": "Apply “trustworthy” to a specific example from Primary and Secondary Sources, explaining its relevance with evidence.",
+            "weeks": [
+              26
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-09",
+            "term": "synthesis",
+            "en": "synthesis",
+            "definition": "Combining evidence or ideas from multiple sources into a coherent interpretation.",
+            "context": "Apply “synthesis” to a specific example from Synthesis and Source Integration, explaining its relevance with evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-10",
+            "term": "signal phrase",
+            "en": "signal phrase",
+            "definition": "Wording that introduces and attributes a source's statement.",
+            "context": "Apply “signal phrase” to a specific example from Synthesis and Source Integration, explaining its relevance with evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-11",
+            "term": "quote integration",
+            "en": "quote integration",
+            "definition": "Incorporating a quotation into one's analysis with appropriate context and explanation.",
+            "context": "Apply “quote integration” to a specific example from Synthesis and Source Integration, explaining its relevance with evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-12",
+            "term": "paraphrase",
+            "en": "paraphrase",
+            "definition": "Restating a specific idea from a source in your own words while preserving its meaning.",
+            "context": "Apply “paraphrase” to a specific example from Synthesis and Source Integration, explaining its relevance with evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u09-13",
+            "term": "analysis",
+            "en": "analysis",
+            "definition": "Careful examination of parts and relationships to explain meaning or significance.",
+            "context": "Apply “analysis” to a specific example from Synthesis and Source Integration, explaining its relevance with evidence.",
+            "weeks": [
+              27
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-10/vocabulary.json",
+      "blobSha": "1a9620a6f969305033683add32ab12b2321f114e",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "10",
+        "title": "Research Writing, Narrative Craft & Publication",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u10-01",
+            "term": "claim",
+            "en": "claim",
+            "definition": "A statement or position that requires support through reasoning or evidence.",
+            "context": "Apply “claim” to a specific example from Literary Analysis with Research, explaining its relevance with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-02",
+            "term": "credible evidence",
+            "en": "credible evidence",
+            "definition": "Information whose reliability and relevance justify using it in support of a claim.",
+            "context": "Apply “credible evidence” to a specific example from Literary Analysis with Research, explaining its relevance with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-03",
+            "term": "elaboration",
+            "en": "elaboration",
+            "definition": "Adding meaningful detail, examples, or reasoning to develop a point.",
+            "context": "Apply “elaboration” to a specific example from Literary Analysis with Research, explaining its relevance with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-04",
+            "term": "interpretation",
+            "en": "interpretation",
+            "definition": "An explanation of meaning supported by attention to evidence and context.",
+            "context": "Apply “interpretation” to a specific example from Literary Analysis with Research, explaining its relevance with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-05",
+            "term": "revision",
+            "en": "revision",
+            "definition": "Reconsidering and changing a draft to improve its ideas, organization, and expression.",
+            "context": "Apply “revision” to a specific example from Literary Analysis with Research, explaining its relevance with evidence.",
+            "weeks": [
+              28
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-06",
+            "term": "expository analysis",
+            "en": "expository analysis",
+            "definition": "Writing that explains a subject by examining its parts and relationships.",
+            "context": "Apply “expository analysis” to a specific example from Expository Analysis of Complex Texts, explaining its relevance with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-07",
+            "term": "organization",
+            "en": "organization",
+            "definition": "The intentional arrangement of ideas for coherent communication.",
+            "context": "Apply “organization” to a specific example from Expository Analysis of Complex Texts, explaining its relevance with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-08",
+            "term": "tone",
+            "en": "tone",
+            "definition": "The attitude toward a subject or audience conveyed by a work's language.",
+            "context": "Apply “tone” to a specific example from Expository Analysis of Complex Texts, explaining its relevance with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-09",
+            "term": "subject",
+            "en": "subject",
+            "definition": "The topic or focus of a piece of writing or investigation.",
+            "context": "Apply “subject” to a specific example from Expository Analysis of Complex Texts, explaining its relevance with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-10",
+            "term": "cohesion",
+            "en": "cohesion",
+            "definition": "The linguistic connections that help sentences and ideas flow together.",
+            "context": "Apply “cohesion” to a specific example from Expository Analysis of Complex Texts, explaining its relevance with evidence.",
+            "weeks": [
+              29
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-11",
+            "term": "multiple perspectives",
+            "en": "multiple perspectives",
+            "definition": "Different standpoints considered in analyzing a question.",
+            "context": "Apply “multiple perspectives” to a specific example from Narrative Perspective, Digital Publication & Presentation, explaining its relevance with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-12",
+            "term": "pacing",
+            "en": "pacing",
+            "definition": "The speed and distribution of narrative action and information.",
+            "context": "Apply “pacing” to a specific example from Narrative Perspective, Digital Publication & Presentation, explaining its relevance with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-13",
+            "term": "dialogue",
+            "en": "dialogue",
+            "definition": "Speech exchanged between characters in a work.",
+            "context": "Apply “dialogue” to a specific example from Narrative Perspective, Digital Publication & Presentation, explaining its relevance with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-14",
+            "term": "structure",
+            "en": "structure",
+            "definition": "The arrangement and relationships of a text's parts.",
+            "context": "Apply “structure” to a specific example from Narrative Perspective, Digital Publication & Presentation, explaining its relevance with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-15",
+            "term": "voice",
+            "en": "voice",
+            "definition": "The distinctive personality or quality conveyed by a speaker or writer.",
+            "context": "Apply “voice” to a specific example from Narrative Perspective, Digital Publication & Presentation, explaining its relevance with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-16",
+            "term": "digital presentation",
+            "en": "digital presentation",
+            "definition": "A planned communication delivered using electronic media.",
+            "context": "Apply “digital presentation” to a specific example from Narrative Perspective, Digital Publication & Presentation, explaining its relevance with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u10-17",
+            "term": "audience experience",
+            "en": "audience experience",
+            "definition": "How a reader, listener, or viewer encounters and understands a work.",
+            "context": "Apply “audience experience” to a specific example from Narrative Perspective, Digital Publication & Presentation, explaining its relevance with evidence.",
+            "weeks": [
+              30
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-11/vocabulary.json",
+      "blobSha": "87a86af9fcf71eedd53bf241631220b91e760083",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "11",
+        "title": "Drama, Performance & Long-Form Reading",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u11-01",
+            "term": "drama",
+            "en": "drama",
+            "definition": "A literary work intended primarily for performance.",
+            "context": "Apply “drama” to a specific example from Drama Study: Juxtaposition, Rhetoric, and Conflict, explaining its relevance with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-02",
+            "term": "contrast",
+            "en": "contrast",
+            "definition": "A difference that reveals important relationships or effects.",
+            "context": "Apply “contrast” to a specific example from Drama Study: Juxtaposition, Rhetoric, and Conflict, explaining its relevance with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-03",
+            "term": "soliloquy",
+            "en": "soliloquy",
+            "definition": "A speech in which a character voices thoughts aloud, often while alone.",
+            "context": "Apply “soliloquy” to a specific example from Drama Study: Juxtaposition, Rhetoric, and Conflict, explaining its relevance with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-04",
+            "term": "rhetoric",
+            "en": "rhetoric",
+            "definition": "The strategic use of language and other symbols to address an audience for a purpose.",
+            "context": "Apply “rhetoric” to a specific example from Drama Study: Juxtaposition, Rhetoric, and Conflict, explaining its relevance with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-05",
+            "term": "conflict",
+            "en": "conflict",
+            "definition": "A struggle between opposing forces, desires, or values in a narrative.",
+            "context": "Apply “conflict” to a specific example from Drama Study: Juxtaposition, Rhetoric, and Conflict, explaining its relevance with evidence.",
+            "weeks": [
+              31
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-06",
+            "term": "performance",
+            "en": "performance",
+            "definition": "A performed or spoken interpretation for an audience.",
+            "context": "Apply “performance” to a specific example from Drama Performance and Oral Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-07",
+            "term": "pacing",
+            "en": "pacing",
+            "definition": "The speed and distribution of narrative action and information.",
+            "context": "Apply “pacing” to a specific example from Drama Performance and Oral Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-08",
+            "term": "volume",
+            "en": "volume",
+            "definition": "The loudness of a speaker's voice.",
+            "context": "Apply “volume” to a specific example from Drama Performance and Oral Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-09",
+            "term": "gesture",
+            "en": "gesture",
+            "definition": "A meaningful movement that supports communication.",
+            "context": "Apply “gesture” to a specific example from Drama Performance and Oral Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-10",
+            "term": "audience",
+            "en": "audience",
+            "definition": "The people a message is intended to reach or influence.",
+            "context": "Apply “audience” to a specific example from Drama Performance and Oral Interpretation, explaining its relevance with evidence.",
+            "weeks": [
+              32
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-11",
+            "term": "novel",
+            "en": "novel",
+            "definition": "A sustained prose narrative with developed events, characters, or themes.",
+            "context": "Apply “novel” to a specific example from Long-Form Novel Study Launch, explaining its relevance with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-12",
+            "term": "motif",
+            "en": "motif",
+            "definition": "A recurring element that helps develop a work's ideas or effects.",
+            "context": "Apply “motif” to a specific example from Long-Form Novel Study Launch, explaining its relevance with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-13",
+            "term": "character perspective",
+            "en": "character perspective",
+            "definition": "The standpoint through which a character understands events.",
+            "context": "Apply “character perspective” to a specific example from Long-Form Novel Study Launch, explaining its relevance with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-14",
+            "term": "style",
+            "en": "style",
+            "definition": "The distinctive language and structural choices used by a writer.",
+            "context": "Apply “style” to a specific example from Long-Form Novel Study Launch, explaining its relevance with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u11-15",
+            "term": "evidence",
+            "en": "evidence",
+            "definition": "Information, details, or examples used to support a claim.",
+            "context": "Apply “evidence” to a specific example from Long-Form Novel Study Launch, explaining its relevance with evidence.",
+            "weeks": [
+              33
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/language-arts/english-11/units/unit-12/vocabulary.json",
+      "blobSha": "c342190ed3919567e55bc731cbca61339b1725d3",
+      "source": {
+        "schema": "khaemenes-vocabulary-v1",
+        "course": "english-11",
+        "unit": "12",
+        "title": "Global Synthesis, Portfolio & Final Examination",
+        "status": "draft-for-educator-review",
+        "practiceOnly": true,
+        "terms": [
+          {
+            "id": "e11-u12-01",
+            "term": "motif",
+            "en": "motif",
+            "definition": "A recurring element that helps develop a work's ideas or effects.",
+            "context": "Apply “motif” to a specific example from Novel Themes, Motifs, and Author Choices, explaining its relevance with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-02",
+            "term": "symbol",
+            "en": "symbol",
+            "definition": "A person, object, or action that suggests meaning beyond its literal role.",
+            "context": "Apply “symbol” to a specific example from Novel Themes, Motifs, and Author Choices, explaining its relevance with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-03",
+            "term": "theme development",
+            "en": "theme development",
+            "definition": "The process through which a text builds or complicates its central ideas.",
+            "context": "Apply “theme development” to a specific example from Novel Themes, Motifs, and Author Choices, explaining its relevance with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-04",
+            "term": "perspective",
+            "en": "perspective",
+            "definition": "A particular standpoint through which events or ideas are understood.",
+            "context": "Apply “perspective” to a specific example from Novel Themes, Motifs, and Author Choices, explaining its relevance with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-05",
+            "term": "mood",
+            "en": "mood",
+            "definition": "The emotional atmosphere evoked by a text.",
+            "context": "Apply “mood” to a specific example from Novel Themes, Motifs, and Author Choices, explaining its relevance with evidence.",
+            "weeks": [
+              34
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-06",
+            "term": "portfolio",
+            "en": "portfolio",
+            "definition": "A purposeful collection of work demonstrating learning and development.",
+            "context": "Apply “portfolio” to a specific example from Final Portfolio and Student-Led Conference, explaining its relevance with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-07",
+            "term": "artifact",
+            "en": "artifact",
+            "definition": "A piece of student work retained as evidence of learning.",
+            "context": "Apply “artifact” to a specific example from Final Portfolio and Student-Led Conference, explaining its relevance with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-08",
+            "term": "conference",
+            "en": "conference",
+            "definition": "A structured meeting to review work, evidence, and learning goals.",
+            "context": "Apply “conference” to a specific example from Final Portfolio and Student-Led Conference, explaining its relevance with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-09",
+            "term": "growth",
+            "en": "growth",
+            "definition": "Development in ability or understanding over time.",
+            "context": "Apply “growth” to a specific example from Final Portfolio and Student-Led Conference, explaining its relevance with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-10",
+            "term": "senior readiness",
+            "en": "senior readiness",
+            "definition": "Preparation for independent reading, writing, and inquiry at Grade 12 level.",
+            "context": "Apply “senior readiness” to a specific example from Final Portfolio and Student-Led Conference, explaining its relevance with evidence.",
+            "weeks": [
+              35
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-11",
+            "term": "final",
+            "en": "final",
+            "definition": "An assessment or culminating work at the end of a learning sequence.",
+            "context": "Apply “final” to a specific example from Final Review and Final Test, explaining its relevance with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-12",
+            "term": "readiness",
+            "en": "readiness",
+            "definition": "The degree of preparation for a task or next level.",
+            "context": "Apply “readiness” to a specific example from Final Review and Final Test, explaining its relevance with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-13",
+            "term": "mastery",
+            "en": "mastery",
+            "definition": "A demonstrated level of command of defined learning objectives.",
+            "context": "Apply “mastery” to a specific example from Final Review and Final Test, explaining its relevance with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-14",
+            "term": "reflection",
+            "en": "reflection",
+            "definition": "Thoughtful examination of one's choices, learning, and next steps.",
+            "context": "Apply “reflection” to a specific example from Final Review and Final Test, explaining its relevance with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          },
+          {
+            "id": "e11-u12-15",
+            "term": "next step",
+            "en": "next step",
+            "definition": "A concrete action chosen to improve future learning.",
+            "context": "Apply “next step” to a specific example from Final Review and Final Test, explaining its relevance with evidence.",
+            "weeks": [
+              36
+            ],
+            "reviewStatus": "editorial-draft"
+          }
+        ]
+      }
+    }
+  ]
+}
