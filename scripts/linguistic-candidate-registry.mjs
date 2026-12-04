@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+import {inventoryConservedSources} from './conserved-vocabulary-inventory.mjs';
 import {createHash} from 'node:crypto';
 import {pathToFileURL} from 'node:url';
 const root=new URL('../',import.meta.url);
@@ -60,6 +61,15 @@ export function buildRegistry(){
    add({term:math?e.headword:e.source,...resolved,subject:math?'mathematics':'academic-language',kind:'editorial-translation-proposal',translations:e.translations,scope:e.scope??null,senseRestriction:e.senseRestriction??null,provenance:{repository,path,sha256,locator:[i],originalSources:[...(j.sources??(j.source?[j.source]:[])),...(j.relatedSource?[j.relatedSource]:[])],sourceId:e.sourceId??null,sourcePath:e.sourcePath??null,sourceTree:j.sourceTree??null}});
   }
  }
+ // Only ingest source packs after the shared discovery/provenance validator passes.
+ const inventory=inventoryConservedSources();
+ for(const course of inventory.courses){
+  const {data:pack,sha256}=read(course.packPath);
+  if(sha256!==course.packSha256)throw Error('Conservation pack changed after validation');
+  for(const f of pack.files)for(const [i,e] of f.source.terms.entries()){
+   add({term:e.term,context:e.definition,contextOrigin:'source-definition',subject:course.subject,course:course.course,kind:'conserved-curriculum-record',translations:e.translations??{},instructionalContext:e.context??null,sourceRecord:e,sourceTitle:f.source.title??null,sourceStatus:f.source.status??null,provenance:{repository,path:course.packPath,sha256,locator:[f.path,i],originalRepository:pack.repository,originalPath:f.path,originalBlobSha:f.blobSha,sourceTree:pack.sourceTree,unit:f.source.unit??null,sourceId:e.id??null}});
+  }
+ }
  const groups=new Map();
  for(const r of rows){
   const key=r.term.normalize('NFC').trim().toLowerCase();
@@ -72,8 +82,8 @@ export function buildRegistry(){
    if(!byLanguage.has(lang))byLanguage.set(lang,new Set());
    byLanguage.get(lang).add(value.normalize('NFC').trim());
   }
-  return {headword,candidateIds:v.map(r=>r.id),contextVariants:new Set(v.map(r=>r.context)).size,translationVariantLanguages:[...byLanguage].filter(([,s])=>s.size>1).map(([k])=>k).sort(),disposition:'review-context-before-merging'};
+  return {headword,candidateIds:v.map(r=>r.id),contextVariants:new Set(v.map(r=>r.context)).size,subjects:[...new Set(v.map(r=>r.subject))].sort(),courses:[...new Set(v.map(r=>r.course).filter(Boolean))].sort(),translationVariantLanguages:[...byLanguage].filter(([,s])=>s.size>1).map(([k])=>k).sort(),disposition:'review-context-before-merging'};
  });
- return {schema:'khaemenes-linguistic-candidate-registry-v1',runtimeAuthority:false,publicationApproved:false,counts:{candidates:rows.length,conserved:rows.filter(r=>r.kind==='conserved-curriculum-record').length,editorial:rows.filter(r=>r.kind==='editorial-translation-proposal').length,translationOccurrences:rows.reduce((n,r)=>n+Object.keys(r.translations).length,0),repeatedHeadwordGroups:reviewGroups.length},rows,reviewGroups,limitations:['Candidate identity locates a snapshot record, not a universal word sense.','Variant flags do not establish errors or equivalence.','No canonical additions or runtime authority.']};
+ return {schema:'khaemenes-linguistic-candidate-registry-v1',runtimeAuthority:false,publicationApproved:false,counts:{candidates:rows.length,conserved:rows.filter(r=>r.kind==='conserved-curriculum-record').length,editorial:rows.filter(r=>r.kind==='editorial-translation-proposal').length,translationOccurrences:rows.reduce((n,r)=>n+Object.keys(r.translations).length,0),repeatedHeadwordGroups:reviewGroups.length,crossSubjectGroups:reviewGroups.filter(g=>g.subjects.length>1).length,contextVariantGroups:reviewGroups.filter(g=>g.contextVariants>1).length,conservedFederationRecords:rows.filter(r=>r.provenance.path.startsWith('data/vocabulary-federation/')).length,withoutTranslation:rows.filter(r=>!Object.keys(r.translations).length).length},rows,reviewGroups,limitations:['Candidate identity locates a snapshot record, not a universal word sense.','Variant flags do not establish errors or equivalence.','No canonical additions or runtime authority.']};
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href)console.log(JSON.stringify(buildRegistry(),null,2));
