@@ -1,0 +1,23 @@
+name: Linguistic candidate registry
+on:
+  pull_request:
+    paths:
+      - 'data/curriculum-vocabulary/**'
+      - 'data/academic-translation-draft*.json'
+      - 'data/mathematics-translation-drafts/**'
+      - 'scripts/linguistic-candidate-registry*.mjs'
+      - '.github/workflows/linguistic-candidate-registry.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/linguistic-candidate-registry.test.mjs
+      - run: node scripts/linguistic-candidate-registry.mjs > linguistic-candidate-registry.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: linguistic-candidate-registry-v1
+          path: linguistic-candidate-registry.json
