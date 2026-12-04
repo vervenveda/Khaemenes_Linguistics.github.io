@@ -1,0 +1,26 @@
+name: Science and Social Studies vocabulary conservation
+on:
+  pull_request:
+    paths:
+      - 'data/vocabulary-federation/biology-10.v1.json'
+      - 'data/vocabulary-federation/chemistry-11.v1.json'
+      - 'data/vocabulary-federation/physics-engineering-12.v1.json'
+      - 'data/vocabulary-federation/grade-10.v1.json'
+      - 'scripts/conserved-vocabulary-inventory.mjs'
+      - '.github/workflows/science-social-vocabulary-conservation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  conservation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/conserved-vocabulary-inventory.mjs science social-studies > science-social-vocabulary-inventory.json
+      - run: node scripts/conserved-vocabulary-inventory.mjs language-arts science social-studies > combined-vocabulary-inventory.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: science-social-vocabulary-inventory
+          path: |
+            science-social-vocabulary-inventory.json
+            combined-vocabulary-inventory.json
