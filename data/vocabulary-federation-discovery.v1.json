@@ -1,0 +1,525 @@
+{
+  "schema": "khaemenes-public-vocabulary-discovery-v1",
+  "repository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "38e906a3880f886f4820b65c5d085af58e24f62b",
+  "status": "discovered-not-content-reviewed",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "groups": [
+    {
+      "path": "courses/language-arts/english-10",
+      "files": [
+        {
+          "path": "courses/language-arts/english-10/units/unit-01/vocabulary.json",
+          "blobSha": "9739470fa2581937ae5a0ee794b00fee8e89fcfa"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-02/vocabulary.json",
+          "blobSha": "198d88c5a03feaf46ef683d8d1789ff196694e4c"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-03/vocabulary.json",
+          "blobSha": "8d6598f9c5d70a243db3a6cddd339d87f043d0d0"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-04/vocabulary.json",
+          "blobSha": "b47185257e3007428107657451be7d72d5083093"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-05/vocabulary.json",
+          "blobSha": "92ff717e4a1097c428243794dadb1693fe9552ca"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-06/vocabulary.json",
+          "blobSha": "ff5fd85a09647814a69b308cb6c472877d4c13c1"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-07/vocabulary.json",
+          "blobSha": "22e46a944889b497c1293a02c33336a4fac86018"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-08/vocabulary.json",
+          "blobSha": "6eaa308338f4ccca19cbffc75274e6e2188ceaf1"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-09/vocabulary.json",
+          "blobSha": "f9cba6c68eccc93e7cc20b8734ab599f936a096c"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-10/vocabulary.json",
+          "blobSha": "fdb4ddad72af320cf4d032eeb84469bd7bef041d"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-11/vocabulary.json",
+          "blobSha": "5b0c6964d09f754b2cf5e60aa5e6be04306306ae"
+        },
+        {
+          "path": "courses/language-arts/english-10/units/unit-12/vocabulary.json",
+          "blobSha": "877967a19da1eb4adddb1ab12ec763cd20042d30"
+        }
+      ]
+    },
+    {
+      "path": "courses/language-arts/english-11",
+      "files": [
+        {
+          "path": "courses/language-arts/english-11/units/unit-01/vocabulary.json",
+          "blobSha": "cefe6d3b4cdabad621fb221adc015f7d41b7e220"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-02/vocabulary.json",
+          "blobSha": "ae4396f1cc68bf974ee7fe114febb5b4d39bc227"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-03/vocabulary.json",
+          "blobSha": "e19ab105441dac3bd2cc4c4797be51f7dd82efcc"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-04/vocabulary.json",
+          "blobSha": "87d692d6b6f589ff83f7038ea4d1fb0fc817d91d"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-05/vocabulary.json",
+          "blobSha": "8b9819e3ce87b15a74882870a8b930c71f254fe5"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-06/vocabulary.json",
+          "blobSha": "a2aa0c874d7d85ec877993e2e870940a15af729e"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-07/vocabulary.json",
+          "blobSha": "c99e966722468215a5b50bb35b57f899b2a4ffa7"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-08/vocabulary.json",
+          "blobSha": "0b3a72d4e45a5a45eed3e8626f187a56bd10bfb2"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-09/vocabulary.json",
+          "blobSha": "cf352fd30542bfed60826720985e74ee39802141"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-10/vocabulary.json",
+          "blobSha": "1a9620a6f969305033683add32ab12b2321f114e"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-11/vocabulary.json",
+          "blobSha": "87a86af9fcf71eedd53bf241631220b91e760083"
+        },
+        {
+          "path": "courses/language-arts/english-11/units/unit-12/vocabulary.json",
+          "blobSha": "c342190ed3919567e55bc731cbca61339b1725d3"
+        }
+      ]
+    },
+    {
+      "path": "courses/language-arts/english-12",
+      "files": [
+        {
+          "path": "courses/language-arts/english-12/units/unit-01/vocabulary.json",
+          "blobSha": "cc08039c77ccf9932bc384a97d39d573cdc871a1"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-02/vocabulary.json",
+          "blobSha": "279fafb3a463068483066c44c54f851c8c877b8f"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-03/vocabulary.json",
+          "blobSha": "af8f11e36cc72a86f0044368f5e39e432bc72a47"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-04/vocabulary.json",
+          "blobSha": "d51ba64d46879a4edcdd97074b05731c2ecfd0d6"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-05/vocabulary.json",
+          "blobSha": "c58eab4db8cb26aa4d2fa2d0d817dfbe88f477f1"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-06/vocabulary.json",
+          "blobSha": "2758a7c0babe3eb8b83d476c4e1a050dafbfd00c"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-07/vocabulary.json",
+          "blobSha": "9c78ddfb855bfd713bcece5361892baa2c597dc6"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-08/vocabulary.json",
+          "blobSha": "064bea6d6b85125a795df69228de97b00973474a"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-09/vocabulary.json",
+          "blobSha": "1e858160a78471d5df7a1ee0fb35b90fe640a097"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-10/vocabulary.json",
+          "blobSha": "0f8e8a64f0b73a56667ed9a9e6ef7b2ff5fbd91b"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-11/vocabulary.json",
+          "blobSha": "60401653dce62509ca3266bd6484b92a8a2cc0e4"
+        },
+        {
+          "path": "courses/language-arts/english-12/units/unit-12/vocabulary.json",
+          "blobSha": "774dc0535c2905476bf33b31192ffab28d169de7"
+        }
+      ]
+    },
+    {
+      "path": "courses/language-arts/english-9",
+      "files": [
+        {
+          "path": "courses/language-arts/english-9/units/unit-01/vocabulary.json",
+          "blobSha": "9472b200fb221e833756755d756e1228985b610a"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-02/vocabulary.json",
+          "blobSha": "2e55d26dd0f323ae1de8f5de1bea6935a8ab1a93"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-03/vocabulary.json",
+          "blobSha": "642b3704465700eb55bd9ecdc14addd554d9f841"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-04/vocabulary.json",
+          "blobSha": "55e80a436bd74f95f38301d110c0077dcb78096e"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-05/vocabulary.json",
+          "blobSha": "7df2dee2141533ecaea083ae69dae983ac9d8b77"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-06/vocabulary.json",
+          "blobSha": "2a5f15413d46dbd9778a3cfe7c3eaf2e49f82c75"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-07/vocabulary.json",
+          "blobSha": "c19a3ae82365cc6dfc0885c182615a94d9703e82"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-08/vocabulary.json",
+          "blobSha": "45c542f85c1b31a308a43d068710313fc6aeb64b"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-09/vocabulary.json",
+          "blobSha": "153689cf9b7abb4b1a7ee6c812c12d744eda565d"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-10/vocabulary.json",
+          "blobSha": "a9963ac810b02cd56665175ec1e0a2e275fde261"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-11/vocabulary.json",
+          "blobSha": "805fac1495b5591745ea6d1288e1497b811189b5"
+        },
+        {
+          "path": "courses/language-arts/english-9/units/unit-12/vocabulary.json",
+          "blobSha": "76e26cd4d8562e3006751b42658c6a1e3ae51c74"
+        }
+      ]
+    },
+    {
+      "path": "courses/mathematics/algebra-1",
+      "files": [
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-01/vocabulary.json",
+          "blobSha": "f5652b8557982583660e20f9b0062716f4cab0c5"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-02/vocabulary.json",
+          "blobSha": "5031dde70baf3fc63e7759555c4966a28b4f1aec"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-03/vocabulary.json",
+          "blobSha": "40c603ba7f7983e337d5143c7dc44ab3804db6d6"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-04/vocabulary.json",
+          "blobSha": "544e49c7a7071d1524ad70dec005199b23722a34"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-05/vocabulary.json",
+          "blobSha": "6d183c182ce3f01c662cb5588ab115a2709e38f1"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-06/vocabulary.json",
+          "blobSha": "b66e7bf1dba8cd22084f9eb2de85bbf3ff3d20c5"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-07/vocabulary.json",
+          "blobSha": "1e36815f70ecee0982c7508bcfba23ebcea29520"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-08/vocabulary.json",
+          "blobSha": "370357b9ec24e0eea25edcb3851d94b8d670d223"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-09/vocabulary.json",
+          "blobSha": "7ec9bfb7620ecb4df162168c56e220f1354e6afb"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-10/vocabulary.json",
+          "blobSha": "28f00528c725ad32057363a5f3ce5da4d56f13d7"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-11/vocabulary.json",
+          "blobSha": "e945721d171411da69a1c88a526fd6e728437493"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-12/vocabulary.json",
+          "blobSha": "31976c7ef71af5d02ce1a9e7907d5df3368cbb30"
+        },
+        {
+          "path": "courses/mathematics/algebra-1/units/unit-13/vocabulary.json",
+          "blobSha": "1f12ecfb2f71155946e3eeab21336c0e77d2a015"
+        }
+      ]
+    },
+    {
+      "path": "courses/mathematics/algebra-2",
+      "files": [
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-01/vocabulary.json",
+          "blobSha": "51622110f2800986fc9bcaa58b11dace4819bf4d"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-02/vocabulary.json",
+          "blobSha": "104ca058eb811a76244caed7df88e48321b3c2bd"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-03/vocabulary.json",
+          "blobSha": "173b46a611448f7e746205bea47f488c842cf502"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-04/vocabulary.json",
+          "blobSha": "8ac3366be32295023fe98933c6eef03ddbfd843c"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-05/vocabulary.json",
+          "blobSha": "c7564fcf44a820302513f5e4200b601d85a3a8fb"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-06/vocabulary.json",
+          "blobSha": "1976050777c7139011b9a1e07d287dd1b1929993"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-07/vocabulary.json",
+          "blobSha": "c1e258ba86f849ca68ca394c10e42213e9c22684"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-08/vocabulary.json",
+          "blobSha": "e7fca92f1aaeae59c6d87c5c2019f1b07d1cc363"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-09/vocabulary.json",
+          "blobSha": "322f578b7bc138f6c6b540fb3ce903770e2c81e4"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-10/vocabulary.json",
+          "blobSha": "2a9b455a5ba5af08cc3f895bdb72cf3bfe2d0457"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-11/vocabulary.json",
+          "blobSha": "c0d0427669c8f1cb67859093aaeec67f178dc015"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-12/vocabulary.json",
+          "blobSha": "b5f1acea12edfe47eb3ffb3488bc56920122f341"
+        },
+        {
+          "path": "courses/mathematics/algebra-2/units/unit-13/vocabulary.json",
+          "blobSha": "036f4d9dac93d739e6889894b4dd334216987528"
+        }
+      ]
+    },
+    {
+      "path": "courses/mathematics/geometry",
+      "files": [
+        {
+          "path": "courses/mathematics/geometry/units/unit-01/vocabulary.json",
+          "blobSha": "977d65629e899f2b924f9283da43bde920219742"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-02/vocabulary.json",
+          "blobSha": "37caac055488aaa99b5370116d144f33bfcd0d12"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-03/vocabulary.json",
+          "blobSha": "e23a586443a06bdd715476e38ce2fb45a7eb1f81"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-04/vocabulary.json",
+          "blobSha": "88d2ffb46e1d935acd88fde86c3294cfc9b4ea82"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-05/vocabulary.json",
+          "blobSha": "9447404c198a677e3edf9000a8b18ed90103ec99"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-06/vocabulary.json",
+          "blobSha": "2e2d25039f45bd19c69b3a3b6dfd7036f94ec4ae"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-07/vocabulary.json",
+          "blobSha": "3c45f7cb33a8483e81e4804e27a8b2d25aec1884"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-08/vocabulary.json",
+          "blobSha": "9adeb557115a80d54c601c277358027c77b1b0b5"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-09/vocabulary.json",
+          "blobSha": "c2e43be68d7332ebcaa948cb28b9cb973654ffff"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-10/vocabulary.json",
+          "blobSha": "edaa1c31d83541e4bf91f814b89e615297f71b45"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-11/vocabulary.json",
+          "blobSha": "1d335bb9e5fcad3a012ef0f59ff5209783fbf8ab"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-12/vocabulary.json",
+          "blobSha": "7b79a3b5551b8560b5baf3f607f0a44083e55e1c"
+        },
+        {
+          "path": "courses/mathematics/geometry/units/unit-13/vocabulary.json",
+          "blobSha": "a6857c26bd482d18b262c9e8c7473103c8b3d356"
+        }
+      ]
+    },
+    {
+      "path": "courses/mathematics/pre-algebra",
+      "files": [
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-00/vocabulary.json",
+          "blobSha": "5fe1886ce9fc7da94a55eaee7be119d2aaee3ce0"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-01/vocabulary.json",
+          "blobSha": "fee953c4c7c5684d819cf215cecad19a5960872b"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-02/vocabulary.json",
+          "blobSha": "2e6bfceefcfe5cc173a36b0cbdb6eff434c22300"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-03/vocabulary.json",
+          "blobSha": "05581857ccec1540a8443784709fa12a538a66dc"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-04/vocabulary.json",
+          "blobSha": "fde63e147b4564b7bc3baf0c238864a379353ce9"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-05/vocabulary.json",
+          "blobSha": "0f8265390677677b2e55c49bed5410d36f74278b"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-06/vocabulary.json",
+          "blobSha": "6ba676d82bed813ff79d79e1f21b6be78cf20c3d"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-07/vocabulary.json",
+          "blobSha": "9da2c04f504deb41eb2f7c2a34e2099f6084b237"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-08/vocabulary.json",
+          "blobSha": "5ed96e77351215466085d5522f4545eb6b744773"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-09/vocabulary.json",
+          "blobSha": "89946a26962cebc10f802532172d92d515507063"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-10/vocabulary.json",
+          "blobSha": "43a38a66ec6d73767a04f05b708016a331e38c22"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-11/vocabulary.json",
+          "blobSha": "bdcac64853f739b379fcc265ebe16ea377e40592"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-12/vocabulary.json",
+          "blobSha": "e86e13b0aec186103f3c83ad5f832cf3b1d85c35"
+        },
+        {
+          "path": "courses/mathematics/pre-algebra/units/unit-13/vocabulary.json",
+          "blobSha": "ca9f84c43e1bf38841628a13649860219cf959fb"
+        }
+      ]
+    },
+    {
+      "path": "courses/science/biology-10",
+      "files": [
+        {
+          "path": "courses/science/biology-10/vocabulary.json",
+          "blobSha": "2d7bbb7cb292ba781d939db9f02e93361551018e"
+        }
+      ]
+    },
+    {
+      "path": "courses/science/chemistry-11",
+      "files": [
+        {
+          "path": "courses/science/chemistry-11/vocabulary.json",
+          "blobSha": "dca7cbf9ddc574552ff293e1ce5396d58876b57f"
+        }
+      ]
+    },
+    {
+      "path": "courses/science/physics-engineering-12",
+      "files": [
+        {
+          "path": "courses/science/physics-engineering-12/vocabulary.json",
+          "blobSha": "a482c0df50d87c3c648ce04b376a33456b8f136e"
+        }
+      ]
+    },
+    {
+      "path": "courses/social-studies/grade-10",
+      "files": [
+        {
+          "path": "courses/social-studies/grade-10/units/unit-01/vocabulary.json",
+          "blobSha": "0f29c25e3820f4fa1239cda0f36f3f665610c1b5"
+        },
+        {
+          "path": "courses/social-studies/grade-10/units/unit-02/vocabulary.json",
+          "blobSha": "2617960c64f5688dd7e0a00d994737e69e990db9"
+        },
+        {
+          "path": "courses/social-studies/grade-10/units/unit-03/vocabulary.json",
+          "blobSha": "a854d0a303067fe34d0a4b0078557e859aa05d22"
+        },
+        {
+          "path": "courses/social-studies/grade-10/units/unit-04/vocabulary.json",
+          "blobSha": "556f3929bcaa0ae9626e3432c6d21df3ec3b1762"
+        },
+        {
+          "path": "courses/social-studies/grade-10/units/unit-05/vocabulary.json",
+          "blobSha": "5941c1277c4b8405b624bee7130d81374d4962ca"
+        },
+        {
+          "path": "courses/social-studies/grade-10/units/unit-06/vocabulary.json",
+          "blobSha": "1098e04d2e6ea80a498442dc555fec06b627deeb"
+        },
+        {
+          "path": "courses/social-studies/grade-10/units/unit-07/vocabulary.json",
+          "blobSha": "76d009c3937cb3e7263351fbbba9ccb7bbc4e2fb"
+        },
+        {
+          "path": "courses/social-studies/grade-10/units/unit-08/vocabulary.json",
+          "blobSha": "ebe058eab751d96f60ba40f503e355a99fd33c6e"
+        }
+      ]
+    }
+  ],
+  "pendingDomains": [
+    "history",
+    "music",
+    "art",
+    "higher-learning",
+    "other school stages"
+  ]
+}
