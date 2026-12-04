@@ -1,0 +1,20 @@
+name: English vocabulary conservation
+on:
+  pull_request:
+    paths:
+      - 'data/vocabulary-federation/english-*.json'
+      - 'scripts/conserved-vocabulary-inventory.mjs'
+      - '.github/workflows/english-vocabulary-conservation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  conservation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/conserved-vocabulary-inventory.mjs language-arts > english-vocabulary-inventory.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: english-vocabulary-inventory
+          path: english-vocabulary-inventory.json
