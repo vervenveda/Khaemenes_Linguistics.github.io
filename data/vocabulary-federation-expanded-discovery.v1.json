@@ -1,0 +1,462 @@
+{
+  "schema": "khaemenes-expanded-vocabulary-discovery-v1",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "status": "discovered-not-content-reviewed",
+  "scope": "Filename discovery in five repository trees; not exhaustive content search",
+  "repositories": [
+    {
+      "repository": "vervenveda/Khaemenes_Higher_Learning.github.io",
+      "sourceTree": "d6c10df572567080f4b07e30181aba9a54c67c6c",
+      "files": [
+        {
+          "path": "courses/calculus-ii/units/unit-01/vocabulary.json",
+          "blobSha": "c1d60810ee9aacf2bd73bfd00f90fc5786c70d84",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-02/vocabulary.json",
+          "blobSha": "ed0b642ab2bdc41bd60280f1985d02d4bdd47a0d",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-03/vocabulary.json",
+          "blobSha": "78b34207d278abbeac42422ef8cf0e13af6698c3",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-04/vocabulary.json",
+          "blobSha": "75131a61cbf832a76930787e19be530333d477b7",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-05/vocabulary.json",
+          "blobSha": "03fb2a7c011f0384907f552c0cd38f45a66b46b9",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-06/vocabulary.json",
+          "blobSha": "e7ad3e50895be70d635c9074ff726e76de6b125c",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-07/vocabulary.json",
+          "blobSha": "fec3c8f67b4f4bf51ffe8ba297bba0d36ac24d51",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-08/vocabulary.json",
+          "blobSha": "70d12100f2e0ffdc19d35ea46aff142e49eb57aa",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-09/vocabulary.json",
+          "blobSha": "fa1bc0ba4dbe6603ff8fa3023b90f68e07ede742",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-10/vocabulary.json",
+          "blobSha": "043210bef788aa0b0b95c8d7e9828f1b5402cb44",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-11/vocabulary.json",
+          "blobSha": "d59f0c917302c98f84ce34b1e9206ae6546224ed",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-12/vocabulary.json",
+          "blobSha": "2be674724e925c0c17c4a1d04438f84484edfd25",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/calculus-ii/units/unit-13/vocabulary.json",
+          "blobSha": "acae9345b1c80cdf9c86f7f86c442aedea8dce1c",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-01/vocabulary.json",
+          "blobSha": "e17aef21a429676c20c332d68dc9bc703403efe1",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-02/vocabulary.json",
+          "blobSha": "99fd070cc26b185f33e02fcecdf941f54051baaf",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-03/vocabulary.json",
+          "blobSha": "6725585380cac8232f8a683948e51adca3c85d7e",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-04/vocabulary.json",
+          "blobSha": "c61b7d209094137ee69023370263b5ba2b0b42b0",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-05/vocabulary.json",
+          "blobSha": "a29b66664c463e3c853b80cd5c352f5a4a8fb5d2",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-06/vocabulary.json",
+          "blobSha": "f7ff5643b52bcca14c12f449a65de960134747ec",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-07/vocabulary.json",
+          "blobSha": "a9f7dcf0b9c0fae626657f113810a46690e51036",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-08/vocabulary.json",
+          "blobSha": "12e60c87af4e1f723d7abbc720aeb1e17bf8f3a8",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-09/vocabulary.json",
+          "blobSha": "a4f392ca168f9954562a3e69a0da65691bdf9cc7",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-10/vocabulary.json",
+          "blobSha": "c09960986cfdad935c46fed50f4ecfeb20e41e49",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-11/vocabulary.json",
+          "blobSha": "08f756874a3a96d409da47332cfd9f20c3feb458",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-12/vocabulary.json",
+          "blobSha": "38ebe5970799a5ab352ac83f133426153f8e2df6",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/discrete-mathematics/units/unit-13/vocabulary.json",
+          "blobSha": "b63060fd3591f606d6cd8d4ef3a850cb4c21194d",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-01/vocabulary.json",
+          "blobSha": "54cad68309da0143b436b8dd2258112d5624c483",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-02/vocabulary.json",
+          "blobSha": "dfc3cb855b4ef56f618efa13a7f9fa2ce4ccd194",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-03/vocabulary.json",
+          "blobSha": "916e28dcf25c40799d6d6e32023dcc21eb3e4524",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-04/vocabulary.json",
+          "blobSha": "1eb82a466d7078619175068c0e3a321baf2494ac",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-05/vocabulary.json",
+          "blobSha": "b4d23106d6d43da1c7d41b2dd8c8ca40473288cf",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-06/vocabulary.json",
+          "blobSha": "86b7a9dc667af3ae9323c68aefcc70009c344f47",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-07/vocabulary.json",
+          "blobSha": "475a7a6558643a22a69046f2eb81ff2b200b7c77",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-08/vocabulary.json",
+          "blobSha": "fd503235bf9633d9817c089fb45120e002e3ff22",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-09/vocabulary.json",
+          "blobSha": "32ef9b93251c74f6bcc4128694bb50aaca1559e9",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-10/vocabulary.json",
+          "blobSha": "05e4952eb26a3d5f5987169e10eaa03b3264e86f",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-11/vocabulary.json",
+          "blobSha": "770d6d97fa554629b29c237acb705c75e4dfc4b9",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-12/vocabulary.json",
+          "blobSha": "15cd57e0a141d5e9960763923e4745796ccdd50a",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/calculus-1/units/unit-13/vocabulary.json",
+          "blobSha": "39f61b925212f61fcf810d635f8e1d93f86f3783",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-01/vocabulary.json",
+          "blobSha": "d54cbe454a9dad715745d5a62712953d7961f2f6",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-02/vocabulary.json",
+          "blobSha": "d9e2404c10615b5bf0712055cbdecc8f07ed6ed0",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-03/vocabulary.json",
+          "blobSha": "ee76ba9eed22a2c1474490aa80a7afbe02227fd8",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-04/vocabulary.json",
+          "blobSha": "28e23f86211391845f7bdb369a792bbb8e2d6a61",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-05/vocabulary.json",
+          "blobSha": "bf426b97b189fbf5bb52524296ff0c22ddf6ef8c",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-06/vocabulary.json",
+          "blobSha": "c49e14672290a736127b580ee466646e574d0675",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-07/vocabulary.json",
+          "blobSha": "e1b95ae9816b9750a8810b3b77ef74a6ba52fc8e",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-08/vocabulary.json",
+          "blobSha": "a63b66186781a6414db465b20075ecfa9c8f6252",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-09/vocabulary.json",
+          "blobSha": "de4b7d3d13c851ffd65ae5118c12441f70d3ad7d",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-10/vocabulary.json",
+          "blobSha": "fce36158f9b793ed19f2ac53b1007769ac80c387",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-11/vocabulary.json",
+          "blobSha": "5a4f5b85560ca0a58483f8b950858c3f6d3b0de9",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-12/vocabulary.json",
+          "blobSha": "3295fcbbca60af283f0a0c0de7574e4e4c015070",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/mathematics/precalculus-trigonometry/units/unit-13/vocabulary.json",
+          "blobSha": "86d4cd62d2eb3ee47d80bc40e2a985c9ab8d9c9b",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/science/bio-101/vocabulary/vocabulary-framework.json",
+          "blobSha": "29405e79feb00b1788e21bf39a0bb0eede7c8e68",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/science/bio-101/vocabulary/weekly-map.json",
+          "blobSha": "7b5c59b50bcb4a8e4a5e30d11c16a866363d1740",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-01/vocabulary.json",
+          "blobSha": "f865227d079ca61759a76cde3d2e521963f96dab",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-02/vocabulary.json",
+          "blobSha": "cfd8bd6c8da58c8c193d584776fd0f55e424bc74",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-03/vocabulary.json",
+          "blobSha": "97269cd1fd5856f8250906d938ca4beffc182e56",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-04/vocabulary.json",
+          "blobSha": "41358cdfead58c107801eccc288b3204c477232a",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-05/vocabulary.json",
+          "blobSha": "7b9978a2d52722b87789a203227bad5ba9124445",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-06/vocabulary.json",
+          "blobSha": "4004fd37ed408d660101542d4e7df852fa7100ec",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-07/vocabulary.json",
+          "blobSha": "fc7be745c0bfb9d470aa4eba52ac80c6a8f9e835",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-08/vocabulary.json",
+          "blobSha": "13ea117ff045e238e56900970ed7c9faf76871ab",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-09/vocabulary.json",
+          "blobSha": "47d14466faa166ef64c0b44b1d1599755dc817cc",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-10/vocabulary.json",
+          "blobSha": "5bf36aa4a657f45753a1557957d3abca39b7196d",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-11/vocabulary.json",
+          "blobSha": "14edb576361baee09bf2c1256962a606feb4d402",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-12/vocabulary.json",
+          "blobSha": "049ba34afa4354a83b57016fa9bb0ab57d47af3c",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "courses/statistics/units/unit-13/vocabulary.json",
+          "blobSha": "1140fc78a35fe7ad2ff1319f3ab7065750a798cf",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        }
+      ]
+    },
+    {
+      "repository": "vervenveda/Khaemenes_Middle.github.io",
+      "sourceTree": "6c751f0bdc9bc78a7faa7a52d1490cd22884da81",
+      "files": [
+        {
+          "path": "grades/vocabulary-studio/grade-06-weeks-05-36.json",
+          "blobSha": "618f5896ad407fd94802b24bdbbb85cc964cc345",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "grades/vocabulary-studio/grade-07-weeks-05-36.json",
+          "blobSha": "65f5fa1e94a477ad6db42995dbb2501990acad84",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "grades/vocabulary-studio/grade-08-weeks-05-36.json",
+          "blobSha": "3784afccb0045605a56f6f03139185ff71874ac9",
+          "format": "json",
+          "reviewStatus": "discovered-not-content-reviewed"
+        },
+        {
+          "path": "grades/vocabulary-studio/index.html",
+          "blobSha": "8b38ef08f4dcefa620de684ebd8b9d4d13259e83",
+          "format": "html",
+          "reviewStatus": "discovered-not-content-reviewed"
+        }
+      ]
+    },
+    {
+      "repository": "vervenveda/bazaarart.github.io",
+      "sourceTree": "676e29370abb865f4c904e4b48298ff90a253500",
+      "files": []
+    },
+    {
+      "repository": "vervenveda/the_refrain.github.io",
+      "sourceTree": "dac2746110dfbc24eeea202303b0ed7d9c35f9ce",
+      "files": []
+    },
+    {
+      "repository": "vervenveda/myartgallery.github.io",
+      "sourceTree": "9f7255c46f9d359614f77962939e3cebd9c2a8a5",
+      "files": []
+    }
+  ]
+}
