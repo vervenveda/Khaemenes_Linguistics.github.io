@@ -1,0 +1,21 @@
+name: Vocabulary federation inventory
+on:
+  pull_request:
+    paths:
+      - 'data/vocabulary-federation-discovery.v1.json'
+      - 'data/curriculum-vocabulary/**'
+      - 'scripts/vocabulary-federation-inventory.mjs'
+      - '.github/workflows/vocabulary-federation-inventory.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/vocabulary-federation-inventory.mjs > vocabulary-federation.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vocabulary-federation-v1
+          path: vocabulary-federation.json
