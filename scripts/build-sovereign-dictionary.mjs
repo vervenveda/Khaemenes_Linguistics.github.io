@@ -3,15 +3,14 @@
  * No network, runtime dependencies, or writes unless explicit --write.
  */
 import fs from "node:fs";
+import {validateDictionary} from "./validate-dictionary-manifest.mjs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const sourcePath=path.join(root,"data/sovereign-dictionary.v1.json");
 const outputPath=path.join(root,"assets/sovereign-dictionary.generated.js");
 const source=JSON.parse(fs.readFileSync(sourcePath,"utf8"));
-if(source.schema!=="khaemenes-sovereign-dictionary"||source.version!==1||source.entries?.length!==434||
- source.creativeVocabulary?.length!==553||source.entries.filter(e=>e.provenance?.path==="assets/dictionary.js").length!==37)
- throw Error("Unexpected canonical dictionary source: refusing distribution build");
+validateDictionary(source);
 const output=`/* Generated derivative of data/sovereign-dictionary.v1.json — do not edit independently.
  * Deterministic, static, offline, no network; regenerate with scripts/build-sovereign-dictionary.mjs.
  */

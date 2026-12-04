@@ -1,0 +1,23 @@
+name: Dictionary expansion manifest
+on:
+  pull_request:
+    paths:
+      - 'data/sovereign-dictionary*.json'
+      - 'assets/sovereign-dictionary.generated.js'
+      - 'scripts/validate-dictionary-manifest.mjs'
+      - 'scripts/dictionary-manifest.test.mjs'
+      - 'scripts/audit-dictionary.mjs'
+      - 'scripts/build-sovereign-dictionary.mjs'
+      - '.github/workflows/dictionary-expansion-manifest.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/dictionary-manifest.test.mjs
+      - run: node scripts/build-sovereign-dictionary.mjs
+      - run: node scripts/audit-dictionary.mjs
+      - run: node scripts/audit-translation-trust.mjs
