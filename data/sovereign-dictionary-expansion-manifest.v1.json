@@ -1,0 +1,34 @@
+{
+  "schema": "khaemenes-dictionary-expansion-manifest-v1",
+  "canonicalPath": "data/sovereign-dictionary.v1.json",
+  "baselineRef": "d348b6b006eb36e3e1aa057c8be29546cd9c207b",
+  "baseline": {
+    "entries": 434,
+    "creative": 553,
+    "sources": 11,
+    "defined": 397,
+    "bilingual": 37,
+    "relatedLinks": 234,
+    "entriesWithRelated": 221
+  },
+  "policy": {
+    "appendOnlyBaseline": true,
+    "canonicalSchemaVersion": 1,
+    "creativeSeparate": true,
+    "automaticPromotion": false,
+    "allowedTranslationLanguages": [
+      "es",
+      "fr",
+      "ar",
+      "zh",
+      "de",
+      "ru",
+      "pt",
+      "hi",
+      "ja",
+      "ko",
+      "it",
+      "bn"
+    ]
+  }
+}
