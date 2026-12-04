@@ -1,0 +1,1000 @@
+{
+  "schema": "khaemenes-curriculum-source-conservation-v1",
+  "repository": "vervenveda/Khaemenes_High.github.io",
+  "sourceTree": "38e906a3880f886f4820b65c5d085af58e24f62b",
+  "subject": "social-studies",
+  "course": "grade-10",
+  "runtimeAuthority": false,
+  "publicationApproved": false,
+  "status": "source-attributed-unreviewed",
+  "files": [
+    {
+      "path": "courses/social-studies/grade-10/units/unit-01/vocabulary.json",
+      "blobSha": "0f29c25e3820f4fa1239cda0f36f3f665610c1b5",
+      "source": {
+        "unit": 1,
+        "title": "Foundations and Founding",
+        "subject": "United States History Honors",
+        "terms": [
+          {
+            "term": "historiography",
+            "definition": "The study of how history is researched, interpreted, and written.",
+            "week": 1
+          },
+          {
+            "term": "periodization",
+            "definition": "Dividing history into named eras to make change over time easier to study.",
+            "week": 1
+          },
+          {
+            "term": "primary source",
+            "definition": "Evidence created by people who lived during the period under study.",
+            "week": 1
+          },
+          {
+            "term": "corroboration",
+            "definition": "Testing a source by comparing it with independent evidence.",
+            "week": 1
+          },
+          {
+            "term": "historical context",
+            "definition": "The conditions and ideas surrounding an event or source.",
+            "week": 1
+          },
+          {
+            "term": "Columbian Exchange",
+            "definition": "The movement of plants, animals, diseases, people, and ideas between hemispheres after 1492.",
+            "week": 2
+          },
+          {
+            "term": "sovereignty",
+            "definition": "The authority of a people or government to govern itself.",
+            "week": 2
+          },
+          {
+            "term": "settler colonialism",
+            "definition": "Colonization aimed at permanent settlement and control of Indigenous land.",
+            "week": 2
+          },
+          {
+            "term": "mercantilism",
+            "definition": "An economic policy linking colonies to the wealth and power of an imperial state.",
+            "week": 2
+          },
+          {
+            "term": "indentured servitude",
+            "definition": "Labor performed for a fixed term in exchange for passage, support, or debt repayment.",
+            "week": 2
+          },
+          {
+            "term": "republicanism",
+            "definition": "The belief that government should serve the public good through representatives and civic virtue.",
+            "week": 3
+          },
+          {
+            "term": "natural rights",
+            "definition": "Rights understood as inherent to human beings rather than granted by rulers.",
+            "week": 3
+          },
+          {
+            "term": "popular sovereignty",
+            "definition": "The principle that legitimate government rests on the consent of the governed.",
+            "week": 3
+          },
+          {
+            "term": "boycott",
+            "definition": "Collective refusal to buy goods or participate in activity as political pressure.",
+            "week": 3
+          },
+          {
+            "term": "loyalist",
+            "definition": "A colonist who remained loyal to Britain during the American Revolution.",
+            "week": 3
+          },
+          {
+            "term": "federalism",
+            "definition": "A system dividing authority between national and state governments.",
+            "week": 4
+          },
+          {
+            "term": "separation of powers",
+            "definition": "Division of governmental powers among branches.",
+            "week": 4
+          },
+          {
+            "term": "checks and balances",
+            "definition": "Constitutional mechanisms allowing branches to restrain one another.",
+            "week": 4
+          },
+          {
+            "term": "ratification",
+            "definition": "Formal approval of a constitution, treaty, or amendment.",
+            "week": 4
+          },
+          {
+            "term": "judicial review",
+            "definition": "The power of courts to assess whether government action is constitutional.",
+            "week": 4
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/social-studies/grade-10/units/unit-02/vocabulary.json",
+      "blobSha": "2617960c64f5688dd7e0a00d994737e69e990db9",
+      "source": {
+        "unit": 2,
+        "title": "Expansion, Sectionalism, and Civil War",
+        "subject": "United States History Honors",
+        "terms": [
+          {
+            "term": "market revolution",
+            "definition": "The growth of commercial agriculture, factories, transportation, and national markets.",
+            "week": 5
+          },
+          {
+            "term": "suffrage",
+            "definition": "The legal right to vote.",
+            "week": 5
+          },
+          {
+            "term": "mass politics",
+            "definition": "Political participation organized through broad parties, campaigns, and popular media.",
+            "week": 5
+          },
+          {
+            "term": "reform movement",
+            "definition": "Organized effort to change social, political, or economic conditions.",
+            "week": 5
+          },
+          {
+            "term": "temperance",
+            "definition": "A movement to reduce or prohibit alcohol consumption.",
+            "week": 5
+          },
+          {
+            "term": "Manifest Destiny",
+            "definition": "The nineteenth-century belief that U.S. continental expansion was justified or inevitable.",
+            "week": 6
+          },
+          {
+            "term": "Indian Removal",
+            "definition": "Federal and state policies forcing Indigenous peoples from eastern homelands.",
+            "week": 6
+          },
+          {
+            "term": "annexation",
+            "definition": "Formal incorporation of territory into a state.",
+            "week": 6
+          },
+          {
+            "term": "cession",
+            "definition": "Transfer of territory, often through treaty.",
+            "week": 6
+          },
+          {
+            "term": "sovereignty",
+            "definition": "Independent governing authority.",
+            "week": 6
+          },
+          {
+            "term": "abolitionism",
+            "definition": "The movement to end slavery.",
+            "week": 7
+          },
+          {
+            "term": "sectionalism",
+            "definition": "Strong regional loyalty that can override national unity.",
+            "week": 7
+          },
+          {
+            "term": "slave power",
+            "definition": "An abolitionist term for the political influence of slaveholders.",
+            "week": 7
+          },
+          {
+            "term": "popular sovereignty",
+            "definition": "Allowing territorial voters to decide an issue such as slavery.",
+            "week": 7
+          },
+          {
+            "term": "fugitive slave law",
+            "definition": "Federal law requiring the return of people claimed as escaped slaves.",
+            "week": 7
+          },
+          {
+            "term": "emancipation proclamation",
+            "definition": "The 1863 executive order declaring freedom for enslaved people in areas in rebellion.",
+            "week": 8
+          },
+          {
+            "term": "contraband policy",
+            "definition": "Union treatment of escaped enslaved people as seized enemy property before broader emancipation policy.",
+            "week": 8
+          },
+          {
+            "term": "total war",
+            "definition": "Mobilization aimed at an opponent’s military capacity, economy, infrastructure, and public will.",
+            "week": 8
+          },
+          {
+            "term": "habeas corpus",
+            "definition": "Protection against unlawful detention.",
+            "week": 8
+          },
+          {
+            "term": "conscription",
+            "definition": "Compulsory military service.",
+            "week": 8
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/social-studies/grade-10/units/unit-03/vocabulary.json",
+      "blobSha": "a854d0a303067fe34d0a4b0078557e859aa05d22",
+      "source": {
+        "unit": 3,
+        "title": "Reconstruction and Industrial America",
+        "subject": "United States History Honors",
+        "terms": [
+          {
+            "term": "Reconstruction",
+            "definition": "The post-Civil War process of restoring the Union and redefining freedom and citizenship.",
+            "week": 9
+          },
+          {
+            "term": "Fourteenth Amendment",
+            "definition": "The amendment establishing birthright citizenship, due process, and equal protection.",
+            "week": 9
+          },
+          {
+            "term": "Fifteenth Amendment",
+            "definition": "The amendment prohibiting voting discrimination based on race, color, or previous servitude.",
+            "week": 9
+          },
+          {
+            "term": "Freedmen’s Bureau",
+            "definition": "A federal agency supporting formerly enslaved people and war refugees.",
+            "week": 9
+          },
+          {
+            "term": "sharecropping",
+            "definition": "An agricultural labor system in which tenants paid landowners with a share of crops.",
+            "week": 9
+          },
+          {
+            "term": "reservation",
+            "definition": "Land designated by the federal government for Native nations, often through coercive policy.",
+            "week": 10
+          },
+          {
+            "term": "allotment",
+            "definition": "Division of communally held tribal land into individual parcels under federal policy.",
+            "week": 10
+          },
+          {
+            "term": "Homestead Act",
+            "definition": "A federal law offering western land to eligible settlers who met conditions.",
+            "week": 10
+          },
+          {
+            "term": "Exoduster",
+            "definition": "An African American migrant who moved from the South to the West after Reconstruction.",
+            "week": 10
+          },
+          {
+            "term": "New South",
+            "definition": "A postwar vision of a diversified, industrializing southern economy.",
+            "week": 10
+          },
+          {
+            "term": "corporation",
+            "definition": "A legally recognized organization that can own property, enter contracts, and limit investor liability.",
+            "week": 11
+          },
+          {
+            "term": "monopoly",
+            "definition": "Dominant control of a market by one firm or coordinated group.",
+            "week": 11
+          },
+          {
+            "term": "vertical integration",
+            "definition": "Control of multiple stages of production and distribution.",
+            "week": 11
+          },
+          {
+            "term": "collective bargaining",
+            "definition": "Negotiation between workers and employers through representatives.",
+            "week": 11
+          },
+          {
+            "term": "strike",
+            "definition": "Organized refusal to work in order to press demands.",
+            "week": 11
+          },
+          {
+            "term": "Jim Crow",
+            "definition": "A system of laws and customs enforcing racial segregation and white supremacy.",
+            "week": 12
+          },
+          {
+            "term": "disfranchisement",
+            "definition": "The removal or obstruction of voting rights.",
+            "week": 12
+          },
+          {
+            "term": "poll tax",
+            "definition": "A tax used in some states as a condition for voting.",
+            "week": 12
+          },
+          {
+            "term": "Populism",
+            "definition": "A late nineteenth-century movement seeking political and economic reform for farmers and workers.",
+            "week": 12
+          },
+          {
+            "term": "political machine",
+            "definition": "An organization that exchanges services or patronage for political support.",
+            "week": 12
+          },
+          {
+            "term": "Progressivism",
+            "definition": "A diverse reform movement seeking responses to industrial and urban problems.",
+            "week": 13
+          },
+          {
+            "term": "muckraker",
+            "definition": "A journalist who investigated corruption or harmful conditions.",
+            "week": 13
+          },
+          {
+            "term": "initiative",
+            "definition": "A process allowing voters to propose laws.",
+            "week": 13
+          },
+          {
+            "term": "referendum",
+            "definition": "A direct vote on a proposed law or policy.",
+            "week": 13
+          },
+          {
+            "term": "recall",
+            "definition": "A process for removing an elected official before the end of a term.",
+            "week": 13
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/social-studies/grade-10/units/unit-04/vocabulary.json",
+      "blobSha": "556f3929bcaa0ae9626e3432c6d21df3ec3b1762",
+      "source": {
+        "unit": 4,
+        "title": "The United States and the World",
+        "subject": "United States History Honors",
+        "terms": [
+          {
+            "term": "imperialism",
+            "definition": "The extension of political, military, or economic control over other peoples or territories.",
+            "week": 14
+          },
+          {
+            "term": "yellow journalism",
+            "definition": "Sensationalized reporting designed to attract attention and shape opinion.",
+            "week": 14
+          },
+          {
+            "term": "protectorate",
+            "definition": "A territory that retains formal government while a stronger state controls key affairs.",
+            "week": 14
+          },
+          {
+            "term": "Open Door Policy",
+            "definition": "A U.S. policy favoring equal commercial access in China.",
+            "week": 14
+          },
+          {
+            "term": "anti-imperialism",
+            "definition": "Opposition to colonial expansion or imperial rule.",
+            "week": 14
+          },
+          {
+            "term": "neutrality",
+            "definition": "A policy of not taking part in a war between other states.",
+            "week": 15
+          },
+          {
+            "term": "unrestricted submarine warfare",
+            "definition": "Submarine attacks without traditional warning or search procedures.",
+            "week": 15
+          },
+          {
+            "term": "Selective Service",
+            "definition": "The system used to draft men for military service.",
+            "week": 15
+          },
+          {
+            "term": "Great Migration",
+            "definition": "The movement of millions of Black Americans from the South to other regions.",
+            "week": 15
+          },
+          {
+            "term": "Espionage Act",
+            "definition": "A 1917 law penalizing interference with military operations and certain national-defense information.",
+            "week": 15
+          },
+          {
+            "term": "consumer credit",
+            "definition": "Borrowing used to purchase goods and services.",
+            "week": 16
+          },
+          {
+            "term": "mass culture",
+            "definition": "Widely shared entertainment and consumer practices distributed through national media.",
+            "week": 16
+          },
+          {
+            "term": "Harlem Renaissance",
+            "definition": "A major flowering of Black arts, literature, music, and thought centered in Harlem and beyond.",
+            "week": 16
+          },
+          {
+            "term": "quota system",
+            "definition": "Immigration limits based on numerical or national-origin rules.",
+            "week": 16
+          },
+          {
+            "term": "fundamentalism",
+            "definition": "A religious movement emphasizing strict adherence to foundational beliefs or texts.",
+            "week": 16
+          },
+          {
+            "term": "stock-market crash",
+            "definition": "A rapid, severe decline in stock prices.",
+            "week": 17
+          },
+          {
+            "term": "bank run",
+            "definition": "A surge of withdrawals caused by fear that a bank will fail.",
+            "week": 17
+          },
+          {
+            "term": "deflation",
+            "definition": "A sustained decline in the general price level.",
+            "week": 17
+          },
+          {
+            "term": "unemployment",
+            "definition": "The condition of seeking work but lacking a job.",
+            "week": 17
+          },
+          {
+            "term": "Dust Bowl",
+            "definition": "Severe drought and soil erosion affecting the Great Plains during the 1930s.",
+            "week": 17
+          },
+          {
+            "term": "New Deal",
+            "definition": "The programs and reforms of Franklin D. Roosevelt’s administration responding to the Depression.",
+            "week": 18
+          },
+          {
+            "term": "recovery",
+            "definition": "Policies intended to restore production and employment.",
+            "week": 18
+          },
+          {
+            "term": "reform",
+            "definition": "Structural change designed to reduce future risk or abuse.",
+            "week": 18
+          },
+          {
+            "term": "Social Security",
+            "definition": "A federal social-insurance system established in 1935.",
+            "week": 18
+          },
+          {
+            "term": "collective bargaining",
+            "definition": "Negotiation between employees and employers through representatives.",
+            "week": 18
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/social-studies/grade-10/units/unit-05/vocabulary.json",
+      "blobSha": "5941c1277c4b8405b624bee7130d81374d4962ca",
+      "source": {
+        "unit": 5,
+        "title": "World War II and the Early Cold War",
+        "subject": "United States History Honors",
+        "terms": [
+          {
+            "term": "isolationism",
+            "definition": "A preference for limiting political or military involvement abroad.",
+            "week": 19
+          },
+          {
+            "term": "Neutrality Acts",
+            "definition": "1930s laws intended to restrict U.S. involvement in foreign wars.",
+            "week": 19
+          },
+          {
+            "term": "Lend-Lease",
+            "definition": "A program supplying defense materials to countries considered vital to U.S. security.",
+            "week": 19
+          },
+          {
+            "term": "arsenal of democracy",
+            "definition": "The idea that U.S. industrial production would support nations fighting aggression.",
+            "week": 19
+          },
+          {
+            "term": "Pearl Harbor",
+            "definition": "The Japanese attack on the U.S. Pacific Fleet in Hawaiʻi on December 7, 1941.",
+            "week": 19
+          },
+          {
+            "term": "genocide",
+            "definition": "The intentional destruction, in whole or in part, of a national, ethnic, racial, or religious group.",
+            "week": 20
+          },
+          {
+            "term": "Holocaust",
+            "definition": "The systematic persecution and murder of six million Jews and millions of other victims by Nazi Germany and collaborators.",
+            "week": 20
+          },
+          {
+            "term": "rationing",
+            "definition": "Government allocation of scarce goods.",
+            "week": 20
+          },
+          {
+            "term": "double V campaign",
+            "definition": "A Black American campaign for victory against fascism abroad and racism at home.",
+            "week": 20
+          },
+          {
+            "term": "D-Day",
+            "definition": "The Allied invasion of Normandy on June 6, 1944.",
+            "week": 20
+          },
+          {
+            "term": "Cold War",
+            "definition": "A prolonged geopolitical conflict short of direct full-scale war between the United States and Soviet Union.",
+            "week": 21
+          },
+          {
+            "term": "containment",
+            "definition": "A strategy aimed at limiting the expansion of Soviet influence or communism.",
+            "week": 21
+          },
+          {
+            "term": "Truman Doctrine",
+            "definition": "A policy pledging support to governments resisting coercion or armed minorities.",
+            "week": 21
+          },
+          {
+            "term": "Marshall Plan",
+            "definition": "U.S. economic assistance for European recovery.",
+            "week": 21
+          },
+          {
+            "term": "NATO",
+            "definition": "The North Atlantic Treaty Organization, a collective-defense alliance formed in 1949.",
+            "week": 21
+          },
+          {
+            "term": "GI Bill",
+            "definition": "Federal benefits supporting veterans’ education, home loans, and transition to civilian life.",
+            "week": 22
+          },
+          {
+            "term": "suburbanization",
+            "definition": "Population and development growth outside central cities.",
+            "week": 22
+          },
+          {
+            "term": "baby boom",
+            "definition": "The major increase in births after World War II.",
+            "week": 22
+          },
+          {
+            "term": "redlining",
+            "definition": "Discriminatory lending and investment practices associated with neighborhood racial classifications.",
+            "week": 22
+          },
+          {
+            "term": "interstate highway system",
+            "definition": "A federally supported national network of limited-access highways.",
+            "week": 22
+          },
+          {
+            "term": "civil disobedience",
+            "definition": "Public, nonviolent violation of law to protest injustice.",
+            "week": 23
+          },
+          {
+            "term": "NAACP",
+            "definition": "The National Association for the Advancement of Colored People.",
+            "week": 23
+          },
+          {
+            "term": "Brown v. Board of Education",
+            "definition": "The 1954 Supreme Court decision rejecting state-mandated school segregation.",
+            "week": 23
+          },
+          {
+            "term": "Montgomery Bus Boycott",
+            "definition": "The 1955–1956 mass protest against segregated buses in Montgomery, Alabama.",
+            "week": 23
+          },
+          {
+            "term": "mass meeting",
+            "definition": "A large community gathering used to deliberate and organize.",
+            "week": 23
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/social-studies/grade-10/units/unit-06/vocabulary.json",
+      "blobSha": "1098e04d2e6ea80a498442dc555fec06b627deeb",
+      "source": {
+        "unit": 6,
+        "title": "Rights, Reform, and Conflict",
+        "subject": "United States History Honors",
+        "terms": [
+          {
+            "term": "sit-in",
+            "definition": "A protest in which participants occupy a space and refuse to leave.",
+            "week": 24
+          },
+          {
+            "term": "Freedom Rides",
+            "definition": "Interracial bus journeys challenging segregation in interstate travel.",
+            "week": 24
+          },
+          {
+            "term": "SNCC",
+            "definition": "The Student Nonviolent Coordinating Committee.",
+            "week": 24
+          },
+          {
+            "term": "Civil Rights Act of 1964",
+            "definition": "A federal law prohibiting discrimination in major areas of public life and employment.",
+            "week": 24
+          },
+          {
+            "term": "Voting Rights Act of 1965",
+            "definition": "A federal law targeting racial discrimination in voting.",
+            "week": 24
+          },
+          {
+            "term": "Great Society",
+            "definition": "Lyndon Johnson’s domestic reform agenda addressing poverty, health, education, cities, and rights.",
+            "week": 25
+          },
+          {
+            "term": "Medicare",
+            "definition": "Federal health insurance primarily for older Americans.",
+            "week": 25
+          },
+          {
+            "term": "Medicaid",
+            "definition": "Joint federal-state health coverage for eligible low-income people.",
+            "week": 25
+          },
+          {
+            "term": "War on Poverty",
+            "definition": "Federal programs aimed at reducing poverty and expanding opportunity.",
+            "week": 25
+          },
+          {
+            "term": "Immigration and Nationality Act of 1965",
+            "definition": "A law ending national-origin quotas and reshaping immigration policy.",
+            "week": 25
+          },
+          {
+            "term": "domino theory",
+            "definition": "The belief that communist victory in one country would encourage nearby countries to follow.",
+            "week": 26
+          },
+          {
+            "term": "Gulf of Tonkin Resolution",
+            "definition": "A 1964 congressional resolution granting broad authority for military action in Southeast Asia.",
+            "week": 26
+          },
+          {
+            "term": "guerrilla warfare",
+            "definition": "Irregular warfare using mobility, local knowledge, and dispersed forces.",
+            "week": 26
+          },
+          {
+            "term": "credibility gap",
+            "definition": "Distrust caused by differences between official statements and observed reality.",
+            "week": 26
+          },
+          {
+            "term": "Vietnamization",
+            "definition": "A policy shifting more combat responsibility to South Vietnamese forces.",
+            "week": 26
+          },
+          {
+            "term": "Watergate",
+            "definition": "The political scandal involving the Nixon administration and abuses of power.",
+            "week": 27
+          },
+          {
+            "term": "executive privilege",
+            "definition": "A claimed presidential power to withhold certain internal communications.",
+            "week": 27
+          },
+          {
+            "term": "stagflation",
+            "definition": "The combination of high inflation, weak growth, and unemployment.",
+            "week": 27
+          },
+          {
+            "term": "oil shock",
+            "definition": "A sudden disruption or price increase in petroleum supply.",
+            "week": 27
+          },
+          {
+            "term": "Environmental Protection Agency",
+            "definition": "The federal agency established in 1970 to implement environmental law.",
+            "week": 27
+          },
+          {
+            "term": "New Right",
+            "definition": "A coalition of conservative activists emphasizing markets, anticommunism, social issues, and limited government.",
+            "week": 28
+          },
+          {
+            "term": "supply-side economics",
+            "definition": "The view that lower taxes and regulation can encourage investment and production.",
+            "week": 28
+          },
+          {
+            "term": "deregulation",
+            "definition": "Reduction or removal of government rules governing an industry.",
+            "week": 28
+          },
+          {
+            "term": "Strategic Defense Initiative",
+            "definition": "A proposed missile-defense research program announced in 1983.",
+            "week": 28
+          },
+          {
+            "term": "glasnost",
+            "definition": "Soviet policy of greater openness under Mikhail Gorbachev.",
+            "week": 28
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/social-studies/grade-10/units/unit-07/vocabulary.json",
+      "blobSha": "76d009c3937cb3e7263351fbbba9ccb7bbc4e2fb",
+      "source": {
+        "unit": 7,
+        "title": "Contemporary United States",
+        "subject": "United States History Honors",
+        "terms": [
+          {
+            "term": "globalization",
+            "definition": "The intensification of cross-border economic, cultural, political, and technological connections.",
+            "week": 29
+          },
+          {
+            "term": "deindustrialization",
+            "definition": "The decline or relocation of manufacturing employment and capacity in a region.",
+            "week": 29
+          },
+          {
+            "term": "information economy",
+            "definition": "Economic activity centered on data, communication, services, and knowledge.",
+            "week": 29
+          },
+          {
+            "term": "free-trade agreement",
+            "definition": "A treaty reducing barriers to trade among participating countries.",
+            "week": 29
+          },
+          {
+            "term": "digital divide",
+            "definition": "Unequal access to computers, connectivity, and digital skills.",
+            "week": 29
+          },
+          {
+            "term": "divided government",
+            "definition": "Control of the executive and legislative branches by different political parties.",
+            "week": 30
+          },
+          {
+            "term": "culture war",
+            "definition": "Political conflict over social values, identity, religion, and public institutions.",
+            "week": 30
+          },
+          {
+            "term": "welfare reform",
+            "definition": "Changes to public-assistance programs emphasizing time limits, work, and state administration.",
+            "week": 30
+          },
+          {
+            "term": "impeachment",
+            "definition": "A formal legislative accusation that may lead to removal of an official.",
+            "week": 30
+          },
+          {
+            "term": "humanitarian intervention",
+            "definition": "Use of diplomatic, economic, or military power to prevent or respond to severe human suffering.",
+            "week": 30
+          },
+          {
+            "term": "terrorism",
+            "definition": "Violence or threat of violence against civilians intended to achieve political aims.",
+            "week": 31
+          },
+          {
+            "term": "Authorization for Use of Military Force",
+            "definition": "A congressional authorization permitting specified presidential military action.",
+            "week": 31
+          },
+          {
+            "term": "Patriot Act",
+            "definition": "A 2001 law expanding and revising surveillance, investigation, and information-sharing authorities.",
+            "week": 31
+          },
+          {
+            "term": "preemption",
+            "definition": "Acting against a perceived threat before an attack occurs.",
+            "week": 31
+          },
+          {
+            "term": "insurgency",
+            "definition": "An organized rebellion against an established authority.",
+            "week": 31
+          },
+          {
+            "term": "subprime mortgage",
+            "definition": "A home loan made to a borrower with higher assessed credit risk.",
+            "week": 32
+          },
+          {
+            "term": "securitization",
+            "definition": "Pooling financial assets and selling claims on their cash flows.",
+            "week": 32
+          },
+          {
+            "term": "systemic risk",
+            "definition": "Risk that failure in one part of a system can destabilize the whole system.",
+            "week": 32
+          },
+          {
+            "term": "bailout",
+            "definition": "Government support intended to prevent collapse of an institution or system.",
+            "week": 32
+          },
+          {
+            "term": "foreclosure",
+            "definition": "Legal loss of property after failure to meet mortgage obligations.",
+            "week": 32
+          },
+          {
+            "term": "historical distance",
+            "definition": "The time and perspective available between an event and later interpretation.",
+            "week": 33
+          },
+          {
+            "term": "misinformation",
+            "definition": "False or inaccurate information shared without necessarily intending harm.",
+            "week": 33
+          },
+          {
+            "term": "disinformation",
+            "definition": "False information deliberately created or spread to deceive.",
+            "week": 33
+          },
+          {
+            "term": "platform",
+            "definition": "A digital service that hosts, organizes, or distributes user content.",
+            "week": 33
+          },
+          {
+            "term": "public health emergency",
+            "definition": "A serious health event requiring coordinated public action.",
+            "week": 33
+          }
+        ]
+      }
+    },
+    {
+      "path": "courses/social-studies/grade-10/units/unit-08/vocabulary.json",
+      "blobSha": "ebe058eab751d96f60ba40f503e355a99fd33c6e",
+      "source": {
+        "unit": 8,
+        "title": "Constitutional and Civic Synthesis",
+        "subject": "United States History Honors",
+        "terms": [
+          {
+            "term": "incorporation",
+            "definition": "Application of Bill of Rights protections to states through the Fourteenth Amendment.",
+            "week": 34
+          },
+          {
+            "term": "precedent",
+            "definition": "A prior judicial decision used to guide later cases.",
+            "week": 34
+          },
+          {
+            "term": "strict scrutiny",
+            "definition": "A demanding judicial test applied to certain classifications or fundamental rights.",
+            "week": 34
+          },
+          {
+            "term": "standing",
+            "definition": "A legal requirement that a party show a sufficient stake in a dispute.",
+            "week": 34
+          },
+          {
+            "term": "federal preemption",
+            "definition": "Displacement of state law by valid federal law.",
+            "week": 34
+          },
+          {
+            "term": "primary election",
+            "definition": "An election used to select party nominees or narrow candidates.",
+            "week": 35
+          },
+          {
+            "term": "general election",
+            "definition": "An election in which voters choose among nominees for office.",
+            "week": 35
+          },
+          {
+            "term": "interest group",
+            "definition": "An organization seeking to influence public policy.",
+            "week": 35
+          },
+          {
+            "term": "public opinion",
+            "definition": "Measured attitudes held by members of a population.",
+            "week": 35
+          },
+          {
+            "term": "policy analysis",
+            "definition": "Systematic comparison of a problem, alternatives, evidence, tradeoffs, and implementation.",
+            "week": 35
+          },
+          {
+            "term": "civic capstone",
+            "definition": "A culminating investigation applying disciplinary knowledge to a public problem.",
+            "week": 36
+          },
+          {
+            "term": "stakeholder",
+            "definition": "A person or group affected by or able to influence a decision.",
+            "week": 36
+          },
+          {
+            "term": "policy option",
+            "definition": "A specific course of action available to decision makers.",
+            "week": 36
+          },
+          {
+            "term": "tradeoff",
+            "definition": "A benefit sacrificed or cost accepted when choosing among alternatives.",
+            "week": 36
+          },
+          {
+            "term": "public record",
+            "definition": "Government information legally available for public inspection, subject to exemptions.",
+            "week": 36
+          }
+        ]
+      }
+    }
+  ]
+}
