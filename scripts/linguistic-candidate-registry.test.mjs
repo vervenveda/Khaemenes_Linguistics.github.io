@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {buildRegistry} from './linguistic-candidate-registry.mjs';
+const r=buildRegistry();
+assert.equal(r.runtimeAuthority,false);assert.equal(r.publicationApproved,false);
+assert.ok(r.counts.conserved>=1300);assert.ok(r.counts.editorial>=115);
+assert.equal(new Set(r.rows.map(x=>x.id)).size,r.rows.length);
+assert.ok(r.rows.every(x=>x.reviewStatus==='unreviewed'&&!x.runtimeAuthority&&!x.publicationApproved&&x.provenance.sha256.length===64));
+assert.ok(r.reviewGroups.some(x=>x.headword==='range'&&x.contextVariants>1));
+assert.deepEqual(buildRegistry(),r);
+console.log('CANDIDATE_REGISTRY=PASS',r.counts);
