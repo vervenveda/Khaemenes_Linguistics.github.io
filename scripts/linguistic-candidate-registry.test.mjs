@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import {buildRegistry} from './linguistic-candidate-registry.mjs';
+import {buildRegistry,resolveEditorialContext} from './linguistic-candidate-registry.mjs';
 const r=buildRegistry();
 assert.equal(r.runtimeAuthority,false);assert.equal(r.publicationApproved,false);
 assert.ok(r.counts.conserved>=1300);assert.ok(r.counts.editorial>=115);
@@ -8,3 +8,21 @@ assert.ok(r.rows.every(x=>x.reviewStatus==='unreviewed'&&!x.runtimeAuthority&&!x
 assert.ok(r.reviewGroups.some(x=>x.headword==='range'&&x.contextVariants>1));
 assert.deepEqual(buildRegistry(),r);
 console.log('CANDIDATE_REGISTRY=PASS',r.counts);
+
+const recovered=r.rows.find(x=>x.kind==='editorial-translation-proposal'&&x.term==='quadratic function'&&x.provenance.path.endsWith('advanced-algebra-01.v1.json'));
+assert.ok(recovered);
+assert.equal(recovered.context,'A degree-two polynomial function.');
+assert.equal(recovered.contextOrigin,'source-definition');
+assert.equal(recovered.contextReferences.length,1);
+assert.equal(Object.keys(recovered.translations).length,8);
+assert.equal(recovered.publicationApproved,false);
+const ref=recovered.contextReferences[0];
+assert.throws(()=>resolveEditorialContext({contexts:[]},true),/Missing mathematics/);
+assert.throws(()=>resolveEditorialContext({contexts:[{...ref,definition:''}]},true),/Invalid mathematics/);
+assert.throws(()=>resolveEditorialContext({contexts:[ref,{...ref,definition:'Distinct sense'}]},true),/Ambiguous mathematics/);
+assert.equal(resolveEditorialContext({contexts:[ref,ref]},true).context,ref.definition);
+assert.equal(resolveEditorialContext({contexts:[ref],reviewNote:'Explicit note'},true).contextOrigin,'editorial-review-note');
+assert.throws(()=>resolveEditorialContext({context:''},false),/Missing academic/);
+assert.ok(r.rows.filter(x=>x.kind==='editorial-translation-proposal').every(x=>x.contextOrigin));
+assert.ok(r.counts.translationOccurrences>=5648);
+console.log('CANDIDATE_CONTEXT_RECONCILIATION=PASS');
